@@ -1,31 +1,31 @@
 {
-  "date": "2026-11-28",
-  "open_postings": 11908,
+  "date": "2026-11-29",
+  "open_postings": 11853,
   "listed_postings_not_in_job_data": 0,
   "links_added": 0,
   "links_removed": 0,
-  "postings_no_longer_listed": 25,
-  "questionnaires": 11203,
-  "fetched_ok": 11064,
-  "failed": 1,
+  "postings_no_longer_listed": 10,
+  "questionnaires": 11149,
+  "fetched_ok": 11011,
+  "failed": 0,
   "skipped_blocked_domain": 135,
-  "changed_today": 106,
+  "changed_today": 0,
   "with_loyalty_q": 14,
-  "with_new_wording": 5190,
+  "with_new_wording": 5172,
   "with_question_5": 11,
   "questionnaires_with_struck_through_text": 6,
   "open_postings_with_loyalty_q": 14,
   "open_postings_with_question_5": 11,
   "open_postings_with_possible_variant": 2,
-  "open_postings_reopened": 250,
+  "open_postings_reopened": 248,
   "open_postings_reopened_today_with_loyalty_q": 0,
   "open_postings_not_listed_today": 3,
   "open_postings_not_listed_today_with_loyalty_q": 0,
   "unlisted_outcomes": {
-    "closed_early": 23,
+    "closed_early": 10,
     "kept_page_open": 3
   },
-  "blocked_portal_last_checked": "2026-11-28",
+  "blocked_portal_last_checked": "2026-11-29",
   "blocked_portal_check": {
     "questionnaires": 135,
     "ok": 135,
@@ -33,10 +33,10 @@
     "error": ""
   },
   "usastaffing_id_scan": {
-    "date": "2026-11-28",
+    "date": "2026-11-29",
     "finished": true,
-    "summary": "scanned to 13,124,536: {'missing': 1597, 200: 31}",
-    "new": 31
+    "summary": "scanned to 13,124,536: {'missing': 1597}",
+    "new": 0
   },
   "open_postings_with_loyalty_q_checked_before_yesterday": 0,
   "warnings": []
