@@ -1,0 +1,151 @@
+Position Title
+Clerk(OA)
+Agency
+U.S. Census Bureau
+Announcement Number
+FLD-2026-0027-CKCG-SC-DE
+Open Period
+Nov 30, 2026 to Dec 30, 2026
+Eligibilities
+1.
+This position has an age requirement. Enter or select your date of birth.
+2.
+Do you claim Veterans’ Preference?
+ No, I do not claim Veterans' Preference
+ 0-point Sole Survivorship Preference (SSP)
+ 5-point preference based on active duty in the U.S. Armed Forces (TP)
+ 10-point preference for non-compensable disability or Purple Heart (XP)
+ 10-point preference based on a compensable service connected disability of at least 10% but less than 30% (CP)
+ 10 point preference based on widow/widower or parent of a deceased veteran, or spouse or parent of a disabled veteran (XP)
+ 10-point preference based on a compensable service connected disability of 30% or more (CPS)
+3.
+Are you a current employee of the Department of Commerce (DOC) who meets the definition of surplus or displaced from a position in the competitive service? If yes, confirm you meet all of the following requirements: You are located in the same local commuting area of the vacancy; Your grade is equivalent to or below the grade level of the vacancy; Your last performance rating of record is at least fully successful or the equivalent. For more information, review the Career Transition Programs resource page located on USAJobs. To verify your eligibility, you must submit supporting documentation such as a Reduction in Force (RIF) separation notice or a Proposed Removal/Separation notice, to include your latest performance rating (if the notice does not have this information included, you must submit a copy of your most recent performance appraisal) and a copy of your latest Notification of Personnel Action, Standard Form 50.
+ Yes
+ No
+4.
+Are you a current or former federal employee displaced from a position in a federal agency (other than the Department of Commerce) who meets the definition of displaced from a position in the competitive service that makes you eligible under the Interagency Career Transition Assistance Plan (ICTAP)? If yes, confirm that you meet the following eligibility requirements: you are located in the same local commuting area of the vacancy; AND you are applying to a position that is at or below the grade level of the position from which you were or will be separated; AND you are applying to a position that does not have greater promotion potential than the position from which you were or will be separated; AND, your last performance rating of record is at least fully successful or the equivalent; AND You were separated from your position of record less than one year ago. For more information, review the Career Transition Programs resource page located on USAJobs. To verify your eligibility, you must submit supporting documentation such as a Reduction in Force (RIF) separation notice to include your latest performance rating (if the notice does not have this information included, you must submit a copy of your most recent performance appraisal) and a copy of your latest Notification of Personnel Action, Standard Form 50.
+ Yes
+ No
+Preferences
+1.
+Select the location(s) you want to be considered for. You must choose at least one location.
+ Portions of, DuPage County, IL
+ Portions of, Kane County, IL
+ Portions of, Kendall County, IL
+ Portions of, Will County, IL
+2.
+Would you accept a temporary appointment?
+ Yes
+ No
+Merit Hiring Plan Essay Questions
+.
+The following four narrative questions provide an opportunity for you to highlight your dedication to public service for the hiring manager and agency leadership (or designee(s)). While your responses are not required and will not be scored, we encourage you to thoughtfully address each question. Please provide a response of 200 words or less to each question. You will be asked to certify that you are using your own words and did not use a consultant or Super Intelligence (SI) such as a large language model (LLM) like ChatGPT or Copilot.
+1.
+How has your commitment to the Constitution and the founding principles of the United States inspired you to pursue this role within the Federal government? Provide a concrete example from professional, academic, or personal experience.
+2.
+In this role, how would you use your skills and experience to improve government efficiency and effectiveness? Provide specific examples where you improved processes, reduced costs, or improved outcomes.
+3.
+In this role, you will be expected to professionally and efficiently implement executive direction. Provide an example where you implemented leadership direction on a strategy or policy decision that differed from your own recommendation.
+4.
+How has a strong work ethic contributed to your professional, academic or personal achievements? Provide one or two specific examples, and explain how those qualities would enable you to serve effectively in this position.
+5.
+I certify that the above responses are in my own words and I did not use a consultant or Super Intelligence (such as a large language model (LLM)).
+ Yes
+ No
+Clerk Special Census
+1.
+This position requires you to work up to 40 hours a week; however, you may work any number of hours in a day and any time of day based on your availability. Keep in mind, most of the work may need to be completed in the evenings and weekends. Are you available to work up to 40 hours a week?
+ Yes
+ No
+2.
+Are you currently employed by another Federal government agency? (If you answer yes, and if you are selected, you will need to provide more information about your other federal position.)
+ Yes
+ No
+3.
+Are you a retired Federal employee receiving an annuity? NOTE: If you answer yes, you will need to provide more information about your annuity before selection.
+ Yes
+ No
+4.
+Have you accepted a Voluntary Separation Incentive Payment (VSIP/"buyout") from a Federal agency within the past 5 years?
+ Yes
+ No
+5.
+Do any of your relatives currently work for the Census Bureau? The Census Bureau defines a relative as a parent, spouse, child, grandparent, sibling (including half), aunt, uncle, first cousin, nephew, niece, in-laws, and step relatives.
+ Yes
+ No
+6.
+To gain the highest levels of cooperation and trust from the public, the Census must ensure that those selected do not have any conflicts of interest. Please let us know if you are currently an elected official, or an employee/volunteer with any of the following:
+ Elected Official
+ Local, State or Tribal Government
+ Law Enforcement Organization or Agency
+ Immigration Organization or Agency
+ Tax Collection Organization or Agency
+ Mandated Reporter Position (A position that requires reporting of any illegal activities witnessed.) (ie: Educator, Healthcare Professional, Social Worker, Childcare Worker, Clergy)
+ None of the Above
+Special Census Clerk OA (AD)
+.
+Select “Yes” or “No” to the following question(s).
+1.
+Do you have one year of general experience equivalent? (See the 'Qualifications' section for a definition of general experience
+ Yes
+ No
+2.
+Can you type a minimum of 40 words per minute with 3 or fewer errors in a five-minute sample
+ Yes
+ No
+3.
+Indicate your experience with the following clerical activities: Choose all that apply:
+ Creating and maintaining electronic and paper files
+ Preparing computerized reports
+ Preparing formal letters, memos
+ Maintaining automated calendars
+ Preparing/processing travel arrangements using automated systems
+ Preparing various materials for mass mail-out
+ Mailing/shipping materials
+ Handling incoming calls
+ Coordinating and arranging meetings
+ Sorting and distributing mail
+ None of the above
+.
+Select “Yes” or “No” to the following question(s).
+4.
+Do you have experience presenting non-technical information to individuals in person and over the phone?
+ Yes
+ No
+5.
+Do you have experience using an automated payroll processing database?
+ Yes
+ No
+6.
+Do you have experience reviewing timesheets to ensure accuracy of project code reporting and time worked is being reported according to assigned workload?
+ Yes
+ No
+7.
+Do you have experience responding to multiple customer demands?
+ Yes
+ No
+8.
+I am proficient using the following computer packages. Choose all that apply.
+ Presentation software packages (e.g., PowerPoint)
+ Word processing packages (e.g., Microsoft Word)
+ E-mail packages (e.g., Lotus notes, Outlook, Express, Mac Mail, etc.)
+ Spreadsheet packages (e.g., Microsoft Excel)
+ Database packages (e.g., Microsoft Access)
+ Mapping programs or devices (e.g., Google maps, MapQuest, GPS, etc.)
+ None of the above
+9.
+I am proficient at using the following office machinery: Choose all that apply
+ Printers
+ Scanners
+ Fax Machine
+ Copiers
+ Postage Meters
+ None of the above
+10.
+Please indicate your experience regarding written communication. Choose all that apply
+ Applying English grammar, spelling, punctuation, and style rules when preparing routine and non-technical responses to inquiries
+ Composing, reviewing, and finalizing correspondence and/or reports
+ Ensuring correct use of grammar, vocabulary, spelling, and punctuation in accordance with established guidelines
+ Ensuring correct use of grammar, vocabulary, spelling, and punctuation in accordance with established guideline
+ Editing and formatting electronic documents
+ None of the above
