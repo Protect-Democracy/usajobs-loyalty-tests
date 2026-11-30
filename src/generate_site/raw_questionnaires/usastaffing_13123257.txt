@@ -1,0 +1,251 @@
+Position Title
+Electrician
+Agency
+National Park Service
+Announcement Number
+CAHS-27-13123257-DE-AKS
+Open Period
+Nov 30, 2026 to Dec 11, 2026
+Eligibilities
+1.
+Do you claim Veterans’ Preference?
+ No, I do not claim Veterans' Preference
+ 0-point Sole Survivorship Preference (SSP)
+ 5-point preference based on active duty in the U.S. Armed Forces (TP)
+ 10-point preference for non-compensable disability or Purple Heart (XP)
+ 10-point preference based on a compensable service connected disability of at least 10% but less than 30% (CP)
+ 10 point preference based on widow/widower or parent of a deceased veteran, or spouse or parent of a disabled veteran (XP)
+ 10-point preference based on a compensable service connected disability of 30% or more (CPS)
+2.
+Are you a United States citizen or national (residents of American Samoa and Swains Island)? For more information, review help.usajobs.gov/working-in-government/unique-hiring-paths/public .
+ Yes
+ No
+3.
+Career Transition Assistance Plan (CTAP) To claim CTAP eligibility, please confirm: You are a current or former federal employee displaced from the Department of the Interior (or one of the associated bureaus) AND You are located in the same local commuting area of the vacancy; AND You are applying to a position that is at or below the grade level of the position from which you were or will be separated; AND You are applying to a position that does not have greater promotion potential than the position from which you were or will be separated; AND Your last performance rating of record is at least fully successful or the equivalent. To verify CTAP eligibility, you must submit supporting documentation with your application to include: Your agency notice, such as a Reduction in Force (RIF) separation notice or a Proposed Removal/Separation notice; AND Your most recent annual performance appraisal rating of record; AND Your most recent SF-50, or equivalent personnel action, noting current position, grade level, and duty location. To verify your eligibility, you must submit supporting documentation such as a Reduction in Force (RIF) separation notice to include your latest performance rating (if the notice does not have this information included, you must submit a copy of your most recent performance appraisal) and a copy of your latest Notification of Personnel Action, Standard Form 50. Additional supporting documentation requirements are listed in the Required Documents section of this announcement. For more information, visit the USAJOBS Help Center - Career Transition Programs (CTAP, ICTAP, RPL) . Are you a current or former federal employee displaced from a position in The Department of the Interior (or one of the associated bureaus) with CTAP eligibility?
+ Yes
+ No
+4.
+Interagency Career Transition Assistance Plan (ICTAP) Are you a current or former federal employee displaced from a position in a Federal agency other than the agency hiring for this position? If yes, confirm: you are located in the same local commuting area of the vacancy; AND, you are applying to a position that is at or below the grade level of the position from which you were or will be separated; AND, you are applying to a position that does not have greater promotion potential than the position from which you were or will be separated; AND, your last performance rating of record is at least fully successful or the equivalent. To verify your eligibility, you must submit supporting documentation such as a Reduction in Force (RIF) separation notice to include your latest performance rating (if the notice does not have this information included, you must submit a copy of your most recent performance appraisal) and a copy of your latest Notification of Personnel Action, Standard Form 50. Additional supporting documentation requirements are listed in the Required Documents section of this announcement. For more information, visit the USAJOBS Help Center - Career Transition Programs (CTAP, ICTAP, RPL) . Are you a current or former federal employee displaced from a position in a Federal agency other than the agency hiring for this position with ICTAP eligibility?
+ Yes
+ No
+Electrician/BB-2805-00/AKS
+.
+Ability to do the work of an Electrician without more than normal supervision (Screen-out)
+1.
+From the descriptions below, select the one response that best describes how your background meets the basic experience requirements for an Electrician BB-2805-00 position. Read all of the responses before making your selection. YOU MUST SELECT ONLY ONE RESPONSE FOR EACH ITEM. If you select more than one response, or leave this question blank you will be rated ineligible. If you do not meet these minimum qualifications, you will be considered not qualified and will not receive consideration for this position.
+ Perform work at the full journeyman level to independently install, troubleshoot, repair, and maintain electrical systems, controls, circuitry, and related equipment used in residential, commercial, industrial, or utility applications. Experience includes interpreting blueprints, wiring diagrams, and schematics; using electrical testing devices and hand and power tools to diagnose and resolve complex electrical problems; applying electrical codes and safety requirements; and providing guidance or instruction to less experienced employees.
+ Perform work at the journeyman level under minimal supervision to install, troubleshoot, repair, and maintain electrical systems, controls, circuitry, and related equipment. Experience includes reading and interpreting blueprints, wiring diagrams, and schematics; using electrical testing devices and trade tools to diagnose and resolve electrical problems; and applying electrical safety practices and codes to complete assigned work.
+ Perform routine electrical work under normal supervision. Experience includes installing, maintaining, or repairing electrical wiring, lighting fixtures, conduit, panels, circuits, or related equipment; using common electrical tools and testing devices; and following established procedures and safety requirements to complete assigned tasks. Supervisor inspects work after completion and is consulted more frequently on difficult or unique tasks.
+ I do not have the experience described above.
+.
+Select the one statement that most accurately describes your training and experience carrying out each task using the scale provided.
+2.
+Install, repair, and modify distribution panels, boxes, circuits, fixtures, transformers, switches, receptacles, breakers, fuses, and ballasts.
+ I know little or nothing about this.
+ I have had study or training in this.
+ I have used my knowledge or ability, but I have been closely supervised.
+ I have used my knowledge or ability on my own, under normal supervision.
+ I am consulted by other journeypersons in difficult situations, or I am called on to do unusually difficult jobs.
+3.
+Install, repair, and modify lighting fixtures such as Metal Halide, High Pressure Sodium, Fluorescent, Incandescent, and LED.
+ I know little or nothing about this.
+ I have had study or training in this.
+ I have used my knowledge or ability, but I have been closely supervised.
+ I have used my knowledge or ability on my own, under normal supervision.
+ I am consulted by other journeypersons in difficult situations, or I am called on to do unusually difficult jobs.
+4.
+Correct and safe operation of transformers, vacuum breakers, and automatic switch gear used in power production.
+ I know little or nothing about this.
+ I have had study or training in this.
+ I have used my knowledge or ability, but I have been closely supervised.
+ I have used my knowledge or ability on my own, under normal supervision.
+ I am consulted by other journeypersons in difficult situations, or I am called on to do unusually difficult jobs.
+5.
+Order electrical material and supplies for residential and commercial facilities.
+ I know little or nothing about this.
+ I have had study or training in this.
+ I have used my knowledge or ability, but I have been closely supervised.
+ I have used my knowledge or ability on my own, under normal supervision.
+ I am consulted by other journeypersons in difficult situations, or I am called on to do unusually difficult jobs.
+6.
+Lock/out and tag/out electrical equipment according to OSHA, and NPS regulations.
+ I know little or nothing about this.
+ I have had study or training in this.
+ I have used my knowledge or ability, but I have been closely supervised.
+ I have used my knowledge or ability on my own, under normal supervision.
+ I am consulted by other journeypersons in difficult situations, or I am called on to do unusually difficult jobs.
+7.
+Determine size, type and arrangement of raceways, conductors, and cables to meet NEC, NFPA and other applicable codes in residential and commercial installations for the safe operation of electrical systems, circuits and equipment.
+ I know little or nothing about this.
+ I have had study or training in this.
+ I have used my knowledge or ability, but I have been closely supervised.
+ I have used my knowledge or ability on my own, under normal supervision.
+ I am consulted by other journeypersons in difficult situations, or I am called on to do unusually difficult jobs.
+8.
+Correct and safe transport and operation of mobile equipment, including but not limited to trenchers, forklifts, backhoe and skid-steer.
+ I know little or nothing about this.
+ I have had study or training in this.
+ I have used my knowledge or ability, but I have been closely supervised.
+ I have used my knowledge or ability on my own, under normal supervision.
+ I am consulted by other journeypersons in difficult situations, or I am called on to do unusually difficult jobs.
+9.
+Correct operation of portable and mobile radio systems.
+ I know little or nothing about this.
+ I have had study or training in this.
+ I have used my knowledge or ability, but I have been closely supervised.
+ I have used my knowledge or ability on my own, under normal supervision.
+ I am consulted by other journeypersons in difficult situations, or I am called on to do unusually difficult jobs.
+10.
+Use and operation of computers, fax machines, printers, copiers, and other office equipment.
+ I know little or nothing about this.
+ I have had study or training in this.
+ I have used my knowledge or ability, but I have been closely supervised.
+ I have used my knowledge or ability on my own, under normal supervision.
+ I am consulted by other journeypersons in difficult situations, or I am called on to do unusually difficult jobs.
+11.
+Being able to physically perform all duties assigned including but not limited to standing, stooping, kneeling , crawling, and climbing in areas of confined space such as vaults, crawl spaces, attics, platforms and equipment mezzanines. Lifting and carrying tools or equipment weighing 50 pounds or more may also be required. The climbing of stairs, ladders, and scaffolding, and occasionally working at above normal work heights (over 12 feet above ground level) will be required.
+ I know little or nothing about this.
+ I have had study or training in this.
+ I have used my knowledge or ability, but I have been closely supervised.
+ I have used my knowledge or ability on my own, under normal supervision.
+ I am consulted by other journeypersons in difficult situations, or I am called on to do unusually difficult jobs.
+12.
+Install, repair, and operate Gas, Propane, and Diesel powered generators up to 500 KW, used to provide permanent, temporary and backup power supplies.
+ I know little or nothing about this.
+ I have had study or training in this.
+ I have used my knowledge or ability, but I have been closely supervised.
+ I have used my knowledge or ability on my own, under normal supervision.
+ I am consulted by other journeypersons in difficult situations, or I am called on to do unusually difficult jobs.
+13.
+Install, repair, and modify electrical wiring systems, operating at voltages up to 50 volts DC and 2400 volts AC.
+ I know little or nothing about this.
+ I have had study or training in this.
+ I have used my knowledge or ability, but I have been closely supervised.
+ I have used my knowledge or ability on my own, under normal supervision.
+ I am consulted by other journeypersons in difficult situations, or I am called on to do unusually difficult jobs.
+14.
+Install, repair, and modify a variety of electrical controls, PLC's, telemetry systems, and related equipment.
+ I know little or nothing about this.
+ I have had study or training in this.
+ I have used my knowledge or ability, but I have been closely supervised.
+ I have used my knowledge or ability on my own, under normal supervision.
+ I am consulted by other journeypersons in difficult situations, or I am called on to do unusually difficult jobs.
+15.
+Determine type, size, and gauge of wiring necessary for each job based on the type of environmental exposure of the power requirements involved.
+ I know little or nothing about this.
+ I have had study or training in this.
+ I have used my knowledge or ability, but I have been closely supervised.
+ I have used my knowledge or ability on my own, under normal supervision.
+ I am consulted by other journeypersons in difficult situations, or I am called on to do unusually difficult jobs.
+16.
+Installation, repair, modification, and operation of Variable frequency drives, and SCR controlled devices (soft starts).
+ I know little or nothing about this.
+ I have had study or training in this.
+ I have used my knowledge or ability, but I have been closely supervised.
+ I have used my knowledge or ability on my own, under normal supervision.
+ I am consulted by other journeypersons in difficult situations, or I am called on to do unusually difficult jobs.
+17.
+Test and balance electrical loads.
+ I know little or nothing about this.
+ I have had study or training in this.
+ I have used my knowledge or ability, but I have been closely supervised.
+ I have used my knowledge or ability on my own, under normal supervision.
+ I am consulted by other journeypersons in difficult situations, or I am called on to do unusually difficult jobs.
+18.
+Locate, install, and repair underground electrical conductors.
+ I know little or nothing about this.
+ I have had study or training in this.
+ I have used my knowledge or ability, but I have been closely supervised.
+ I have used my knowledge or ability on my own, under normal supervision.
+ I am consulted by other journeypersons in difficult situations, or I am called on to do unusually difficult jobs.
+19.
+Service and repair of residential and commercial appliances.
+ I know little or nothing about this.
+ I have had study or training in this.
+ I have used my knowledge or ability, but I have been closely supervised.
+ I have used my knowledge or ability on my own, under normal supervision.
+ I am consulted by other journeypersons in difficult situations, or I am called on to do unusually difficult jobs.
+20.
+Correct and safe operation of multi meters, locators, circuit identifiers, analyzers, meggers, phase rotation meters, and gas monitors.
+ I know little or nothing about this.
+ I have had study or training in this.
+ I have used my knowledge or ability, but I have been closely supervised.
+ I have used my knowledge or ability on my own, under normal supervision.
+ I am consulted by other journeypersons in difficult situations, or I am called on to do unusually difficult jobs.
+21.
+Plan, layout, and complete the installation of full wiring systems for residential and commercial buildings.
+ I know little or nothing about this.
+ I have had study or training in this.
+ I have used my knowledge or ability, but I have been closely supervised.
+ I have used my knowledge or ability on my own, under normal supervision.
+ I am consulted by other journeypersons in difficult situations, or I am called on to do unusually difficult jobs.
+22.
+Read blueprints, engineering drawings, logic diagrams, mechanical drawings, and technical manuals necessary to install, troubleshoot, and repair building and utility related equipment and systems.
+ I know little or nothing about this.
+ I have had study or training in this.
+ I have used my knowledge or ability, but I have been closely supervised.
+ I have used my knowledge or ability on my own, under normal supervision.
+ I am consulted by other journeypersons in difficult situations, or I am called on to do unusually difficult jobs.
+23.
+Use mathematic formulas basic to the electrical trade to determine Amperage, Voltage, Wattage, Resistance, and Voltage Drop calculations.
+ I know little or nothing about this.
+ I have had study or training in this.
+ I have used my knowledge or ability, but I have been closely supervised.
+ I have used my knowledge or ability on my own, under normal supervision.
+ I am consulted by other journeypersons in difficult situations, or I am called on to do unusually difficult jobs.
+24.
+Keep accurate and timely maintenance logs and assist in composing and developing schematics, drawings and routine maintenance procedures for use by others in performing scheduled maintenance and minor troubleshooting of specific needed systems.
+ I know little or nothing about this.
+ I have had study or training in this.
+ I have used my knowledge or ability, but I have been closely supervised.
+ I have used my knowledge or ability on my own, under normal supervision.
+ I am consulted by other journeypersons in difficult situations, or I am called on to do unusually difficult jobs.
+25.
+Correct and safe use and operation of hand tools including but not limited to pliers, strippers, crimpers, wire cutters, bolt cutters, screwdrivers, hammers, prybars, wrenches, sockets, and tap sets.
+ I know little or nothing about this.
+ I have had study or training in this.
+ I have used my knowledge or ability, but I have been closely supervised.
+ I have used my knowledge or ability on my own, under normal supervision.
+ I am consulted by other journeypersons in difficult situations, or I am called on to do unusually difficult jobs.
+26.
+Correct and safe use of power tools including but not limited to drills, saws, grinders, and threaders.
+ I know little or nothing about this.
+ I have had study or training in this.
+ I have used my knowledge or ability, but I have been closely supervised.
+ I have used my knowledge or ability on my own, under normal supervision.
+ I am consulted by other journeypersons in difficult situations, or I am called on to do unusually difficult jobs.
+27.
+Safe and correct operation of conduit bending devices (manual, electric, hydraulic, and heat).
+ I know little or nothing about this.
+ I have had study or training in this.
+ I have used my knowledge or ability, but I have been closely supervised.
+ I have used my knowledge or ability on my own, under normal supervision.
+ I am consulted by other journeypersons in difficult situations, or I am called on to do unusually difficult jobs.
+28.
+Correct and safe operation of Chain hoists, pullers, and large capacity hoisting equipment.
+ I know little or nothing about this.
+ I have had study or training in this.
+ I have used my knowledge or ability, but I have been closely supervised.
+ I have used my knowledge or ability on my own, under normal supervision.
+ I am consulted by other journeypersons in difficult situations, or I am called on to do unusually difficult jobs.
+29.
+Correct and safe set up and operation of portable wire pulling (tugger) systems.
+ I know little or nothing about this.
+ I have had study or training in this.
+ I have used my knowledge or ability, but I have been closely supervised.
+ I have used my knowledge or ability on my own, under normal supervision.
+ I am consulted by other journeypersons in difficult situations, or I am called on to do unusually difficult jobs.
+30.
+Design and draw schematics and diagrams for new systems and modifications to existing systems in order to maintain up-to-date records of as-built conditions.
+ I know little or nothing about this.
+ I have had study or training in this.
+ I have used my knowledge or ability, but I have been closely supervised.
+ I have used my knowledge or ability on my own, under normal supervision.
+ I am consulted by other journeypersons in difficult situations, or I am called on to do unusually difficult jobs.
+31.
+Correct and safe use of exothermic welding (cadweld), brazing, arc welding, gas cutting, and soldering equipment.
+ I know little or nothing about this.
+ I have had study or training in this.
+ I have used my knowledge or ability, but I have been closely supervised.
+ I have used my knowledge or ability on my own, under normal supervision.
+ I am consulted by other journeypersons in difficult situations, or I am called on to do unusually difficult jobs.
