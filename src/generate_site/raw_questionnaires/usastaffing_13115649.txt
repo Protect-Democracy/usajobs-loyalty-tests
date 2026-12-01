@@ -1,0 +1,122 @@
+Position Title
+Supervisory Public Utilities Specialist
+Agency
+Bonneville Power Administration
+Announcement Number
+27-BPA-0001628-13115649-BPA
+Open Period
+Dec 01, 2026 to Dec 10, 2026
+Eligibilities
+1.
+Are you a current career/career-conditional federal employee at the Department of Energy applying for a PROMOTION to a position with a higher grade/pay band or higher promotion potential than you previously held on a permanent basis? Note: also select "Yes" if applying for a change-to-lower grade (CTLG) to a position with higher promotion potential than you previously held on a permanent basis. Check the REQUIRED DOCUMENTS section in the job announcement for instructions to support your eligibility to apply for this vacancy.
+ Yes
+ No
+2.
+Are you a current career/career-conditional federal employee at the Department of Energy applying for a REASSIGNMENT, CHANGE-TO-LOWER GRADE, or REPROMOTION and you currently or previously held a position with the same grade/pay band or higher and the same or higher promotion potential on a permanent basis? Check the REQUIRED DOCUMENTS section in the job announcement for instructions to support your eligibility to apply for this vacancy.
+ Yes
+ No
+3.
+I understand that I must select "Yes" to at least one of the eligibility questions to be considered for this position.
+ Yes
+ No
+Preferences
+1.
+Do any of your relatives work for the agency to which you are applying? If so, please list any applicable names below. Please enter N/A in the text box, if not Applicable. (Include: father, mother, husband, wife, son, daughter, brother, sister, uncle, aunt, first cousin, nephew, niece, father-in-law, mother-in-law, daughter-in-law, son-in-law, brother-in-law, sister-in-law, stepfather, stepmother, stepson, stepdaughter, stepbrother, stepsister, half brother, and half sister).
+2.
+Instructions : To provide the hiring manager an opportunity to consider your accomplishments, you may submit/attach copies of your performance appraisals and/or incentive award justification as part of your application by uploading these documents into USA Staffing. All current Federal employees must have at least a fully successful or equivalent performance rating or higher, to be considered for competitive placement. Competitive Federal employees who have a current unacceptable performance rating will be excluded from consideration.
+ I am a current Federal employee, my last performance rating was fully successful (meets expectations) or equivalent, or higher.
+ I am a current Federal employee; my last performance rating was unacceptable (fails to meet expectations).
+ I am a new Federal employee and have not received a performance rating as of the date of this application.
+ I am not a Federal employee; however, I will consider attaching my recent performance appraisal from my employer for consideration.
+ I am not a Federal employee, and I do not have any performance documentation to submit for consideration.
+3.
+Have you received awards or been recognized as part of your annual performance appraisal for work that was based on one or more of the competencies described in this vacancy announcement?
+ Yes
+ No
+4.
+Are you currently serving or have served in the last five (5) years in a Political Appointment in the Federal Government?
+ Yes
+ No
+5.
+Please list the title, agency and dates of the appointments
+Merit Hiring Plan Essay Questions
+.
+The following four narrative questions provide an opportunity for you to highlight your dedication to public service for the hiring manager and agency leadership (or designee(s)). While your responses are not required and will not be scored, we encourage you to thoughtfully address each question. Please provide a response of 200 words or less to each question. You will be asked to certify that you are using your own words and did not use a consultant or Super Intelligence (SI) such as a large language model (LLM) like ChatGPT or Copilot.
+1.
+How has your commitment to the Constitution and the founding principles of the United States inspired you to pursue this role within the Federal government? Provide a concrete example from professional, academic, or personal experience.
+2.
+In this role, how would you use your skills and experience to improve government efficiency and effectiveness? Provide specific examples where you improved processes, reduced costs, or improved outcomes.
+3.
+In this role, you will be expected to professionally and efficiently implement executive direction. Provide an example where you implemented leadership direction on a strategy or policy decision that differed from your own recommendation.
+4.
+How has a strong work ethic contributed to your professional, academic or personal achievements? Provide one or two specific examples, and explain how those qualities would enable you to serve effectively in this position.
+5.
+I certify that the above responses are in my own words and I did not use a consultant or Super Intelligence (such as a large language model (LLM)).
+ Yes
+ No
+Min Qual J06701 Supervisory Public Utilities Specialist GS-1130-14
+1.
+Choose one answer that best describes your experience.
+ I possess at least one year of specialized experience equivalent to the GS-13 grade level in the Federal service performing work appropriate to the position advertised in the vacancy announcement.
+ I do not meet the requirement as described above.
+Job Knowledge Assessment J06701 Supervisory Public Utilities Specialist GS-1130-14
+1.
+Your hydro-operating utility's market analysis team proposes offering a reservoir-backed generating unit into the day-ahead market at $2/MWh, reasoning that its variable operating cost is near zero. Reservoir levels are below seasonal norms, and forward prices for next week are meaningfully higher than today's. As manager, which response best reflects sound economic reasoning?
+ Approve it. Offering at marginal operating cost maximizes dispatch and total revenue.
+ Reject it. Offers should always be set at the day-ahead LMP forecast so the unit never clears below market.
+ Direct the team to build offers around the opportunity cost of stored water, meaning its expected value in future periods, not just operating costs.
+ Direct the team to offer at the unit’s average annual revenue per MWh to keep bids stable.
+2.
+Monthly CAISO settlement charges came in 18% above forecast. A team member proposes disputing the largest charge codes right away. What should you direct the team to do first?
+ Dispute every charge code that exceeds forecast, since disputes are low-cost.
+ Revise next month’s forecast upward by 18% and move on.
+ Decompose the variance into its billing determinants, then focus on the biggest drivers.
+ Wait for the next settlement statement to see whether the variance persists.
+3.
+Your monthly reconciliation of CAISO settlement statements to your internal shadow settlement has shown unreconciled differences in the same charge code for three straight months. Each month's difference is below the team's materiality threshold, and reviewers have signed off each time. What should you do?
+ Continue sign-offs, since each month’s difference is below the threshold.
+ Raise the materiality threshold so the reconciliation stops flagging items.
+ Treat the differences as timing items that will clear on their own and note that in the file.
+ Evaluate the differences in aggregate and trace the root cause. Then assess whether the control deficiency is significant, document and remediate it, and escalate if warranted.
+4.
+You are establishing a comprehensive internal control framework for a high-volume power settlements team that processes daily market transactions. Which of the following are NOT valid preventive or detective controls that should be instituted to ensure billing accuracy and audit readiness? (Select all that apply)
+ Implementing automated data validation rules that flag discrepancies exceeding pre-set dollar and megawatt-hour thresholds between trade capture records and ISO settlement statements.
+ Allowing settlement analysts who enter transaction contracts into the trade capture system to independently authorize and disburse final invoice wire payments.
+ Conducting periodic post-final settlement audits to capture retroactive market operator recalculations, price corrections, and resettlement statements.
+ Maintaining an independent tracking matrix of all submitted billing disputes, documenting dispute timeline, evidence, grid operator responses, and financial recovery amounts.
+5.
+Finance asks why the net revenue in the Energy Imbalance Market (EIM), which has been positive in every month of the past two years, turned negative last month. What should you direct the team to do first?
+ Compare last month to the prior 24 months’ mean and standard deviation. If it falls within the normal variation, report it as expected volatility.
+ Reconcile last month’s CAISO settlement statements to your internal shadow settlement line by line, and file disputes for any differences found. Report the correct result to Finance.
+ Break the change into energy revenue (price, volume), ancillary credits, and charges. Check for one-time items such as resettlements and accrual true-ups. Then benchmark EIM volume and prices against prices and volumes marketed across the entire portfolio.
+ Compare last month’s EIM revenue per MWh to peer operators. If peer operators’ revenue also fell, attribute the swing to market conditions.
+6.
+As the utility supervisor responsible for net secondary revenue forecasting, your team's quarterly report reveals that actual net secondary revenue came in 28% above forecast. Your analysis indicates that while total generation volume matched initial projections, an unexpected shift in regional weather patterns caused market prices to spike during your highest output hours. What is the BEST analytical approach to evaluate this variance and improve future financial forecasts?
+ Conclude that market prices cannot be modeled and recommend utilizing forward market prices in forecasting revenue for future financial statements.
+ Retroactively adjust the historical pricing data in your models to force the prior quarter's variance to zero.
+ Decompose the variance into price and volume components, analyze market heat rate and congestion trends during the low-price intervals, and incorporate probabilistic pricing into future forecast models.
+ Require trading floor personnel to execute fixed-price contracts for 100% of future expected output, regardless of market conditions or liquidity costs.
+7.
+You supervise a combined unit of senior market analysts and specialized contractor personnel. Two critical, time-sensitive demands emerge simultaneously: A mandatory 60-day tariff deadline to submit $2.5 million in formal settlement dispute filings with the regional grid operator (which requires extensive historical data reconciliation). An urgent request from executive leadership to produce an ad-hoc commercial evaluation of a proposed regional transmission expansion within 72 hours. How should you manage your resources to accomplish both objectives effectively?
+ Instruct your team to focus exclusively on the executive presentation and allow the settlement dispute filing deadline to lapse, assuming the grid operator will grant an informal extension.
+ Assign the entire team, including contractors, to work on the settlement dispute, and inform executive leadership that your team cannot assist with policy evaluations.
+ Reassign all settlement dispute documentation tasks to contractors without defining deliverables or monitoring progress, while you perform the executive analysis alone.
+ Evaluate your staff and contractor competencies, assign the contractor team and designated analysts to execute the structured settlement reconciliation tasks with defined daily checkpoints, and assign lead analysts to synthesize the strategic briefing, adjusting non-critical priorities across the team.
+8.
+A senior utilities analyst on your team, who has historically met performance standards, begins submitting monthly market settlement summary reports containing unverified figures, calculation errors, and missed internal review deadlines. Which of the following supervisory actions should you take to manage this performance issue constructively and equitably? (Select all that apply)
+ Meet with the employee in private to discuss the specific errors observed, review work expectations against established performance standards, and ascertain whether training, process, or workload issues are contributing factors.
+ Immediately reassign all of the analyst’s duties to junior colleagues without notifying the employee or documenting the performance deficiency.
+ Establish a structured timeline with written performance feedback, clarifying verification protocols and scheduling regular check-ins to monitor the quality of upcoming deliverables.
+ All of the Above.
+9.
+Your organization is considering expanding its participation from an existing real-time Energy Imbalance Market (EIM) into an Extended Day-Ahead Market (EDAM). As the supervisor of market analysis, executive management asks for your strategic evaluation. Which of the following approaches reflects the MOST EFFECTIVE strategic analysis to support this long-term policy decision?
+ Recommend immediate full commitment based on the historical performance of the real-time imbalance market, assuming market rules and operations in the day-ahead market are consistent with those of the real-time market.
+ Evaluate how day-ahead unit commitment, transmission optimization across footprints, greenhouse gas accounting, and resource sufficiency requirements impact your fleet's operational flexibility and net secondary revenues under various hydrological and demand scenarios.
+ Oppose participation in any centralized day-ahead market structures to avoid exposing ratepayers to unexpected costs associated with adverse market outcomes
+ Advise leadership to delay analysis until most other regional market participants have joined and finalized governing rules so that your analysis can accurately incorporate market features.
+10.
+When wholesale electricity from a multi-state regional market is dispatched to serve load in a jurisdiction with an active carbon cap-and-trade program, which market mechanism is primarily used to prevent "resource shuffling" while accounting for the compliance cost in the dispatch algorithm?
+ Calculating a specific Greenhouse Gas (GHG) bid adder and shadow price that reflects the carbon compliance cost of resources deemed delivered to the carbon-pricing zone, incorporated directly into the nodal LMP.
+ Prohibiting all thermal generation resources located outside the carbon-pricing state from submitting energy bids into the centralized market.
+ Applying a flat, unvarying 20% surcharge to all consumer electric bills across the entire multi-state interconnection.
+ Reverting all interstate transmission transactions to manual bilateral schedules to bypass automated market clearing engines.
