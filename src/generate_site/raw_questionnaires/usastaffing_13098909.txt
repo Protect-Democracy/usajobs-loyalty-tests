@@ -1,0 +1,87 @@
+Position Title
+FINANCIAL MANAGEMENT ANALYST (Title 5)
+Agency
+Air National Guard Units
+Announcement Number
+AF-26-278-13098909
+Open Period
+Nov 30, 2026 to Dec 15, 2026
+Eligibilities
+1.
+Do you claim Veterans’ Preference?
+ No, I do not claim Veterans' Preference
+ 0-point Sole Survivorship Preference (SSP)
+ 5-point preference based on active duty in the U.S. Armed Forces (TP)
+ 10-point preference for non-compensable disability or Purple Heart (XP)
+ 10-point preference based on a compensable service connected disability of at least 10% but less than 30% (CP)
+ 10 point preference based on widow/widower or parent of a deceased veteran, or spouse or parent of a disabled veteran (XP)
+ 10-point preference based on a compensable service connected disability of 30% or more (CPS)
+Preferences
+1.
+Select the lowest grade you are willing to accept for this position.
+ 7
+ 9
+ 11
+GS-11 Questionnaire
+.
+For each question, answer the multiple choice based on your personal knowledge, skills, and experience.
+1.
+Why is knowledge of multiple financial and accounting systems important in this position?
+ It eliminates the need to review financial regulations.
+ It supports transaction research, data validation, analysis, reconciliations, reporting, and management-review activities.
+ It allows one system to replace all manual review requirements.
+ It prevents the need to communicate with customers or managers.
+2.
+An analyst is reviewing recurring pay adjustments to identify a trend. Which action best supports a reliable analysis?
+ Review only the largest adjustment.
+ Use available system data to identify transaction patterns, common causes, affected populations, and time periods.
+ Assume all adjustments result from employee error.
+ Eliminate records that do not support the initial conclusion.
+3.
+Which statement best describes root-cause analysis?
+ Identifying the person responsible for an error.
+ Correcting the visible symptom without reviewing contributing factors.
+ Determining the underlying process, system, training, data, or control issue that caused a problem.
+ Closing a case after notifying the customer.
+4.
+The purpose of management controls in pay and financial operations is to:
+ Increase the number of approvals required for every transaction.
+ Provide reasonable assurance that operations are effective, transactions are proper, records are reliable, and risks are managed.
+ Eliminate all possibility of human error.
+ Replace supervisory oversight.
+5.
+Which Excel capability is most useful for summarizing a large volume of pay or travel data by category, organization, or time period?
+ Spell Check
+ Pivot Table
+ Page Orientation
+ Find and Replace
+6.
+Which task is Access particularly well suited to support in a financial-management environment?
+ Creating a single-page memorandum.
+ Querying and relating large sets of structured data to identify discrepancies or trends.
+ Replacing all official financial systems.
+ Approving payment transactions without documentation.
+7.
+When briefing managers or wing leadership on a pay-program issue, the most effective approach is to:
+ Present all available raw data without conclusions.
+ Focus only on technical terminology.
+ Clearly state the issue, supporting analysis, operational impact, options, risks, and recommended action.
+ Avoid identifying any recommended action.
+8.
+A sound budget request should include:
+ A funding amount with no explanation.
+ Verified requirements, supporting data, assumptions, impacts of approval or non-approval, and a clear justification.
+ Only the prior year’s funding level.
+ Personal opinions regarding the importance of the program.
+9.
+A leadership tasker requests information about a pay program with a short suspense. What is the best response?
+ Provide an unverified answer immediately.
+ Identify the scope, gather and validate relevant data, coordinate with appropriate stakeholders, and provide a concise, accurate response by the suspense.
+ Delay action until all information is perfect, regardless of the suspense.
+ Forward the tasker without reviewing the request.
+10.
+A review finds that a recurring error is caused by incomplete data entered at the beginning of a transaction process. Which recommendation is most appropriate?
+ Continue correcting each error after payment.
+ Implement a preventive control, such as required-field validation, checklist improvement, training, or supervisory review at the point of entry.
+ Stop processing all transactions indefinitely.
+ Remove documentation requirements to speed processing.
