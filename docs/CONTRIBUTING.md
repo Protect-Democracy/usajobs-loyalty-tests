@@ -64,3 +64,19 @@ restores them.
 Before changing `extract_questionnaires.py`, `refresh_open_questionnaires.py` or the
 website JSON code, run it first and again afterwards. The daily pipeline publishes whatever
 those produce.
+
+For anything that could change what the site shows, also compare the build's output
+before and after your change:
+
+```bash
+cd src/generate_site
+python build_snapshot.py save before        # builds the site (about 2 minutes), keeps the outputs
+# ...edit code...
+python build_snapshot.py compare before     # rebuilds with the same inputs; prints every difference
+```
+
+`compare` exits 0 and prints IDENTICAL when nothing changed. A pure refactor should print
+exactly that. A change that is meant to alter output shows up as a list of changed rows;
+read them. It pins the mirror's close dates so they can't drift between the two runs, and
+leaves your working tree as it found it. See the docstring in `build_snapshot.py` for what
+it does and doesn't cover (it can't check `refresh_open_questionnaires.py`'s live fetching).

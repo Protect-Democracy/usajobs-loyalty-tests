@@ -149,6 +149,11 @@ git lfs install && git lfs pull
 
 `USAJOBS_API_TOKEN` (in `.env`) is only needed to collect current postings.
 
+Before refactoring the big files, run `python build_snapshot.py save before` in
+`src/generate_site`, and `compare before` afterwards. It rebuilds the site from the same
+inputs and shows every row or number that changed. `save` needs the mirror bucket
+reachable (see "Secrets and accounts"). Details are in `docs/CONTRIBUTING.md`.
+
 Do not run `src/generate_site/test_inference_fallback.py` casually. It scrapes live
 USAStaffing pages and writes about 50 files into `raw_questionnaires/`. Delete them
 afterwards (`git status` shows them as untracked).
@@ -211,6 +216,13 @@ Failures open a GitHub issue labelled `automated`. Close it when fixed.
   never overwritten.
 - **The USAJobs search sometimes omits open postings for a day** (124 of them on
   2026-10-23). The pipeline keeps them open if their own page still says so.
+- **A newly dropped inferred link goes live one day late.** In the 09:00 workflow,
+  `check_inferred_link_owners.py` runs *after* the final rebuild of the site JSON. A link it
+  finds to belong to another posting is written to `inferred_link_corrections.csv` that day,
+  but `generate_website_json.py` only applies it on the next day's build. Example: on
+  2026-12-02 posting 894199000 was published with another posting's questionnaire link
+  (12126191, which belongs to 750148700), and a rebuild the same day from the same commit
+  dropped it. Moving the check before the rebuild would close the gap; that has not been done.
 - **Tests that rewrite files:** `test_questionnaire_artifacts.py` and
   `test_data_integrity.py` overwrite their baseline JSON at the end of a run. In CI that
   is intended. Locally, use `./run_tests.sh`, which restores them.
