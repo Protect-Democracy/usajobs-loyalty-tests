@@ -70,6 +70,6 @@ jobs:
               title,
               body,
               labels: ['bug', 'automated'],
-              assignees: ['abigailhaddad-2'],
+              assignees: ['${{ vars.ISSUE_ASSIGNEE || 'abigailhaddad-2' }}'],
             });
             console.log(`Opened issue: ${title}`);

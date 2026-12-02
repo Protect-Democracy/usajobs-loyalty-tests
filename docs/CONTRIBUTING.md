@@ -23,15 +23,19 @@ To contribute code to this project, the general process is the following:
 
 #### Setup
 
-The following is how you setup your development environment to work on this project:
+```bash
+python3 -m venv venv && source venv/bin/activate
+pip install -r requirements.txt
+playwright install chromium
+git lfs install && git lfs pull
+```
 
-- (instructions here)
+See the README for the `USAJOBS_API_TOKEN` (only needed to collect current postings) and
+[HANDOFF.md](./HANDOFF.md) for how the daily pipeline fits together.
 
 #### Updates
 
-When pulling new code, you should do the following:
-
-- (instructions here)
+After pulling, rerun `pip install -r requirements.txt` and `git lfs pull`.
 
 #### Code styles and linting
 
@@ -39,12 +43,40 @@ See [docs/CODING_STYLES_LINTING.md](./CODING_STYLES_LINTING.md).
 
 #### Writing tests
 
-When writing code, you will likely want to write some tests:
+Tests are plain Python scripts that exit non-zero on failure (no pytest). They sit next to
+the code: `src/generate_site/test_*.py` and `src/generate_data/test_*.py`. Keep them
+offline: mock the network (see `test_collect_data_units.py`). Add a test for any bug you
+fix, using a real example of the bad input.
 
-- (instructions here)
+If you add a test, add it to `run_tests.sh`, and to the matching workflow if CI should
+run it.
 
 ### Running tests
 
-To run tests, you should do the following:
+```bash
+./run_tests.sh
+```
 
-- (instructions here)
+Runs every offline test and leaves your working tree unchanged. Two tests rewrite a
+tracked baseline file at the end of a run, which CI commits on purpose; the script
+restores them.
+
+Before changing `extract_questionnaires.py`, `refresh_open_questionnaires.py` or the
+website JSON code, run it first and again afterwards. The daily pipeline publishes whatever
+those produce.
+
+For anything that could change what the site shows, also compare the build's output
+before and after your change:
+
+```bash
+cd src/generate_site
+python build_snapshot.py save before        # builds the site (about 2 minutes), keeps the outputs
+# ...edit code...
+python build_snapshot.py compare before     # rebuilds with the same inputs; prints every difference
+```
+
+`compare` exits 0 and prints IDENTICAL when nothing changed. A pure refactor should print
+exactly that. A change that is meant to alter output shows up as a list of changed rows;
+read them. It pins the mirror's close dates so they can't drift between the two runs, and
+leaves your working tree as it found it. See the docstring in `build_snapshot.py` for what
+it does and doesn't cover (it can't check `refresh_open_questionnaires.py`'s live fetching).

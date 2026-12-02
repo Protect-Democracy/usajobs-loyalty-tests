@@ -115,7 +115,7 @@ jobs:
               title: 'Current API Empty - ' + today,
               body: body,
               labels: ['bug', 'automated'],
-              assignees: ['abigailhaddad-2'],
+              assignees: ['${{ vars.ISSUE_ASSIGNEE || 'abigailhaddad-2' }}'],
             });
 
             fs.unlinkSync(warningFile);
@@ -151,7 +151,7 @@ jobs:
               title: 'Pagination Cap Hit - ' + today,
               body: body,
               labels: ['bug', 'automated'],
-              assignees: ['abigailhaddad-2'],
+              assignees: ['${{ vars.ISSUE_ASSIGNEE || 'abigailhaddad-2' }}'],
             });
 
             fs.unlinkSync(capFile);
@@ -186,7 +186,7 @@ jobs:
               title: title + today,
               body: summary + '\n\n```\n' + content + '\n```\n\n[View the workflow run](' + runUrl + ')',
               labels: ['bug', 'automated'],
-              assignees: ['abigailhaddad-2'],
+              assignees: ['${{ vars.ISSUE_ASSIGNEE || 'abigailhaddad-2' }}'],
             });
             fs.unlinkSync(file);
           }

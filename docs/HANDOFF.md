@@ -1,0 +1,243 @@
+# Handoff: how this system runs and what to do when it breaks
+
+Read this first. The README says what the project is; this says how it runs day to day,
+what it depends on, and what each failure looks like.
+
+Written 2026-12-02, from the code, the workflows, and the run history of that day. Where
+something below could not be checked, it says so.
+
+## What it does
+
+Every day it collects federal job postings from USAJobs, downloads each posting's
+application questionnaire, and finds the postings that ask the "Loyalty Q" (*How would
+you help advance the President's Executive Orders and policy priorities in this role?*).
+It publishes the result as a static site and records every change to a questionnaire.
+
+Counts are of postings (one USAJobs announcement / control number each), not positions.
+
+## The daily run
+
+All times UTC. Everything runs in GitHub Actions; nothing needs a laptop.
+
+| When | Workflow | What it does |
+|---|---|---|
+| 06:30 | `usastaffing-id-scan.yml` | Walks new USAStaffing questionnaire IDs (about 3,000 requests) to learn which posting each belongs to. Commits `usastaffing_ids.csv` through a `usastaffing-ids` branch and PR that it merges itself. If USAStaffing refuses the runner (HTTP 403) it keeps what it found, waits 10 minutes, and re-runs itself on a fresh runner, up to 3 attempts, all before 09:00. |
+| 07:00 | `daily-data-update.yml` | Collects current postings (Search API) and the last 7 days of historical postings. Runs `test_data_integrity.py`. Pushes branch `data-updates`, opens a PR, auto-merges it if tests pass. |
+| 09:00 | `daily-questionnaire-analysis.yml` | Extracts questionnaires, re-fetches the questionnaire of **every open posting**, rebuilds the website JSON, runs the checks, pushes branch `questionnaire-updates`, merges its PR, then dispatches `deploy-site.yml`. |
+| after 09:00 | `deploy-site.yml` | Publishes `src/public/` to Netlify. Only triggered by the 09:00 run (or by hand). |
+| after 07:00 and 09:00 runs | `notify-on-pipeline-failure.yml` | Safety net. If either daily workflow ends in failure, including a killed runner, it opens an issue. |
+| from 06:00 ET | (private repo) | The emailed report, sent once the day's `last_run.json` is dated today. See "The other repo" below. |
+
+Scheduled runs started 8 to 21 minutes late on 2026-12-02; that is normal for GitHub.
+
+**Healthy-day check:** `src/generate_site/questionnaire_rechecks/last_run.json` has
+today's `date`, `"warnings": []`, `failed` near 0, and `blocked_portal_check.failed` 0.
+
+## How questionnaires that aren't linked get found
+
+This is the least obvious part of the system. Most postings link their questionnaire
+directly, and the pipeline just fetches it. Some don't: they have no "Preview job
+questionnaire" button, or USAJobs wrongly marks them as not using USAStaffing. If nothing
+were done, those postings would silently count as "has no questionnaire", and could hide
+a posting that asks the Loyalty Q. So when a posting has no link, the code goes looking.
+The daily refresh does this from scratch for every open posting every day, so a link an
+agency adds, removes or swaps shows up as a change. In order
+(`questionnaire_links_for_posting` in `questionnaire_utils.py`), stopping at the first that
+finds a link:
+
+1. **Links in the posting's text.** The normal case; nothing is guessed.
+2. **Guess from the announcement number.** About 89% of USAStaffing announcement numbers
+   contain the questionnaire ID as a 7 to 9 digit token (`26-DC-12855055-AUSA` becomes
+   questionnaire `12855055`).
+3. **Read the posting's own USAJobs page** for a questionnaire link or an agency portal
+   link (`discover_questionnaire_url_from_usajobs_posting`).
+4. **Try every 7 to 9 digit number in the announcement number** (`guess_any`). Daily
+   refresh only, and only for a posting whose Apply button goes to USAStaffing. It exists
+   because USAJobs mislabels some USAStaffing postings as not using it.
+
+Separately, for postings whose Apply button goes to USAStaffing, the refresh also adds:
+
+5. **Questionnaires from the ID table.** USAStaffing numbers questionnaires in order, and
+   each one's public JSON names the posting it belongs to. `scan_usastaffing_ids.py` walks
+   the new IDs every day and records `qid -> control number` in
+   `questionnaire_rechecks/usastaffing_ids.csv`. This is the only way to find questionnaires
+   for postings whose announcement number has nothing to guess from (for example ICE Health
+   Service Corps). It is why the 06:30 scan exists and why it must finish before 09:00.
+
+Methods 4 and 5 are limited to Apply-to-USAStaffing postings on purpose. On 2026-10-27 the
+guess matched 476 open postings, but 394 had no Apply button, so their applicants may never
+see that questionnaire. One was a Navy police officer notice that takes applications by
+email, and its questionnaire has the Loyalty Q.
+
+**A guess is never trusted on its own.** Reused announcement numbers make guesses land on
+someone else's questionnaire (881742600 was credited with a questionnaire that belonged
+to 858413000, and the site wrongly reported its question as removed). Two checks:
+
+- The scraped text must contain the posting's announcement number, or the guess is
+  discarded (`questionnaire_text_matches_announcement`).
+- Every guessed USAStaffing link is checked against the questionnaire's own control number
+  by `check_inferred_link_owners.py`, which writes `inferred_link_owners.csv` and
+  `inferred_link_corrections.csv`. A link naming another posting is `replaced` by that
+  posting's own questionnaire if one is known, `kept_shared` if the owner has the same
+  announcement number (one announcement split across postings sharing a questionnaire),
+  or `dropped`. `generate_website_json.py` applies the corrections.
+
+**Guesses are marked** in `questionnaire_links.csv` (`inferred_from_announcement`,
+`inferred_from_posting_html`), so you can always tell a found link from a guessed one.
+
+**What it can't do:** questionnaires on other portals (jobs.faa.gov, Monster) don't name a
+posting, so guesses there can't be verified against a control number (4,691 as of
+2026-11-03).
+
+**A related trap:** `questionnaire_known_bad.txt` can hide a live questionnaire. The scraper
+once added links to it just for failing to load, including 4,900 FAA lines it couldn't read
+past a bot check, which hid 136 of 182 open FAA postings' questionnaires until 2026-10-27.
+The refresh now keeps blacklisted USAStaffing links (verified against the control number)
+and blocked-portal links, and drops only blacklisted Monster links.
+
+**If it breaks:** USAStaffing refuses fast clients (HTTP 403), which is why the scan uses 2
+workers and retries on a fresh runner. If today's scan didn't finish, `last_run.json` warns
+and the email says so; postings without a link may be missing a questionnaire until the
+next scan. Don't speed the scan up.
+
+The numbers behind each method, with dates, are in
+`src/generate_site/questionnaire_rechecks/README.md`, sections "Questionnaires not linked
+from the posting" and "Inferred links that name another posting". Update those when the
+numbers change; this section describes how it works, not how many.
+
+## Where things live
+
+| Path | What it is |
+|---|---|
+| `src/generate_data/` | Collects job postings from the USAJobs APIs into `data/*.parquet`. |
+| `src/generate_site/` | Everything about questionnaires: scraping, the daily re-check, the website JSON, tests. |
+| `src/generate_site/questionnaire_rechecks/` | The daily re-check's output. Its own `README.md` defines every file and column. |
+| `src/generate_site/raw_questionnaires/` | Each questionnaire as first scraped. Never overwritten. About 279,000 files, 4.9 GB. |
+| `src/public/` | The site Netlify serves (`index.html` plus generated JSON). |
+| `src/job_fields.py` | Flattens a raw posting into the columns the pipeline uses. Stdlib only, on purpose. |
+| `data/` | Parquet files, stored in Git LFS (`git lfs pull` after cloning). |
+| `*_baseline.json` | The previous run's counts. The tests compare today against them and then overwrite them. |
+
+`questionnaire_known_bad.txt` lists questionnaire URLs the scraper judged broken; the
+extractor appends to it automatically and skips them. It is a silent exclusion that has
+hidden live questionnaires before (see below), so if a posting has no questionnaire and
+you expected one, look there.
+
+## The other repo: the daily email
+
+`Protect-Democracy/loyalty-q-reports` (private) holds a Google Apps Script that emails a
+report each morning, plus two ad-hoc Python reports. It reads two files from this repo's
+`main` branch over raw.githubusercontent.com: `questionnaire_rechecks/open_postings.csv`
+and `questionnaire_rechecks/last_run.json`. **So renaming or moving either file, or
+changing their columns, breaks the email without breaking anything here.** The
+`check_tracker_matches_email.py` step in the 09:00 workflow guards the counts, not the
+file names.
+
+The email holds itself back, rather than sending stale numbers, if `last_run.json` isn't
+dated today or more than 5% of fetches failed; if that persists to noon ET the owner gets
+a "report held" message. That repo's README covers deploying and changing recipients.
+
+## Running it yourself
+
+```bash
+python3 -m venv venv && source venv/bin/activate
+pip install -r requirements.txt
+playwright install chromium
+git lfs install && git lfs pull
+./run_tests.sh          # all offline tests; leaves the tree clean
+```
+
+`USAJOBS_API_TOKEN` (in `.env`) is only needed to collect current postings.
+
+Before refactoring the big files, run `python build_snapshot.py save before` in
+`src/generate_site`, and `compare before` afterwards. It rebuilds the site from the same
+inputs and shows every row or number that changed. `save` needs the mirror bucket
+reachable (see "Secrets and accounts"). Details are in `docs/CONTRIBUTING.md`.
+
+`src/generate_site/test_inference_fallback.py` is a live test (it scrapes real USAStaffing
+pages with Chromium) and is not in `run_tests.sh`. It scrapes into a temporary folder, so it
+leaves nothing in the repo. Run it with `MAX_INFERRED_SCRAPES=3` for a quick check.
+
+## Secrets and accounts
+
+| What | Where | Used for |
+|---|---|---|
+| `USAJOBS_API_TOKEN` | repo secret | Search API (current postings) |
+| `NETLIFY_AUTH_TOKEN`, `NETLIFY_SITE_ID` | repo secrets | Deploying the site |
+| `GITHUB_TOKEN` | automatic | PRs, merges, issues |
+| `ISSUE_ASSIGNEE` | repo variable (optional) | Who failure issues are assigned to |
+
+**Tied to one person: change these when ownership changes.**
+
+- Failure issues are assigned to `abigailhaddad-2` unless the repository variable
+  `ISSUE_ASSIGNEE` is set (Settings, Secrets and variables, Actions, Variables). Set it to
+  the new owner's GitHub login; the seven workflow spots read it. An invalid login makes
+  issue creation fail.
+- `mirror_listings.py` downloads parquet files from a public Cloudflare R2 bucket
+  (default URL in `mirror_listings.py`; override with the `USAJOBS_MIRROR_URL` environment variable) filled nightly by the personal project
+  `github.com/abigailhaddad/usajobs_historical`. It supplies each posting's latest close
+  date. **If the bucket is unreachable, the site build fails by design** (the local dates
+  are known to be stale). It also fails if the bucket is readable but its newest listing is
+  more than 7 days old (`check_mirror_is_current`), which means that project's nightly job has
+  stopped; the project's own workflows were succeeding on 2026-12-02. That project and bucket need an owner, or the URL needs
+  pointing at one the new owner controls (set `USAJOBS_MIRROR_URL` in the workflows). If `generate_website_json.py` fails locally with
+  "Connection refused" on `r2.dev`, your DNS is probably blocking it. On 2026-12-02 NextDNS
+  on the maintainer's Mac answered `0.0.0.0` for every `*.r2.dev` name (check with
+  `dscacheutil -q host -a name pub-317c58882ec04f329b63842c1eb65b0c.r2.dev`; `dig @1.1.1.1`
+  returned real addresses). Allow `r2.dev` in the filter. The bucket itself was fine and CI
+  built the site that day.
+- The Netlify site is `usajobsloyaltytests.netlify.app`. Check who owns the Netlify team.
+- The daily email is a Google Apps Script in a personal Protect Democracy account; see
+  `Protect-Democracy/loyalty-q-reports` (private).
+
+## What each failure looks like
+
+Failures open a GitHub issue labelled `automated`. Close it when fixed.
+
+| Issue title | Meaning | What to do |
+|---|---|---|
+| Daily Data Update Failed | Collection or `test_data_integrity.py` failed. The PR is not merged. | Read the run log. Tests failing means the data changed shape; do not merge the PR until you know why. |
+| Historical collection incomplete | The USAJobs historical API returned an error (usually 503) mid-pull. | Usually nothing: the next run re-pulls the last 7 days. Check that the dates named in the issue now have normal row counts. |
+| Current collection incomplete | Some occupational series weren't fetched in full, so `data/current_listing.csv` wasn't written. **The 09:00 refresh fails and the email is held** until a complete collection succeeds. | Re-run Daily Data Update (Actions, "Run workflow"). Persisting: the Search API is down or the token expired. |
+| Current API Empty | The Search API returned 0 jobs. | Check the `USAJOBS_API_TOKEN` secret and the API status. |
+| Open Questionnaire Refresh Failed | The 09:00 re-check step failed; `questionnaire_rechecks/` was not updated. | Look for USAStaffing blocking the runner. The re-check re-fetches every open posting daily, so one missed day heals itself. Two in a row: investigate. |
+| Open postings data warnings | Re-check finished, but something is degraded: many fetch failures, FAA questionnaires not re-checked, postings missing from the USAJobs listing, or the ID scan didn't finish. The text of the issue says which. | The same warnings are at the top of that day's email. Usually clears next day. |
+| Pagination Cap Hit | A collection returned exactly 500 or 10,000 rows, the signature of silent truncation. | Investigate before trusting the day's counts. A real coincidence is possible. |
+| Daily Questionnaire Analysis Failed | A step of the 09:00 workflow failed. | Read the run log. |
+| Email and tracker do not match | `check_tracker_matches_email.py` found different open-posting counts between the site and the email's data. | Do not publish numbers until explained. |
+
+## Known quirks
+
+- **jobs.faa.gov** turns away headless browsers. The 09:00 run fetches it through a real
+  Chrome on a virtual display (`xvfb-run`), and that works from a GitHub runner. If
+  `xvfb-run` or Chrome were missing from the runner image, the refresh would continue but
+  FAA questionnaires would keep their last check and the run would warn. The old
+  laptop-based FAA job was retired on 2026-10-29 and is not needed.
+- **Agencies edit questionnaires after posting** and re-open postings under the same
+  control number. That's why the daily re-check exists and why `raw_questionnaires/` is
+  never overwritten.
+- **The USAJobs search sometimes omits open postings for a day** (124 of them on
+  2026-10-23). The pipeline keeps them open if their own page still says so.
+- **`main`'s commit IDs don't match GitHub's pull-request records for older PRs.** For
+  PRs from before about November 2025 through at least September 2026, GitHub lists a
+  merge commit that is not in `main`'s history, while `main` has a commit with the same
+  "Merge pull request #N" message under a different ID. The work is on `main`; the history
+  was rewritten at some point (the two share a common ancestor from 2025-11-06). Don't
+  look for old PRs' commit IDs in `git log`; search by PR number instead. Found while
+  cleaning up branches on 2026-12-02. Branches whose PR head GitHub still holds
+  (`refs/pull/N/head`) were deleted that day; names and IDs are not otherwise recorded
+  in the repo.
+- **Inferred-link corrections are applied the same day** (since 2026-12-02). Before that,
+  `check_inferred_link_owners.py` ran after the final site rebuild, so a link found to
+  belong to another posting stayed published a day longer (posting 894199000 was published
+  on 2026-12-02 with another posting's questionnaire link). The check now runs before the
+  rebuild in `daily-questionnaire-analysis.yml`. Keep it there.
+- **Tests that rewrite files:** `test_questionnaire_artifacts.py` and
+  `test_data_integrity.py` overwrite their baseline JSON at the end of a run. In CI that
+  is intended. Locally, use `./run_tests.sh`, which restores them.
+
+## Things nobody has verified
+
+- Whether the branch protection on `main` still lets `--admin` merges through, if
+  settings are changed. The 09:00 run depends on it.
+- Whether Git LFS storage or bandwidth quota is close to a limit.

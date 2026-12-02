@@ -7,7 +7,9 @@ GitHub Actions step summary. Fails loudly if the AUSA control number 852814700
 does not produce an inferred URL, or if zero inferred URLs scrape successfully.
 """
 import os
+import shutil
 import sys
+import tempfile
 import time
 from pathlib import Path
 
@@ -17,7 +19,7 @@ from extract_questionnaires import (
     extract_questionnaire_links_from_job,
     scrape_questionnaire,
 )
-from questionnaire_utils import get_questionnaire_filepath, RAW_QUESTIONNAIRES_DIR
+from questionnaire_utils import get_questionnaire_filepath
 
 AUSA_CONTROL_NUMBER = 852814700
 AUSA_EXPECTED_URL = 'https://apply.usastaffing.gov/ViewQuestionnaire/12855055'
@@ -125,7 +127,9 @@ def main():
     # --- Scrape a capped sample to verify real success ---
     # Sample only from genuinely-new URLs — re-scraping ones we already have
     # wastes time and hides whether inference is actually producing new data.
-    RAW_QUESTIONNAIRES_DIR.mkdir(parents=True, exist_ok=True)
+    # Scrape into a throwaway folder: this is a live test of inference, and the
+    # questionnaires it fetches shouldn't land in the repo's raw_questionnaires/.
+    scrape_dir = tempfile.mkdtemp(prefix='inference_fallback_')
 
     sample = genuinely_new[:MAX_SCRAPE]
     # Ensure AUSA is in the sample if it's still genuinely new
@@ -142,7 +146,7 @@ def main():
         url = rec['url']
         print(f'[{i}/{len(sample)}] {url}')
         try:
-            text = scrape_questionnaire(url, str(RAW_QUESTIONNAIRES_DIR), timeout_seconds=45, headless=True)
+            text = scrape_questionnaire(url, scrape_dir, timeout_seconds=45, headless=True)
             ok = text is not None and len(text) >= 500
         except Exception as e:
             print(f'    exception: {e}')
@@ -150,6 +154,7 @@ def main():
         scrape_results.append({**rec, 'scrape_ok': ok})
 
     elapsed = time.time() - t0
+    shutil.rmtree(scrape_dir, ignore_errors=True)
     ok_count = sum(1 for r in scrape_results if r['scrape_ok'])
     fail_count = len(scrape_results) - ok_count
     print(f'\nScraped {ok_count}/{len(scrape_results)} successfully in {elapsed:.1f}s')

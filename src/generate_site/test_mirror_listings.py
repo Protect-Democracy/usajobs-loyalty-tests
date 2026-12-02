@@ -7,6 +7,8 @@ Covers:
   reopened date; open postings and postings the mirror lacks are left alone
 - mirror_listings.load_latest_listings: a mirror file that cannot be fetched
   fails the build rather than falling back to stale dates
+- mirror_listings.check_mirror_is_current: a mirror that is readable but has not
+  been updated for over a week fails the build
 - extract_all_links_to_csv: a questionnaire linked from several postings gets a
   row for each posting whose own text links it, and not for an inferred guess
 
@@ -28,7 +30,8 @@ from pathlib import Path
 import pandas as pd
 
 import extract_questionnaires
-from mirror_listings import apply_latest_listing, load_latest_listings, mirror_years
+from mirror_listings import (apply_latest_listing, check_mirror_is_current,
+                             load_latest_listings, mirror_years)
 
 
 def _jobs():
@@ -191,6 +194,35 @@ def test_the_missing_pair_is_added_to_an_existing_csv():
     assert len(out) == 2
 
 
+def test_a_mirror_updated_yesterday_passes():
+    latest = pd.DataFrame({"latest_open": ["2026-11-20", "2026-12-01"]})
+    assert check_mirror_is_current(latest, today="2026-12-02") == 1
+
+
+def test_a_mirror_idle_over_a_weekend_and_holiday_still_passes():
+    latest = pd.DataFrame({"latest_open": ["2026-11-24"]})
+    assert check_mirror_is_current(latest, today="2026-11-30") == 6
+
+
+def test_a_stale_mirror_fails_the_build():
+    latest = pd.DataFrame({"latest_open": ["2026-11-01", "2026-11-12"]})
+    try:
+        check_mirror_is_current(latest, today="2026-12-02")
+    except RuntimeError as e:
+        assert "2026-11-12" in str(e) and "stale" in str(e), str(e)
+    else:
+        raise AssertionError("a 20-day-old mirror should have raised")
+
+
+def test_a_mirror_with_no_dates_fails_the_build():
+    latest = pd.DataFrame({"latest_open": [None, None]})
+    try:
+        check_mirror_is_current(latest, today="2026-12-02")
+    except RuntimeError:
+        return
+    raise AssertionError("an empty mirror should have raised")
+
+
 TESTS = [
     test_closed_posting_takes_the_latest_close_date,
     test_reopened_closed_posting_keeps_its_first_open_date,
@@ -202,6 +234,10 @@ TESTS = [
     test_a_shared_questionnaire_is_credited_to_each_posting_linking_it,
     test_an_inferred_guess_is_not_credited_to_a_second_posting,
     test_the_missing_pair_is_added_to_an_existing_csv,
+    test_a_mirror_updated_yesterday_passes,
+    test_a_mirror_idle_over_a_weekend_and_holiday_still_passes,
+    test_a_stale_mirror_fails_the_build,
+    test_a_mirror_with_no_dates_fails_the_build,
 ]
 
 

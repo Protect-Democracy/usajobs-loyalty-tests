@@ -131,6 +131,18 @@ jobs:
           python refresh_open_questionnaires.py
         fi
 
+    - name: Check whose questionnaires inferred links point to
+      # Each guessed USAStaffing link's questionnaire names its own posting; one naming
+      # another posting is corrected in questionnaire_rechecks/inferred_link_corrections.csv,
+      # which the rebuild below applies the same day (it used to run after the rebuild, so a
+      # wrong link stayed published a day longer). Only new links are looked up.
+      if: always()
+      timeout-minutes: 15
+      continue-on-error: true
+      run: |
+        cd src/generate_site
+        python check_inferred_link_owners.py
+
     - name: Rebuild website JSON with today's re-check
       # The site reports each posting's latest re-checked status, and the first
       # build above ran before today's refresh.
@@ -162,17 +174,6 @@ jobs:
     # email use today's scan. It ran here, after the refresh, until 2026-11-10: then
     # the email always used yesterday's scan, and a blocked scan (2026-11-09) left a
     # day's questionnaires out of the next email.
-
-    - name: Check whose questionnaires inferred links point to
-      # Each guessed USAStaffing link's questionnaire names its own posting; one naming
-      # another posting is corrected in questionnaire_rechecks/inferred_link_corrections.csv,
-      # which tomorrow's site build applies. Only new links are looked up.
-      if: always()
-      timeout-minutes: 15
-      continue-on-error: true
-      run: |
-        cd src/generate_site
-        python check_inferred_link_owners.py
 
     - name: Commit and push to questionnaire-updates branch
       # Only commit if tests passed
@@ -249,7 +250,7 @@ jobs:
 
           [View the workflow run](${context.serverUrl}/${context.repo.owner}/${context.repo.repo}/actions/runs/${context.runId})`,
             labels: ['bug', 'automated'],
-            assignees: ['abigailhaddad-2'],
+            assignees: ['${{ vars.ISSUE_ASSIGNEE || 'abigailhaddad-2' }}'],
           });
 
     - name: Open an issue if today's re-check has warnings
@@ -278,7 +279,7 @@ jobs:
 
           [View the workflow run](${context.serverUrl}/${context.repo.owner}/${context.repo.repo}/actions/runs/${context.runId})`,
             labels: ['bug', 'automated'],
-            assignees: ['abigailhaddad-2'],
+            assignees: ['${{ vars.ISSUE_ASSIGNEE || 'abigailhaddad-2' }}'],
           });
 
     - name: Open an issue if the email and tracker do not match
@@ -296,7 +297,7 @@ jobs:
 
           [View the workflow run](${context.serverUrl}/${context.repo.owner}/${context.repo.repo}/actions/runs/${context.runId})`,
             labels: ['bug', 'automated'],
-            assignees: ['abigailhaddad-2'],
+            assignees: ['${{ vars.ISSUE_ASSIGNEE || 'abigailhaddad-2' }}'],
           });
 
     - name: Open an issue if the run failed
