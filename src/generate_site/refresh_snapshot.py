@@ -30,15 +30,15 @@ Made-up responses. A normal day never fails or returns another posting's questio
 code path nothing reaches can't be checked. So after recording, `save` edits the recording: 3
 questionnaire fetches become HTTP 500 (failed), 2 become 400 (invalid), 55 get another control
 number (not_this_posting where verified), and of the postings made to look unlisted, 2 get a page
-saying the announcement closed and 1 an unreadable page. The counts are in meta.json. These test
+saying the announcement closed and 1 an unreadable page, and the open date on recorded USAJobs pages is
+rewritten to 1, 2 and 3 days after the posting's first close date, three postings each, so the edge of the
+"reopened" rule is tested. The counts are in meta.json. These test
 what the code does with a failure, not what the live sites do.
 
 What is NOT covered:
 - The Chrome re-check of blocked portals (--check-blocked-portals needs a display and a
   real browser). In the replay those questionnaires come out as skipped_blocked_domain.
-- Anything the sample doesn't reach. A code path no sampled posting takes is not tested. Known
-  not to be reached: the boundary of the "reopened" rule (a page opening exactly 2 days after the first
-  close date; changing that 2 to a 3 went unnoticed), and the real Chrome path.
+- Anything the sample doesn't reach. A code path no sampled posting takes is not tested. The real Chrome path is not reached.
 - Row order: a change in the order rows are written is reported ("same lines, different order").
   That is a real change in output, though usually a harmless one.
 - Live-site behaviour. This checks that a code change doesn't change what the code does with
@@ -53,7 +53,7 @@ If a replayed run asks for a URL that wasn't recorded, that request counts as a 
 failure and is listed at the end: a changed set of requests is itself a change in behaviour.
 
 Snapshots live outside the repo, in ~/.cache/loyalty-refresh-snapshots/<name>
-(override with --dir). The seed copy of questionnaire_rechecks/ makes each ~200 MB.
+(override with --dir). `save --sample-size N` samples N postings instead of 200 (a wider check, slower). The seed copy of questionnaire_rechecks/ makes each ~200 MB.
 """
 import argparse
 import base64
@@ -113,6 +113,7 @@ def _order(cn):
 
 
 def pick_sample(listing, open_postings, status, size=SAMPLE_SIZE):
+    k = size / SAMPLE_SIZE   # the strata below are sized for SAMPLE_SIZE; scale them
     """Control numbers to run on, chosen by hash within each stratum so the choice is stable."""
     cns = lambda df: sorted(df['usajobs_control_number'].astype(str), key=_order)
     flagged = open_postings[(open_postings['has_loyalty_q'] == 'True') | (open_postings['has_question_5'] == 'True')]
@@ -120,12 +121,12 @@ def pick_sample(listing, open_postings, status, size=SAMPLE_SIZE):
     blocked = [cn for ids in status.loc[status['fetch_status'] == 'skipped_blocked_domain', 'usajobs_control_numbers']
                for cn in ids.split(';')]
     strata = [
-        ('blocked', sorted(blocked, key=_order), 10),
-        ('flagged', cns(flagged), 30),
-        ('reopened', cns(reopened), 20),
-        ('mentions', cns(listing[listing['mentions_questionnaire'] == 'True']), 60),
+        ('blocked', sorted(blocked, key=_order), int(10 * k)),
+        ('flagged', cns(flagged), int(30 * k)),
+        ('reopened', cns(reopened), int(20 * k)),
+        ('mentions', cns(listing[listing['mentions_questionnaire'] == 'True']), int(60 * k)),
         ('usastaffing', cns(listing[(listing['uses_usastaffing'] == 'True')
-                                    & (listing['mentions_questionnaire'] != 'True')]), 40),
+                                    & (listing['mentions_questionnaire'] != 'True')]), int(40 * k)),
         ('other', cns(listing), size),
     ]
     listed = set(listing['usajobs_control_number'].astype(str))
@@ -141,7 +142,7 @@ def pick_sample(listing, open_postings, status, size=SAMPLE_SIZE):
     return chosen
 
 
-def build_inputs(snap, frozen_date):
+def build_inputs(snap, frozen_date, size=SAMPLE_SIZE):
     """Write the sample listing and the seed (a copy of questionnaire_rechecks/ whose
     open_postings.csv is cut down to the sample, plus a few postings missing from today's listing)."""
     listing = pd.read_csv(LISTING, dtype=str, keep_default_na=False)
@@ -150,7 +151,7 @@ def build_inputs(snap, frozen_date):
         raise SystemExit(f'{LISTING} is from {sorted(dates)}, not {frozen_date}')
     open_postings = pd.read_csv(RECHECKS / 'open_postings.csv', dtype=str, keep_default_na=False)
     status = pd.read_csv(RECHECKS / 'current_status.csv', dtype=str, keep_default_na=False)
-    sample = pick_sample(listing, open_postings, status)
+    sample = pick_sample(listing, open_postings, status, size)
     sample_set = set(sample)
     listing[listing['usajobs_control_number'].isin(sample_set)].to_csv(snap / 'listing.csv', index=False)
 
@@ -165,7 +166,13 @@ def build_inputs(snap, frozen_date):
     future = open_postings['position_close_date'] > frozen_date
     extras = sorted(open_postings.loc[~in_sample & future, 'usajobs_control_number'], key=_order)[:EXTRA_UNLISTED]
     keep = in_sample | open_postings['usajobs_control_number'].isin(extras)
-    open_postings[keep].to_csv(seed / 'open_postings.csv', index=False)
+    seeded = open_postings[keep].copy()
+    # Blank the remembered page open date on some postings so their USAJobs pages are read again
+    # (otherwise last run's answer carries over and the reopened rule never runs on live pages).
+    has_page = seeded.index[(seeded['page_open_date'] != '') & seeded['usajobs_control_number'].isin(sample_set)]
+    for i in sorted(has_page, key=lambda i: _order(seeded.at[i, 'usajobs_control_number']))[:int(40 * size / SAMPLE_SIZE)]:
+        seeded.at[i, 'page_open_date'] = ''
+    seeded.to_csv(seed / 'open_postings.csv', index=False)
 
     # Make the seed look as if some questionnaires changed since last run, so the change-detection
     # path (new text saved, log rows written) runs: a stale hash on 8 fetchable questionnaires,
@@ -315,6 +322,34 @@ def describe_diff(rel, expected_path, actual_path, out, limit=12):
         print(f'     ... {len(diff) - limit} more')
 
 
+def reopen_boundary_faults(log):
+    """The reopened rule counts a posting as reopened when its page's open date is at least 2 days
+    after the first close date. Live pages rarely sit on that edge, so rewrite the open date on
+    recorded pages to first close + 1, +2 and +3 days (three postings each): +1 must not count,
+    +2 and +3 must."""
+    import re
+    pages = {k: v for k, v in log.items()
+             if k.startswith('GET https://www.usajobs.gov/job/') and v and 'body' in v[0]
+             and re.search(rb'"DateDisplay":\s*"Open \d\d/\d\d/\d{4} to', base64.b64decode(v[0]['body']))}
+    cns = {int(k.rsplit('/', 1)[-1]): k for k in pages if k.rsplit('/', 1)[-1].isdigit()}
+    jobs = pd.read_csv(HERE / 'all_jobs_clean.csv', usecols=['usajobs_control_number', 'position_close_date'],
+                       low_memory=False).drop_duplicates('usajobs_control_number')
+    jobs = jobs[jobs['usajobs_control_number'].isin(cns)]
+    first_close = dict(zip(jobs['usajobs_control_number'], pd.to_datetime(jobs['position_close_date'], format='mixed')))
+    done = {1: 0, 2: 0, 3: 0}
+    for cn in sorted(first_close, key=lambda c: _order(c)):
+        days = min(done, key=lambda d: done[d])
+        if done[days] >= 3 or pd.isna(first_close[cn]):
+            continue
+        new = (first_close[cn] + pd.Timedelta(days=days)).strftime('%m/%d/%Y')
+        for out in log[cns[cn]]:
+            body = re.sub(rb'("DateDisplay":\s*"Open )\d\d/\d\d/\d{4}( to)',
+                          lambda m: m.group(1) + new.encode() + m.group(2), base64.b64decode(out['body']), count=1)
+            out['body'] = base64.b64encode(body).decode()
+        done[days] += 1
+    return {f'reopen_page_first_close_plus_{d}_days': n for d, n in done.items()}
+
+
 def inject_faults(path, unlisted):
     """The live sites rarely fail or return another posting's questionnaire, so a recording of a normal
     day never runs those branches. Edit the recording: a few USAStaffing questionnaire responses become
@@ -351,6 +386,7 @@ def inject_faults(path, unlisted):
             else:
                 out['status'], out['body'] = 500, ''
                 counts['unlisted_page_unreadable'] = counts.get('unlisted_page_unreadable', 0) + 1
+    counts.update(reopen_boundary_faults(log))
     with gzip.open(path, 'wt') as f:
         json.dump(log, f)
     return counts
@@ -362,7 +398,7 @@ def save(args):
         shutil.rmtree(snap)
     snap.mkdir(parents=True)
     frozen_date = datetime.now(timezone.utc).date().isoformat()
-    n, extras = build_inputs(snap, frozen_date)
+    n, extras = build_inputs(snap, frozen_date, args.sample_size)
     print(f'{n} sampled postings, {len(extras)} made to look unlisted; recording from the live sites...', flush=True)
     with tempfile.TemporaryDirectory() as d:
         run_refresh(snap, Path(d), frozen_date, 'record')
@@ -422,6 +458,8 @@ def main():
     p.add_argument('action', choices=['save', 'compare'])
     p.add_argument('name')
     p.add_argument('--dir', dest='root', type=Path, default=DEFAULT_ROOT)
+    p.add_argument('--sample-size', type=int, default=SAMPLE_SIZE,
+                   help=f'postings to sample on save (default {SAMPLE_SIZE}); a bigger sample covers more, takes longer')
     args = p.parse_args()
     (save if args.action == 'save' else compare)(args)
 
