@@ -154,6 +154,14 @@ Before refactoring the big files, run `python build_snapshot.py save before` in
 inputs and shows every row or number that changed. `save` needs the mirror bucket
 reachable (see "Secrets and accounts"). Details are in `docs/CONTRIBUTING.md`.
 
+Before changing `refresh_open_questionnaires.py` (the daily re-check of every open posting),
+run `python refresh_snapshot.py save before` in `src/generate_site`, and `compare before`
+afterwards. `save` records real HTTP responses for a sample of 200 postings (about 30 seconds,
+needs the network) and keeps the output; `compare` replays them offline with the date frozen and
+shows every output file that changed. It writes nothing in the repo. It does not cover the
+Chrome check of blocked portals, and the sample includes a few made-up failures so the failure
+paths run (the top of `refresh_snapshot.py` lists exactly what and what is not covered).
+
 `src/generate_site/test_inference_fallback.py` is a live test (it scrapes real USAStaffing
 pages with Chromium) and is not in `run_tests.sh`. It scrapes into a temporary folder, so it
 leaves nothing in the repo. Run it with `MAX_INFERRED_SCRAPES=3` for a quick check.

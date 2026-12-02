@@ -19,9 +19,10 @@ questionnaire_rechecks/). It compares job_postings.json, analysis_data.json,
 all_jobs_clean.csv and all_jobs_stats.json (ignoring the
 generation_date inside it).
 
-What it does not cover: refresh_open_questionnaires.py, extract_questionnaires.py's
-scraping, and the collectors. They fetch live pages, so their output can't be compared
-offline. Their unit tests are in run_tests.sh.
+What it does not cover: extract_questionnaires.py's scraping and the collectors. They
+fetch live pages, so their output can't be compared offline. Their unit tests are in
+run_tests.sh. refresh_open_questionnaires.py has its own record-and-replay check:
+refresh_snapshot.py.
 
 The build downloads close dates from the usajobs_historical mirror, and that changes
 every night. So `save` fetches the mirror files once and keeps them with the snapshot;
