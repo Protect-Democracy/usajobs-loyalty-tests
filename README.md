@@ -16,8 +16,14 @@ official USAJobs project**.
 ## Taking over, or something broke?
 
 Read **[docs/HANDOFF.md](./docs/HANDOFF.md)**. It has the daily schedule, what each
-workflow does, which secrets and accounts it depends on, and what each automated failure
-issue means and how to fix it.
+workflow does, which secrets and accounts it depends on, what each automated failure
+issue means and how to fix it, and a one-line description of every script.
+
+The part that surprises people: some postings don't link their questionnaire, so the code
+*goes looking* (guessing from the announcement number, reading the posting's page, walking
+USAStaffing's numbered questionnaires) and then checks every guess against the questionnaire's
+own posting. That is explained, with the reasons, in HANDOFF's
+[How questionnaires that aren't linked get found](./docs/HANDOFF.md#how-questionnaires-that-arent-linked-get-found).
 
 ## How it runs
 
@@ -28,8 +34,11 @@ Everything runs in GitHub Actions, daily (times UTC):
 07:00  daily-data-update           collect postings -> data/*.parquet   (tests, PR, auto-merge)
 09:00  daily-questionnaire-analysis  re-fetch every open posting's questionnaire,
                                    rebuild the site JSON, run checks, merge, then:
-       deploy-site                 publish src/public/ to Netlify
+       deploy-site                 publish src/public/ to Netlify (it runs on every push to main)
 ```
+
+To look at a run before it publishes, set the repository variable `PUBLISH_MODE` to `hold`
+(see HANDOFF, "Holding a run for review"). Every pull request runs `./run_tests.sh`.
 
 If a run fails, an issue labelled `automated` is opened. The daily email built on this data
 lives in a separate private repo (see HANDOFF).

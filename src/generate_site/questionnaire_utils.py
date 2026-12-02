@@ -315,6 +315,9 @@ def questionnaire_links_for_posting(direct_links, mentions_questionnaire, uses_u
     """A posting's questionnaire links: the ones in its text, else a guess from its
     announcement number, else one found on its rendered USAJobs page.
 
+    Why this exists, what each fallback is, and how guesses are verified: docs/HANDOFF.md,
+    "How questionnaires that aren't linked get found". Read that before changing this.
+
     Returns (links, inferred_from_announcement, inferred_from_posting_html). Used both
     when a posting is first collected (extract_questionnaires.py) and in the daily
     refresh of every open posting (refresh_open_questionnaires.py), so the two agree.

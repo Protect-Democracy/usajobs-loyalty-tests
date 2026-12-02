@@ -6,6 +6,14 @@ what it depends on, and what each failure looks like.
 Written 2026-12-02, from the code, the workflows, and the run history of that day. Where
 something below could not be checked, it says so.
 
+**Contents:** [What it does](#what-it-does) · [The daily run](#the-daily-run) ·
+[How questionnaires that aren't linked get found](#how-questionnaires-that-arent-linked-get-found)
+(the least obvious part) · [Holding a run for review](#holding-a-run-for-review) ·
+[Where things live](#where-things-live) · [Every script, one line each](#every-script-one-line-each) ·
+[The other repo: the daily email](#the-other-repo-the-daily-email) ·
+[Running it yourself](#running-it-yourself) · [Secrets and accounts](#secrets-and-accounts) ·
+[What each failure looks like](#what-each-failure-looks-like) · [Known quirks](#known-quirks)
+
 ## What it does
 
 Every day it collects federal job postings from USAJobs, downloads each posting's
@@ -23,8 +31,9 @@ All times UTC. Everything runs in GitHub Actions; nothing needs a laptop.
 |---|---|---|
 | 06:30 | `usastaffing-id-scan.yml` | Walks new USAStaffing questionnaire IDs (about 3,000 requests) to learn which posting each belongs to. Commits `usastaffing_ids.csv` through a `usastaffing-ids` branch and PR that it merges itself. If USAStaffing refuses the runner (HTTP 403) it keeps what it found, waits 10 minutes, and re-runs itself on a fresh runner, up to 3 attempts, all before 09:00. |
 | 07:00 | `daily-data-update.yml` | Collects current postings (Search API) and the last 7 days of historical postings. Runs `test_data_integrity.py`. Pushes branch `data-updates`, opens a PR, auto-merges it if tests pass. |
-| 09:00 | `daily-questionnaire-analysis.yml` | Extracts questionnaires, re-fetches the questionnaire of **every open posting**, rebuilds the website JSON, runs the checks, pushes branch `questionnaire-updates`, merges its PR, then dispatches `deploy-site.yml`. |
-| after 09:00 | `deploy-site.yml` | Publishes `src/public/` to Netlify. Only triggered by the 09:00 run (or by hand). |
+| 09:00 | `daily-questionnaire-analysis.yml` | Extracts questionnaires, re-fetches the questionnaire of **every open posting**, rebuilds the website JSON, runs the checks, pushes branch `questionnaire-updates`, merges its PR, then dispatches `deploy-site.yml`. If the repository variable `PUBLISH_MODE` is `hold`, it stops before the merge and leaves the PR open with a summary (see "Holding a run for review"). |
+| after 09:00, and on **every push to `main`** | `deploy-site.yml` | Publishes `src/public/` to Netlify. It fires on any push to `main`, not only the 09:00 run (also by hand), so merging any pull request redeploys the site. That republishes whatever JSON is committed on `main`; only the 09:00 run changes it. |
+| on every pull request into `main` | `tests.yml` | Runs `./run_tests.sh`. |
 | after 07:00 and 09:00 runs | `notify-on-pipeline-failure.yml` | Safety net. If either daily workflow ends in failure, including a killed runner, it opens an issue. |
 | from 06:00 ET | (private repo) | The emailed report, sent once the day's `last_run.json` is dated today. See "The other repo" below. |
 
@@ -122,6 +131,44 @@ numbers change; this section describes how it works, not how many.
 extractor appends to it automatically and skips them. It is a silent exclusion that has
 hidden live questionnaires before (see below), so if a posting has no questionnaire and
 you expected one, look there.
+
+## Every script, one line each
+
+`daily` = runs in the scheduled workflows. `manual` = you run it by hand. `test` = part of
+`run_tests.sh` (offline, also run on every pull request).
+
+**`src/generate_data/`: collecting postings**
+
+| File | Status | What it does |
+|---|---|---|
+| `run_data_pipeline.py` | daily (07:00) | Entry point: current postings plus the last 7 days of historical ones. |
+| `collect_current_data.py` | daily | USAJobs Search API, one occupational series at a time (the API caps a query at 10,000 results). |
+| `collect_data.py` | daily | USAJobs Historical API into the yearly parquet files. |
+| `cap_alert.py` | daily | Tripwire: an exact count of 500 or 10,000 looks like silent pagination truncation and opens an issue. |
+| `test_collect_data_units.py`, `test_data_integrity.py` | test | Collector unit tests (API mocked); today's data vs `data_baseline.json`. |
+| `run_single.sh`, `run_parallel.sh`, `monitor_parallel.sh` | manual | Historical backfill for a date range or several years in tmux, and a progress display. |
+| `backfill_drop_descriptor.py` | one-time, done | Dropped the raw posting blob from the current-jobs parquets (it was 98.9% of the bytes and ran the runner out of memory). Kept as a record; nothing calls it. |
+
+**`src/generate_site/`: questionnaires and the site**
+
+| File | Status | What it does |
+|---|---|---|
+| `run_questionnaire_pipeline.py` | daily (09:00) | Entry point: runs `extract_questionnaires.py`, then `generate_website_json.py`. (The workflow then runs the refresh and rebuilds the JSON once more with today's re-check.) |
+| `extract_questionnaires.py` | daily | Finds questionnaire links in the new postings (`questionnaire_links.csv`) and scrapes each questionnaire once into `raw_questionnaires/`. |
+| `questionnaire_utils.py` | daily | Shared fetching, text cleanup, and `questionnaire_links_for_posting`, the "how unlinked questionnaires get found" logic. |
+| `refresh_open_questionnaires.py` | daily | Re-fetches every open posting's questionnaire and finds its links from scratch; writes `questionnaire_rechecks/`. |
+| `recheck_blocked_portals.py` | daily | Reads portals that block scripts (jobs.faa.gov) through a real Chrome on a virtual display; called by the refresh with `--check-blocked-portals`. |
+| `scan_usastaffing_ids.py` | daily (06:30) | Walks new USAStaffing questionnaire IDs to learn which posting owns each. |
+| `check_inferred_link_owners.py` | daily, test | Checks every guessed link against the questionnaire's own control number and writes corrections. |
+| `generate_website_json.py`, `generate_all_jobs_data.py` | daily | Build `src/public/*.json` and `all_jobs_clean.csv` (the first runs the second as a subprocess). |
+| `mirror_listings.py` | daily | Fetches close dates from the `usajobs_historical` mirror; the build fails if the mirror is more than 7 days stale. |
+| `check_tracker_matches_email.py` | daily, test | Checks the site's counts agree with the data the email reads. |
+| `test_*.py` | test | Unit tests and the artifact/baseline checks. `test_inference_fallback.py` is the exception: it scrapes live pages with Chromium and runs only by hand or on manual dispatch. |
+| `backfill_blocked_portal_questionnaires.py` | manual | Backfills blocked-portal questionnaires from a Chrome you started yourself (the README's "Known limitations" has the steps). |
+| `build_snapshot.py`, `refresh_snapshot.py`, `extract_snapshot.py` | manual | Before/after checks for refactoring the site build, the daily re-check, and the extraction. See "Running it yourself". |
+
+`src/job_fields.py` flattens a raw posting into the pipeline's columns. `.github/scripts/` holds
+the workflows' helpers (`gh_api_retry.sh`, `review_summary.py`).
 
 ## The other repo: the daily email
 
