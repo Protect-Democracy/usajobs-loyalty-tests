@@ -54,11 +54,6 @@ cd src/generate_data && python run_data_pipeline.py          # collect postings
 cd src/generate_site && python run_questionnaire_pipeline.py # questionnaire analysis
 ```
 
-**Careful with the second one.** Run locally (not in GitHub Actions), if its extraction
-step dies partway after finding new links, it will `git commit` and `git push`
-`questionnaire_links.csv` on whatever branch you have checked out. Run it from a scratch
-branch, or expect a push. (It never does this in CI.)
-
 Historical backfill, one year or several:
 
 ```bash

@@ -170,7 +170,9 @@ afterwards (`git status` shows them as untracked).
   (default URL in `mirror_listings.py`; override with the `USAJOBS_MIRROR_URL` environment variable) filled nightly by the personal project
   `github.com/abigailhaddad/usajobs_historical`. It supplies each posting's latest close
   date. **If the bucket is unreachable, the site build fails by design** (the local dates
-  are known to be stale). That project and bucket need an owner, or the URL needs
+  are known to be stale). It also fails if the bucket is readable but its newest listing is
+  more than 7 days old (`check_mirror_is_current`), which means that project's nightly job has
+  stopped; the project's own workflows were succeeding on 2026-12-02. That project and bucket need an owner, or the URL needs
   pointing at one the new owner controls (set `USAJOBS_MIRROR_URL` in the workflows). If `generate_website_json.py` fails locally with
   "Connection refused" on `r2.dev`, check your DNS: an ad or tracker blocker can null-route
   `*.r2.dev` (this happened on 2026-12-02: the local resolver returned 0.0.0.0 while 1.1.1.1
@@ -207,10 +209,6 @@ Failures open a GitHub issue labelled `automated`. Close it when fixed.
   never overwritten.
 - **The USAJobs search sometimes omits open postings for a day** (124 of them on
   2026-10-23). The pipeline keeps them open if their own page still says so.
-- **`run_questionnaire_pipeline.py` can push from your machine.** Outside GitHub Actions,
-  if its extraction step fails after finding new links, it commits and pushes
-  `questionnaire_links.csv` on the current branch (around line 39). Guarded off in CI by
-  `GITHUB_ACTIONS`. Run it from a scratch branch.
 - **Tests that rewrite files:** `test_questionnaire_artifacts.py` and
   `test_data_integrity.py` overwrite their baseline JSON at the end of a run. In CI that
   is intended. Locally, use `./run_tests.sh`, which restores them.

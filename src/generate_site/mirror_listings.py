@@ -76,6 +76,32 @@ def load_latest_listings(years, base_url=MIRROR, session=None):
                .reset_index(drop=True))
 
 
+MAX_MIRROR_AGE_DAYS = 7
+
+
+def check_mirror_is_current(latest, max_age_days=MAX_MIRROR_AGE_DAYS, today=None):
+    """Raise if the mirror has stopped updating.
+
+    load_latest_listings only notices a mirror it cannot read. A mirror that is
+    reachable but whose nightly job has died would hand back close dates that are
+    weeks old, which is the staleness this module exists to avoid. The newest open
+    date among all its listings is a day or two old when it is being kept up
+    (weekends and holidays included); older than max_age_days means it is not.
+    """
+    today = pd.Timestamp(today or date.today())
+    newest = pd.to_datetime(latest["latest_open"], errors="coerce").max()
+    if pd.isna(newest):
+        raise RuntimeError("usajobs_historical mirror has no readable open dates; "
+                           "not building with stale close dates")
+    age = (today - newest).days
+    if age > max_age_days:
+        raise RuntimeError(
+            f"usajobs_historical mirror's newest listing opened {newest.date()}, "
+            f"{age} days ago (limit {max_age_days}): its nightly update has "
+            f"stopped; not building with stale close dates")
+    return age
+
+
 def apply_latest_listing(jobs, latest, is_open):
     """Close and re-opened dates for postings not open today.
 

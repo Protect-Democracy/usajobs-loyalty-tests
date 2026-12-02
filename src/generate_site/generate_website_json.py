@@ -524,9 +524,11 @@ def main():
     # closed posting re-opened under the same control number gets its latest
     # listing's open date as its reopened date; the open date shown stays the
     # first one, as for open postings. No fallback: a failed read fails the build.
-    from mirror_listings import apply_latest_listing, load_latest_listings, mirror_years
+    from mirror_listings import (apply_latest_listing, check_mirror_is_current,
+                                 load_latest_listings, mirror_years)
     latest = load_latest_listings(mirror_years(
         pd.to_datetime(all_jobs_for_display['position_open_date'], format='mixed', errors='coerce').min()))
+    check_mirror_is_current(latest)
     all_jobs_for_display, mirror_counts = apply_latest_listing(
         all_jobs_for_display, latest, all_jobs_for_display['is_open'])
     print(f"Closed postings: {mirror_counts['closed']:,}; dated from the mirror: "
