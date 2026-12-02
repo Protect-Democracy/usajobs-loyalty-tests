@@ -11,9 +11,9 @@
 # tests rewrite a tracked baseline file for "the next run" (CI commits those;
 # you don't want to), so this restores them afterwards.
 #
-# Not included, on purpose: src/generate_site/test_inference_fallback.py. It scrapes
-# live USAStaffing pages and writes ~50 files into raw_questionnaires/ (CI runs it
-# only on manual dispatch).
+# Not included, on purpose: src/generate_site/test_inference_fallback.py. It scrapes live
+# USAStaffing pages with Chromium (into a temporary folder), and CI runs it only on manual
+# dispatch.
 set -u
 cd "$(dirname "$0")"
 PY="${PYTHON:-python3}"

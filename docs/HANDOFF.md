@@ -154,9 +154,9 @@ Before refactoring the big files, run `python build_snapshot.py save before` in
 inputs and shows every row or number that changed. `save` needs the mirror bucket
 reachable (see "Secrets and accounts"). Details are in `docs/CONTRIBUTING.md`.
 
-Do not run `src/generate_site/test_inference_fallback.py` casually. It scrapes live
-USAStaffing pages and writes about 50 files into `raw_questionnaires/`. Delete them
-afterwards (`git status` shows them as untracked).
+`src/generate_site/test_inference_fallback.py` is a live test (it scrapes real USAStaffing
+pages with Chromium) and is not in `run_tests.sh`. It scrapes into a temporary folder, so it
+leaves nothing in the repo. Run it with `MAX_INFERRED_SCRAPES=3` for a quick check.
 
 ## Secrets and accounts
 
@@ -165,12 +165,14 @@ afterwards (`git status` shows them as untracked).
 | `USAJOBS_API_TOKEN` | repo secret | Search API (current postings) |
 | `NETLIFY_AUTH_TOKEN`, `NETLIFY_SITE_ID` | repo secrets | Deploying the site |
 | `GITHUB_TOKEN` | automatic | PRs, merges, issues |
+| `ISSUE_ASSIGNEE` | repo variable (optional) | Who failure issues are assigned to |
 
 **Tied to one person: change these when ownership changes.**
 
-- Failure issues are assigned to `abigailhaddad-2`: seven places,
-  `grep -rn "assignees" .github/workflows`. Replace them all with the new owner's login.
-  (An invalid login makes issue creation fail, so don't leave a placeholder.)
+- Failure issues are assigned to `abigailhaddad-2` unless the repository variable
+  `ISSUE_ASSIGNEE` is set (Settings, Secrets and variables, Actions, Variables). Set it to
+  the new owner's GitHub login; the seven workflow spots read it. An invalid login makes
+  issue creation fail.
 - `mirror_listings.py` downloads parquet files from a public Cloudflare R2 bucket
   (default URL in `mirror_listings.py`; override with the `USAJOBS_MIRROR_URL` environment variable) filled nightly by the personal project
   `github.com/abigailhaddad/usajobs_historical`. It supplies each posting's latest close
@@ -216,13 +218,11 @@ Failures open a GitHub issue labelled `automated`. Close it when fixed.
   never overwritten.
 - **The USAJobs search sometimes omits open postings for a day** (124 of them on
   2026-10-23). The pipeline keeps them open if their own page still says so.
-- **A newly dropped inferred link goes live one day late.** In the 09:00 workflow,
-  `check_inferred_link_owners.py` runs *after* the final rebuild of the site JSON. A link it
-  finds to belong to another posting is written to `inferred_link_corrections.csv` that day,
-  but `generate_website_json.py` only applies it on the next day's build. Example: on
-  2026-12-02 posting 894199000 was published with another posting's questionnaire link
-  (12126191, which belongs to 750148700), and a rebuild the same day from the same commit
-  dropped it. Moving the check before the rebuild would close the gap; that has not been done.
+- **Inferred-link corrections are applied the same day** (since 2026-12-02). Before that,
+  `check_inferred_link_owners.py` ran after the final site rebuild, so a link found to
+  belong to another posting stayed published a day longer (posting 894199000 was published
+  on 2026-12-02 with another posting's questionnaire link). The check now runs before the
+  rebuild in `daily-questionnaire-analysis.yml`. Keep it there.
 - **Tests that rewrite files:** `test_questionnaire_artifacts.py` and
   `test_data_integrity.py` overwrite their baseline JSON at the end of a run. In CI that
   is intended. Locally, use `./run_tests.sh`, which restores them.
