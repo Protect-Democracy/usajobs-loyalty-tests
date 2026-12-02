@@ -158,6 +158,32 @@ reachable (see "Secrets and accounts"). Details are in `docs/CONTRIBUTING.md`.
 pages with Chromium) and is not in `run_tests.sh`. It scrapes into a temporary folder, so it
 leaves nothing in the repo. Run it with `MAX_INFERRED_SCRAPES=3` for a quick check.
 
+## Holding a run for review
+
+For the first few daily runs after a refactor (or any time you want to look before it goes live),
+set the repository variable `PUBLISH_MODE` to `hold`:
+
+    gh variable set PUBLISH_MODE --body hold -R Protect-Democracy/usajobs-loyalty-tests
+
+The daily run then does everything except publish. Its pull request ("Questionnaire analysis
+update") stays open, with a comment listing what it would change against what is live now: counts,
+postings that gained or lost the Loyalty Q or Question 5, postings that appeared or dropped out,
+which recorded fields changed and how many, and the run's warnings
+(`.github/scripts/review_summary.py`).
+
+Nothing is published while it is held: the site deploys on a push to `main`, and the email
+(which reads `main`) waits for today's data to be there, then sends a "held" alert to the alert
+address. To publish, read the comment, and merge the pull request. The site deploys, and the email
+sends within the hour. To see the email first, download the pull request's `open_postings.csv` and
+run `node apps_script/test/report.test.js path/to/open_postings.csv` in the private reports repo; it
+writes `sample_email.html`.
+
+Things to know: the next day's run starts again from `main`, so a held run that is never merged is
+replaced by the next one, and the "changed today" counts compare with the last *published* state, not
+yesterday's held one. To go back to publishing automatically: `gh variable delete PUBLISH_MODE`.
+The data-update workflow (`daily-data-update.yml`) also merges to `main` on its own; it does not
+produce the site JSON or the email data, so it is not held.
+
 ## Secrets and accounts
 
 | What | Where | Used for |

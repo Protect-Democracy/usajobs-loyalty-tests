@@ -203,8 +203,30 @@ jobs:
           "Questionnaire analysis update - $(date +'%Y-%m-%d')" \
           "Automated questionnaire analysis update"
 
+    # Repository variable PUBLISH_MODE = hold: do not merge. The pull request stays open with a
+    # summary of what it would change, and nothing is published (the site deploys on a push to main,
+    # and the daily email waits for today's data to be on main). A person reads the summary and
+    # merges the pull request to publish. Unset or any other value: merge and deploy as always.
+    # See docs/HANDOFF.md, "Holding a run for review".
+    - name: Hold for review instead of publishing
+      if: env.CHANGES_MADE == 'true' && steps.questionnaire_tests.outcome == 'success' && vars.PUBLISH_MODE == 'hold'
+      run: |
+        source .github/scripts/gh_api_retry.sh
+        sleep 10
+        PR_NUMBER=$(gh pr list --base main --head questionnaire-updates --json number --jq '.[0].number')
+        git fetch origin main
+        git lfs fetch origin main --include=src/public/analysis_data.json   # the live copy, to compare
+        python .github/scripts/review_summary.py --base origin/main > "$RUNNER_TEMP/review.md"
+        cat "$RUNNER_TEMP/review.md" >> "$GITHUB_STEP_SUMMARY"
+        if [ -n "$PR_NUMBER" ]; then
+          gh_retry gh pr comment "$PR_NUMBER" --body-file "$RUNNER_TEMP/review.md"
+        fi
+        echo "Held for review: PR #${PR_NUMBER:-?} is not merged, so nothing is published."
+      env:
+        GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+
     - name: Merge PR and dispatch deploy
-      if: env.CHANGES_MADE == 'true' && steps.questionnaire_tests.outcome == 'success'
+      if: env.CHANGES_MADE == 'true' && steps.questionnaire_tests.outcome == 'success' && vars.PUBLISH_MODE != 'hold'
       run: |
         source .github/scripts/gh_api_retry.sh
 
