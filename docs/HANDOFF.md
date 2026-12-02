@@ -161,6 +161,14 @@ needs the network) and keeps the output; `compare` replays them offline with the
 shows every output file that changed. It writes nothing in the repo. It does not cover the
 Chrome check of blocked portals, and the sample includes a few made-up failures so the failure
 paths run (the top of `refresh_snapshot.py` lists exactly what and what is not covered).
+`save --sample-size 1500` makes a wider check (about 2 minutes); `extract_snapshot.py save --scale 4` likewise.
+
+`python extract_snapshot.py save before` / `compare before` does the same for
+`extract_questionnaires.py` (finding questionnaire links in the job data, scraping the
+questionnaires): it keeps a sample of job rows and a sample of recorded responses, runs the real
+code in a temporary folder, and diffs `questionnaire_links.csv`, the scraped texts and
+`questionnaire_known_bad.txt`. It does not cover `main()`'s choice of what to scrape, the browser
+fallback, or anything the sample doesn't reach (see the top of the file).
 
 `src/generate_site/test_inference_fallback.py` is a live test (it scrapes real USAStaffing
 pages with Chromium) and is not in `run_tests.sh`. It scrapes into a temporary folder, so it
