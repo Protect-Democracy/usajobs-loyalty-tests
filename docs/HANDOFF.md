@@ -218,6 +218,15 @@ Failures open a GitHub issue labelled `automated`. Close it when fixed.
   never overwritten.
 - **The USAJobs search sometimes omits open postings for a day** (124 of them on
   2026-10-23). The pipeline keeps them open if their own page still says so.
+- **`main`'s commit IDs don't match GitHub's pull-request records for older PRs.** For
+  PRs from before about November 2025 through at least September 2026, GitHub lists a
+  merge commit that is not in `main`'s history, while `main` has a commit with the same
+  "Merge pull request #N" message under a different ID. The work is on `main`; the history
+  was rewritten at some point (the two share a common ancestor from 2025-11-06). Don't
+  look for old PRs' commit IDs in `git log`; search by PR number instead. Found while
+  cleaning up branches on 2026-12-02. Branches whose PR head GitHub still holds
+  (`refs/pull/N/head`) were deleted that day; names and IDs are not otherwise recorded
+  in the repo.
 - **Inferred-link corrections are applied the same day** (since 2026-12-02). Before that,
   `check_inferred_link_owners.py` ran after the final site rebuild, so a link found to
   belong to another posting stayed published a day longer (posting 894199000 was published
