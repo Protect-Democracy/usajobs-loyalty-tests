@@ -4,12 +4,12 @@
   "listed_postings_not_in_job_data": 0,
   "links_added": 0,
   "links_removed": 0,
-  "postings_no_longer_listed": 63,
+  "postings_no_longer_listed": 0,
   "questionnaires": 10783,
   "fetched_ok": 10668,
   "failed": 0,
   "skipped_blocked_domain": 115,
-  "changed_today": 181,
+  "changed_today": 122,
   "with_loyalty_q": 12,
   "with_new_wording": 5194,
   "with_question_5": 8,
@@ -21,9 +21,7 @@
   "open_postings_reopened_today_with_loyalty_q": 0,
   "open_postings_not_listed_today": 0,
   "open_postings_not_listed_today_with_loyalty_q": 0,
-  "unlisted_outcomes": {
-    "closed_early": 63
-  },
+  "unlisted_outcomes": {},
   "blocked_portal_last_checked": "2026-12-02",
   "blocked_portal_check": {
     "questionnaires": 115,
