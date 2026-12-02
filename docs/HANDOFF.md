@@ -174,9 +174,11 @@ afterwards (`git status` shows them as untracked).
   more than 7 days old (`check_mirror_is_current`), which means that project's nightly job has
   stopped; the project's own workflows were succeeding on 2026-12-02. That project and bucket need an owner, or the URL needs
   pointing at one the new owner controls (set `USAJOBS_MIRROR_URL` in the workflows). If `generate_website_json.py` fails locally with
-  "Connection refused" on `r2.dev`, check your DNS: an ad or tracker blocker can null-route
-  `*.r2.dev` (this happened on 2026-12-02: the local resolver returned 0.0.0.0 while 1.1.1.1
-  returned real addresses). The bucket itself was fine and CI built the site that day.
+  "Connection refused" on `r2.dev`, your DNS is probably blocking it. On 2026-12-02 NextDNS
+  on the maintainer's Mac answered `0.0.0.0` for every `*.r2.dev` name (check with
+  `dscacheutil -q host -a name pub-317c58882ec04f329b63842c1eb65b0c.r2.dev`; `dig @1.1.1.1`
+  returned real addresses). Allow `r2.dev` in the filter. The bucket itself was fine and CI
+  built the site that day.
 - The Netlify site is `usajobsloyaltytests.netlify.app`. Check who owns the Netlify team.
 - The daily email is a Google Apps Script in a personal Protect Democracy account; see
   `Protect-Democracy/loyalty-q-reports` (private).
