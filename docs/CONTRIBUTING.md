@@ -90,3 +90,6 @@ python refresh_snapshot.py compare before   # offline; replays them with the dat
 
 The top of `refresh_snapshot.py` lists what the sample covers, the made-up failures it adds, and
 what is not covered.
+
+`extract_questionnaires.py` has the same pair (`python extract_snapshot.py save before` /
+`compare before`); its docstring says what it covers.
