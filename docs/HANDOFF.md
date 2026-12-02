@@ -240,6 +240,12 @@ sends within the hour. To see the email first, download the pull request's `open
 run `node apps_script/test/report.test.js path/to/open_postings.csv` in the private reports repo; it
 writes `sample_email.html`.
 
+**Do not forget to turn it off.** While `PUBLISH_MODE` is `hold`, nobody publishes unless a person
+merges the pull request: the site and the email stop updating. Check with
+`gh variable list -R Protect-Democracy/usajobs-loyalty-tests`; if `PUBLISH_MODE` is listed and you are
+not deliberately holding, run `gh variable delete PUBLISH_MODE -R Protect-Democracy/usajobs-loyalty-tests`.
+(If the email says "report held" every day, this is the first thing to check.)
+
 Things to know: the next day's run starts again from `main`, so a held run that is never merged is
 replaced by the next one, and the "changed today" counts compare with the last *published* state, not
 yesterday's held one. To go back to publishing automatically: `gh variable delete PUBLISH_MODE`.

@@ -38,7 +38,8 @@ Everything runs in GitHub Actions, daily (times UTC):
 ```
 
 To look at a run before it publishes, set the repository variable `PUBLISH_MODE` to `hold`
-(see HANDOFF, "Holding a run for review"). Every pull request runs `./run_tests.sh`.
+(see HANDOFF, "Holding a run for review"). **While it is set, nothing publishes until someone merges
+the run's pull request; delete it to go back to automatic.** Every pull request runs `./run_tests.sh`.
 
 If a run fails, an issue labelled `automated` is opened. The daily email built on this data
 lives in a separate private repo (see HANDOFF).
