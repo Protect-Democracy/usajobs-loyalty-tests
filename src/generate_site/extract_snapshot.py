@@ -36,7 +36,10 @@ Made-up responses. The live sites rarely fail, and a normal day never returns an
 posting's questionnaire, so after recording, `save` edits the recording: 3 USAStaffing questionnaire
 fetches become HTTP 500 (-> failed), 2 more on guessed links (-> failed and blacklisted), 2 become 400 (-> "doesn't exist", blacklisted), and for 4
 guessed links the posting's announcement number is replaced inside the response (-> announcement
-mismatch, discarded). The counts are in meta.json. They test what the code does with a failure,
+mismatch, discarded), and three Monster pages are replaced by pages of 454, 499 and 504 characters
+(the code rejects under 500; a rejected page is also served on the new host, which the code tries next). Copies of some sampled postings under new control numbers are added so the
+"second posting for the same questionnaire" rule runs. The counts are in meta.json. `save --scale N`
+multiplies every sample size by N (a wider check, slower). They test what the code does with a failure,
 not what the live sites do.
 
 What is NOT covered:
@@ -44,9 +47,7 @@ What is NOT covered:
   the time limit, the thread pool, and Ctrl+C handling. The scraping call here is one link at a time.
 - The Playwright (browser) fallback. It is replaced by one that always fails, in the recording
   and in the replay, so a questionnaire whose API fetch fails comes out as failed.
-- Anything the sample doesn't reach, and live-site behaviour. Known not to be reached: the Monster
-  page-size threshold (no sampled Monster page is near 500 characters; changing 500 to 400 went
-  unnoticed) and the rule that a second posting is credited a guessed link (changing it went unnoticed).
+- Anything the sample doesn't reach, and live-site behaviour.
 
 If a replayed run asks for a URL that wasn't recorded, that request counts as a connection failure
 and is listed at the end: a changed set of requests is itself a change in behaviour.
@@ -78,6 +79,7 @@ DEFAULT_ROOT = Path.home() / '.cache' / 'loyalty-extract-snapshots'
 DATA = HERE / '../../data'
 FROZEN = datetime(2026, 12, 2, 12, 0, 0)
 SCRAPE_SAMPLE = 80
+SCALE = 1   # set from --scale: multiplies every sample size below
 CURRENT_PARQUET, HISTORICAL_PARQUET = 'current_jobs_2026.parquet', 'historical_jobs_2026.parquet'
 
 
@@ -94,12 +96,22 @@ def build_inputs(snap):
     has_links = cur['questionnaireLinks'].fillna('').map(lambda s: s not in ('', '[]'))
     key = 'usajobsControlNumber'
     parts = [
-        by_hash(cur[has_links & ~cur['hasMonsterLink'].fillna(False).astype(bool)], key, 120),
-        by_hash(cur[has_links & cur['hasMonsterLink'].fillna(False).astype(bool)], key, 30),
-        by_hash(cur[~has_links & cur['mentionsQuestionnaire'].fillna(False).astype(bool)], key, 80),
-        by_hash(cur[~has_links & ~cur['mentionsQuestionnaire'].fillna(False).astype(bool)], key, 40),
+        by_hash(cur[has_links & ~cur['hasMonsterLink'].fillna(False).astype(bool)], key, 120 * SCALE),
+        by_hash(cur[has_links & cur['hasMonsterLink'].fillna(False).astype(bool)], key, 30 * SCALE),
+        by_hash(cur[~has_links & cur['mentionsQuestionnaire'].fillna(False).astype(bool)], key, 80 * SCALE),
+        by_hash(cur[~has_links & ~cur['mentionsQuestionnaire'].fillna(False).astype(bool)], key, 40 * SCALE),
     ]
-    sample = pd.concat(parts)
+    # A second posting for the same questionnaire: copies of some sampled postings under a new control
+    # number (same announcement and page, so they find the same link). A copy of a posting with a link
+    # in its text is credited that link from its own text; a copy of a guessed one is not credited again.
+    copies = pd.concat([parts[0].head(5 * SCALE), parts[2].head(15 * SCALE)]).copy()
+    for col in (key, 'usajobs_control_number'):
+        if col in copies:
+            was_text = not pd.api.types.is_numeric_dtype(copies[col])
+            copies[col] = pd.to_numeric(copies[col]).astype('int64') + 1_000_000_000
+            if was_text:
+                copies[col] = copies[col].astype(str)
+    sample = pd.concat(parts + [copies])
     sample.to_parquet(data / CURRENT_PARQUET)
     hist = pd.read_parquet(DATA / HISTORICAL_PARQUET)
     hist = hist[pd.to_datetime(hist['positionOpenDate']) >= '2025-06-01']
@@ -111,12 +123,12 @@ def build_inputs(snap):
     cns = set(sample[key].astype(str))
     links = pd.read_csv(HERE / 'questionnaire_links.csv', dtype=str, keep_default_na=False)
     mine = links[links['usajobs_control_number'].isin(cns)]
-    seed_rows = by_hash(mine.reset_index(drop=True), 'usajobs_control_number', 30)
+    seed_rows = by_hash(mine.reset_index(drop=True), 'usajobs_control_number', 30 * SCALE)
     seed_rows.to_csv(start / 'questionnaire_links.csv', index=False)
     n_texts = 0
     for url in seed_rows['questionnaire_url']:
         src = HERE / 'raw_questionnaires' / _filename(url)
-        if src.exists() and n_texts < 10:
+        if src.exists() and n_texts < 10 * SCALE:
             shutil.copy2(src, start / 'raw_questionnaires' / src.name)
             n_texts += 1
     return len(sample), len(seed_rows), n_texts
@@ -173,9 +185,10 @@ def pick_scrape_sample(links):
     inferred = links['inferred_from_announcement'].fillna(False).astype(bool) | \
         links['inferred_from_posting_html'].fillna(False).astype(bool)
     monster = links['questionnaire_url'].str.contains('applygovt|monster|previewVacancy', regex=True, case=False)
-    picks = [by_hash(links[monster], 'questionnaire_url', 20), by_hash(links[inferred & ~monster], 'questionnaire_url', 30),
-             by_hash(links[~inferred & ~monster], 'questionnaire_url', SCRAPE_SAMPLE)]
-    out = pd.concat(picks).drop_duplicates('questionnaire_url').head(SCRAPE_SAMPLE)
+    picks = [by_hash(links[monster], 'questionnaire_url', 20 * SCALE),
+             by_hash(links[inferred & ~monster], 'questionnaire_url', 30 * SCALE),
+             by_hash(links[~inferred & ~monster], 'questionnaire_url', SCRAPE_SAMPLE * SCALE)]
+    out = pd.concat(picks).drop_duplicates('questionnaire_url').head(SCRAPE_SAMPLE * SCALE)
     return [r.to_dict() for _, r in out.iterrows()]
 
 
@@ -210,6 +223,18 @@ def inject_faults(snap):
             if number in body:
                 out['body'] = base64.b64encode(body.replace(number, 'MADE-UP').encode()).decode()
                 counts['announcement_replaced'] += 1
+    # Monster pages whose text is just under and just over the 500-character minimum.
+    from questionnaire_utils import monster_on_new_host
+    monster = sorted((k for k in log if 'previewVacancyQuestions' in k and k.startswith('GET ')
+                      and 'body' in log[k][0] and log[k][0]['status'] == 200), key=_order)
+    for key, n in zip(monster, (454, 499, 504)):
+        text = ('word ' * 200)[:n]
+        for out in log[key]:
+            out['body'] = base64.b64encode(f'<html><body><p>{text}</p></body></html>'.encode()).decode()
+        moved = monster_on_new_host(key[4:])
+        if moved != key[4:]:   # a page judged too small on the old host is tried on the new host: same answer there
+            log['GET ' + moved] = json.loads(json.dumps(log[key]))
+        counts[f'monster_page_{n}_chars'] = 1
     with gzip.open(path, 'wt') as f:
         json.dump(log, f)
     return counts
@@ -228,6 +253,8 @@ def manifest(work, start):
 
 
 def save(args):
+    global SCALE
+    SCALE = args.scale
     snap = args.root / args.name
     if snap.exists():
         shutil.rmtree(snap)
@@ -248,15 +275,17 @@ def save(args):
             (snap / 'expected' / rel).write_bytes(normalized(work / rel, work))
     results = json.loads((snap / 'expected' / 'results.json').read_text())
     statuses = pd.Series([r['status'] for r in results if 'status' in r]).value_counts().to_dict()
-    (snap / 'meta.json').write_text(json.dumps({'faults': faults, 'scrape_statuses': statuses, 'hashes': hashes,
+    (snap / 'meta.json').write_text(json.dumps({'scale': SCALE, 'faults': faults, 'scrape_statuses': statuses, 'hashes': hashes,
                                                'changed_vs_start': changed}, indent=1))
     print(f'scrape outcomes: {statuses}')
     print(f'Saved snapshot "{args.name}" in {snap}: {len(hashes)} output files, {len(changed)} new or changed.')
 
 
 def compare(args):
+    global SCALE
     snap = args.root / args.name
     meta = json.loads((snap / 'meta.json').read_text())
+    SCALE = meta.get('scale', 1)
     with tempfile.TemporaryDirectory() as d:
         work = Path(d) / 'w'
         missing = run_extraction(snap, work, 'replay')
@@ -289,6 +318,8 @@ def main():
     p.add_argument('action', choices=['save', 'compare'])
     p.add_argument('name')
     p.add_argument('--dir', dest='root', type=Path, default=DEFAULT_ROOT)
+    p.add_argument('--scale', type=int, default=1,
+                   help='on save: multiply every sample size by this (a wider check, slower)')
     args = p.parse_args()
     (save if args.action == 'save' else compare)(args)
 

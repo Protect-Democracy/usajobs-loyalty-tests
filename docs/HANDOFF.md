@@ -161,6 +161,7 @@ needs the network) and keeps the output; `compare` replays them offline with the
 shows every output file that changed. It writes nothing in the repo. It does not cover the
 Chrome check of blocked portals, and the sample includes a few made-up failures so the failure
 paths run (the top of `refresh_snapshot.py` lists exactly what and what is not covered).
+`save --sample-size 1500` makes a wider check (about 2 minutes); `extract_snapshot.py save --scale 4` likewise.
 
 `python extract_snapshot.py save before` / `compare before` does the same for
 `extract_questionnaires.py` (finding questionnaire links in the job data, scraping the
