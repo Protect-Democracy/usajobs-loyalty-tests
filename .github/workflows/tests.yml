@@ -1,0 +1,33 @@
+name: Tests
+
+# Runs ./run_tests.sh (every offline test and check) on each pull request into main,
+# so a change that breaks the pipeline is caught before it is merged. The daily
+# workflows run the same scripts, but only after a merge.
+on:
+  pull_request:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+env:
+  FORCE_JAVASCRIPT_ACTIONS_TO_NODE24: true
+
+jobs:
+  tests:
+    # Same runner image as the daily workflows (see the pin note there).
+    runs-on: ubuntu-24.04
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          lfs: true  # the tests read the parquet files in data/
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+
+      - run: pip install -r requirements.txt
+
+      - run: ./run_tests.sh
