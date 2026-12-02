@@ -79,4 +79,14 @@ python build_snapshot.py compare before     # rebuilds with the same inputs; pri
 exactly that. A change that is meant to alter output shows up as a list of changed rows;
 read them. It pins the mirror's close dates so they can't drift between the two runs, and
 leaves your working tree as it found it. See the docstring in `build_snapshot.py` for what
-it does and doesn't cover (it can't check `refresh_open_questionnaires.py`'s live fetching).
+it does and doesn't cover. It can't check `refresh_open_questionnaires.py`, which fetches live
+pages; that has its own check with the same save/compare commands:
+
+```bash
+python refresh_snapshot.py save before      # about 30 seconds, needs the network; records real responses
+# ...edit code...
+python refresh_snapshot.py compare before   # offline; replays them with the date frozen, diffs every output file
+```
+
+The top of `refresh_snapshot.py` lists what the sample covers, the made-up failures it adds, and
+what is not covered.
