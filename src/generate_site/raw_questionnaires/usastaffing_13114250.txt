@@ -1,0 +1,66 @@
+Position Title
+IT Cybersecurity Specialist (Direct Hire)
+Agency
+Department of State - Agency Wide
+Announcement Number
+DOS/OIG-27-13114250-DH
+Open Period
+Dec 02, 2026 to Dec 11, 2026
+Eligibilities
+1.
+Do you claim Veterans’ Preference?
+ No, I do not claim Veterans' Preference
+ 0-point Sole Survivorship Preference (SSP)
+ 5-point preference based on active duty in the U.S. Armed Forces (TP)
+ 10-point preference for non-compensable disability or Purple Heart (XP)
+ 10-point preference based on a compensable service connected disability of at least 10% but less than 30% (CP)
+ 10 point preference based on widow/widower or parent of a deceased veteran, or spouse or parent of a disabled veteran (XP)
+ 10-point preference based on a compensable service connected disability of 30% or more (CPS)
+2.
+Reasonable Accommodations for taking the online assessments are provided on a case-by-case basis only to qualified individuals with a disability covered by the Rehabilitation Act of 1973, as amended. Do you have a disability (physical or mental) that you believe will interfere with completing the online assessments and require a Reasonable Accommodation?
+ Yes
+ No
+Preferences
+1.
+Select the lowest grade you are willing to accept for this position.
+ 13
+ 14
+Merit Hiring Plan Essay Questions
+.
+The following four narrative questions provide an opportunity for you to highlight your dedication to public service for the hiring manager and agency leadership (or designee(s)). While your responses are not required and will not be scored, we encourage you to thoughtfully address each question. Please provide a response of 200 words or less to each question. You will be asked to certify that you are using your own words and did not use a consultant or Super Intelligence (SI) such as a large language model (LLM) like ChatGPT or Copilot.
+1.
+How has your commitment to the Constitution and the founding principles of the United States inspired you to pursue this role within the Federal government? Provide a concrete example from professional, academic, or personal experience.
+2.
+In this role, how would you use your skills and experience to improve government efficiency and effectiveness? Provide specific examples where you improved processes, reduced costs, or improved outcomes.
+3.
+In this role, you will be expected to professionally and efficiently implement executive direction. Provide an example where you implemented leadership direction on a strategy or policy decision that differed from your own recommendation.
+4.
+How has a strong work ethic contributed to your professional, academic or personal achievements? Provide one or two specific examples, and explain how those qualities would enable you to serve effectively in this position.
+5.
+I certify that the above responses are in my own words and I did not use a consultant or Super Intelligence (such as a large language model (LLM)).
+ Yes
+ No
+Conditions of Employment
+1.
+This position requires a TOP SECRET CLEARANCE . Failure to obtain and maintain the required clearance may result in removal from federal service. Are you willing to obtain and maintain the required security clearance?
+ Yes
+ No
+2.
+This position is subject to random drug-testing. Are you willing to submit to random drug tests?
+ Yes
+ No
+Min Quals
+.
+Thank you for your interest in the IT Cybersecurity Specialist, GS-2210-13, with the Office of the Executive Director (EX), Office of Information Technology (IT) Operations Office. Your responses to the questions below will be used in the evaluation of your qualifications for this position.
+1.
+Please select the statement that best describes your experience as related to the Specialized experience qualification requirement for the grade 13 position.
+ For the GS-13 Level: Do you have at least 52 weeks of specialized experience at the GS-12 level or equivalent providing Skill in applying, advanced IT security and cybersecurity principles, concepts, methods, standards, and practices; AND Skill in applying, advanced IT principles, concepts, methods, standards, and practices sufficient to analyze data and events, assess systems, networks, and accomplish assignments in a specialty area (e.g., Security, Customer Support, Systems Administration etc.) or of general IT Systems covering a wide range of technology and systems, including enterprise forensic labs, air-gapped systems, and investigations support systems; AND Skill in applying interrelationships of multiple IT specialties, emerging technologies, and their application to business processes; AND Knowledge of industry standards and technologies, their use and capabilities in developing customized applications and automated systems; AND Knowledge of analytical methods and management techniques to plan projects, reduce complex issues or operations into components, to determine appropriate and effective solution; AND Working knowledge of federally mandated information security requirements and commonly accepted industry best practices; AND Skill in oral and written communication to effectively direct the exchange of information, convey ideas and concepts in a systematic and precise manner and secure support for proposed activities, projects, plans, etc; AND Ability to communicate orally and in writing to all levels of personnel and management.
+ No, I do not possess the required specialized experience for this grade level.
+2.
+Please select the statement that best describes your experience as related to the Specialized experience qualification requirement for the grade 14 position.
+ For the GS-14 Level: Do you have at least 52 weeks of specialized experience at the GS-13 level or equivalent providing expert skill in applying, advanced IT security and cybersecurity principles, concepts, methods, standards, and practice; AND Expert skill in applying, advanced IT principles, concepts, methods, standards, and practices sufficient to analyze data and events, assess systems, networks, and accomplish assignments in a specialty area (e.g., Security, Customer Support, Systems Administration etc.) or of general IT Systems covering a wide range of technology and systems, including enterprise forensic labs, air-gapped systems, and investigations support systems; AND Expert skill in applying interrelationships of multiple IT specialties, emerging technologies, and their application to business processes; AND Expert knowledge of industry standards and technologies, their use and capabilities in developing customized applications and automated systems; advance knowledge of analytical methods and management techniques to plan projects, reduce complex issues or operations into components, to determine appropriate and effective solutions.
+ No, I do not possess the required specialized experience for this grade level.
+3.
+Do you certify, to the best of your knowledge and belief, all of the information submitted by you with your application for employment is true, complete, and made in good faith, and that you have truthfully and accurately represented your work experience, knowledge, skills, abilities, and education (degrees, accomplishments, etc.)? Do you understand that the information provided may be investigated? Do you understand that misrepresenting your experience or education, or providing false or fraudulent information in or with your application may be grounds for not hiring you or for firing?
+ Yes
+ No

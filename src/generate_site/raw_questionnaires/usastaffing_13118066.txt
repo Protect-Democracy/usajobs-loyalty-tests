@@ -1,0 +1,189 @@
+Position Title
+IT Specialist (Applications Software)
+Agency
+National Oceanic and Atmospheric Administration
+Announcement Number
+NMFS-27-13118066-DE
+Open Period
+Dec 02, 2026 to Dec 15, 2026
+Eligibilities
+1.
+Do you claim Veterans’ Preference?
+ No, I do not claim Veterans' Preference
+ 0-point Sole Survivorship Preference (SSP)
+ 5-point preference based on active duty in the U.S. Armed Forces (TP)
+ 10-point preference for non-compensable disability or Purple Heart (XP)
+ 10-point preference based on a compensable service connected disability of at least 10% but less than 30% (CP)
+ 10 point preference based on widow/widower or parent of a deceased veteran, or spouse or parent of a disabled veteran (XP)
+ 10-point preference based on a compensable service connected disability of 30% or more (CPS)
+2.
+Are you a current Department of Commerce employee who meets the definition of surplus or displaced definition of surplus or displaced from a position in the competitive service that makes you eligible under the Career Transition Assistance Plan (CTAP)? Note: You are required to submit supporting documentation as proof of eligibility. If yes, please confirm that you meet all the following eligibility requirements: This position is in the same local commuting area as the position of record from which you will be separated; and This position is at a grade level no higher than the grade of the position of record from which you will be separated; and This position has no greater promotion potential than the position of record from which you will be separated; and You have a current performance rating of record of at least fully successful or the equivalent; and You have not yet been separated.
+ Yes
+ No
+3.
+Are you a current or former employee of a Federal agency who meets the definition of surplus or displaced from a position in the competitive service from a Federal agency outside of the Department of Commerce that makes you eligible under the Interagency Career Transition Assistance Plan (ICTAP)? Note: You are required to submit supporting documentation as proof of eligibility. If yes , please confirm that you meet all the following eligibility requirements: This position is in the same local commuting area as the position of record from which you were separated; and This position is at a grade level no higher than the grade of the position of record from which you were separated; and This position has no greater promotion potential than the position of record from which you were separated; and Your last performance rating of record was at least fully successful or the equivalent; and You were separated from your position of record less than one (1) year ago.
+ Yes
+ No
+Preferences
+1.
+Select the location(s) you want to be considered for. You must choose at least one location.
+ Long Beach, CA
+ Sacramento, CA
+ Santa Rosa, CA
+ Portland, OR
+ Lacey, WA
+ Seattle, WA
+2.
+Select the lowest grade you are willing to accept for this position.
+ 2
+ 3
+Merit Hiring Plan Essay Questions
+.
+The following four narrative questions provide an opportunity for you to highlight your dedication to public service for the hiring manager and agency leadership (or designee(s)). While your responses are not required and will not be scored, we encourage you to thoughtfully address each question. Please provide a response of 200 words or less to each question. You will be asked to certify that you are using your own words and did not use a consultant or Super Intelligence (SI) such as a large language model (LLM) like ChatGPT or Copilot.
+1.
+How has your commitment to the Constitution and the founding principles of the United States inspired you to pursue this role within the Federal government? Provide a concrete example from professional, academic, or personal experience.
+2.
+In this role, how would you use your skills and experience to improve government efficiency and effectiveness? Provide specific examples where you improved processes, reduced costs, or improved outcomes.
+3.
+In this role, you will be expected to professionally and efficiently implement executive direction. Provide an example where you implemented leadership direction on a strategy or policy decision that differed from your own recommendation.
+4.
+How has a strong work ethic contributed to your professional, academic or personal achievements? Provide one or two specific examples, and explain how those qualities would enable you to serve effectively in this position.
+5.
+I certify that the above responses are in my own words and I did not use a consultant or Super Intelligence (such as a large language model (LLM)).
+ Yes
+ No
+Min Quals
+1.
+ZP-2: Select the statement that best describes the education and/or experience that demonstrates your ability to perform the work of an IT Specialist (Applications Software), ZP-2210-2 pay band or equivalent grade level (GS-07) in the Federal service.
+ I have at least one full year (52 weeks) of specialized experience equivalent to the next lower pay band (ZP-1) or GS-05 grade level in the Federal service which includes all of the following: Assisting with software development tasks (such as coding, modifying, or debugging application routines or scripts) and using modern programming or scripting languages (such as Python, JavaScript, TypeScript, Java, or C#); Executing database operations, including writing or running queries (such as SQL) to retrieve, filter, or verify data in a database management system; and Utilizing standard version control tools (such as a Git repository) to check out, stage, commit, or maintain application code and technical documentation following established team guidelines.-AND- I have IT experience and/or training that demonstrates possession of the following four IT Competencies: (1) Attention to Detail - Is thorough when performing work and conscientious about attending to detail; (2) Customer Service - Works with clients and customers (that is, any individuals who use or receive the services or products that your work unit produces, including the general public, individuals who work in the agency, other agencies, or organizations outside the Government) to assess their needs, provide information or assistance, resolve their problems, or satisfy their expectations; knows about available products and services; is committed to providing quality products and services; (3) Oral Communication - Expresses information (for example, ideas or facts) to individuals or groups effectively, taking into account the audience and nature of the information (for example, technical, sensitive, controversial); makes clear and convincing oral presentations; listens to others, attends to nonverbal cues, and responds appropriately; and (4) Problem Solving - Identifies problems; determines accuracy and relevance of information; uses sound judgment to generate and evaluate alternatives, and to make recommendations.
+ I have one full year of graduate-level education. (Note: You must attach a copy of your transcripts.)
+ I meet the criteria for a superior academic achievement demonstrated by a related bachelor’s degree from an accredited college or university with one of the following: A grade point average (GPA) of 2.9 or higher based on a 4.0 scale for all completed undergraduate courses, or those completed in the last 2 full years of undergraduate study; A GPA of 3.5 or higher based on a 4.0 scale for required courses completed in a major field of study, or those courses completed in a major field of study during the last two years of undergraduate study; Class standing of upper third of the graduating class in the college, university, or major subdivision of the college; Membership in a national Scholastic Honor Society certified by the Association of College honor Societies, excluding freshman honor societies. Note: It is your responsibility to ensure your application clearly states how you meet one of these provisions. You must attach a copy of your transcripts showing completed degree and, if applicable, proof of national Scholastic Honor Society membership.
+ I have a combination of graduate-level education and specialized experience as described above. (Note: You must attach a copy of your transcripts.)
+ I do not possess the education and/or experience described above.
+2.
+ZP-3: Select the statement that best describes the education and/or experience that demonstrates your ability to perform the work of an IT Specialist (Applications Software), ZP-2210-3 pay band or equivalent grade level (GS-11) in the Federal service.
+ I have at least one full year (52 weeks) of specialized experience equivalent to the next lower pay band (ZP-2) or GS-09 grade level in the Federal service which includes all of the following: Writing, testing, and maintaining application software or web services utilizing standard programming languages (such as Python, JavaScript, Java, or C#); Constructing and executing relational database queries (such as SQL) to connect application backends to database management systems and verify data accuracy; and Translating functional requirements from end users or stakeholders into working software features, while utilizing standard version control tools (such as Git repository) to track and document application updates.-AND- I have IT experience and/or training that demonstrates possession of the following four IT Competencies: (1) Attention to Detail - Is thorough when performing work and conscientious about attending to detail; (2) Customer Service - Works with clients and customers (that is, any individuals who use or receive the services or products that your work unit produces, including the general public, individuals who work in the agency, other agencies, or organizations outside the Government) to assess their needs, provide information or assistance, resolve their problems, or satisfy their expectations; knows about available products and services; is committed to providing quality products and services; (3) Oral Communication - Expresses information (for example, ideas or facts) to individuals or groups effectively, taking into account the audience and nature of the information (for example, technical, sensitive, controversial); makes clear and convincing oral presentations; listens to others, attends to nonverbal cues, and responds appropriately; and (4) Problem Solving - Identifies problems; determines accuracy and relevance of information; uses sound judgment to generate and evaluate alternatives, and to make recommendations.
+ I have a Ph.D. or equivalent doctoral degree in computer science, engineering, information science, information systems management, mathematics, operations research, statistics, or technology management or degree that provided a minimum of 24 semester hours in one or more of the fields identified above and required the development or adaptation of applications, systems or networks or 3 full years of progressively higher graduate education leading to a Ph.D. or equivalent doctoral degree. (Note: You must attach a copy of your transcripts.)
+ I have a combination of successfully completed graduate-level education and specialized experience as described above. Note: Only graduate level in excess of the amount required for the next lower grade level may be combined with experience. (Note: You must attach a copy of your transcripts.)
+ I do not possess the experience and/or education described above.
+JKT
+1.
+Review the following Python function designed to record user actions: def log_user_action(action_name, tags=[]): tags.append(action_name) return tags print (log_user_action( "login" )) print (log_user_action( "view_report" )) What does this code output, and what is the underlying technical cause?
+ ['login'] followed by ['view_report'], because the default argument is re-evaluated each time the function is called.
+ ['login'] followed by ['login', 'view_report'], because default arguments in Python are evaluated once when the function is defined, making mutable defaults shared across all calls.
+ An UnboundLocalError exception on the second call, because tags cannot be accessed without explicit variable reassignment.
+ ['login'] followed by ['view_report'], because Python automatically creates an isolated local scope copy for list arguments.
+2.
+Review the following SQL query executed against an operational database: SELECT p.project_name, t.task_title FROM projects p LEFT JOIN tasks t ON p.id = t.project_id WHERE t.status = 'IN_PROGRESS'; If an active project currently has zero tasks assigned to it, how does this query treat that project in the final result set?
+ The project will appear in the result set with NULL displayed for t.task_title.
+ The project will be completely excluded from the result set, because the WHERE clause filters out rows where t.status is NULL before results are returned.
+ The database query engine throws a NullReferenceException and terminates execution.
+ The project will appear once with an empty string displayed for t.task_title.
+3.
+A developer needs to update a list of active users in a React component state hook. Review the following code snippet: const [users, setUsers] = useState(['Alice', 'Bob']); function handleAddUser(newUser) { users.push(newUser); setUsers(users);} What happens when handleAddUser is executed, and what is the correct implementation?
+ The component re-renders immediately with the new user because setUsers was called with the modified array.
+ The component fails to re-render because the array reference did not change; the correct pattern is setUsers([...users, newUser]).
+ A TypeError exception is thrown because React state variables declared with const are completely read-only and cannot have methods called on them.
+ React batches the update and displays the new user only after the browser window is refreshed.
+4.
+A developer writes an internal search utility. Review the following Python function: def find_user_records(department_code, search_name, db_cursor): query = f""" SELECT id, full_name, email FROM staff_directory WHERE department = '{department_code}' AND full_name LIKE '%{search_name}%'; """ db_cursor.execute(query) return db_cursor.fetchall() Why is this code unsafe, and what is the standard method for remediating it?
+ It is unsafe because it lacks a LIMIT clause; remediate by capping the maximum query return to 100 rows.
+ It is vulnerable to SQL injection through string interpolation; remediate by passing parameters as a tuple to db_cursor.execute using parameterized placeholders.
+ It is unsafe because f-strings cannot process database cursors; remediate by concatenating strings using the plus operator.
+ It is insecure because the column names are exposed; remediate by encoding the query string in base64 before executing.
+5.
+A web service endpoint written with an Object-Relational Mapper (ORM) slows down significantly as the database grows. You inspect the database query logs and see the following pattern during a single HTTP request: -- Initial query to fetch departments: SELECT id, name FROM departments WHERE is_active = TRUE; -- Followed immediately by 150 individual sub-queries: SELECT COUNT(*) FROM employees WHERE department_id = 1; SELECT COUNT(*) FROM employees WHERE department_id = 2; SELECT COUNT(*) FROM employees WHERE department_id = 3; ... SELECT COUNT(*) FROM employees WHERE department_id = 150; What performance anti-pattern is occurring here, and what is the standard architectural fix?
+ Database locking contention; resolve by enabling read-uncommitted transaction isolation.
+ The N+1 query problem; resolve by rewriting the query to perform a single LEFT JOIN with a GROUP BY clause, or by utilizing ORM eager loading/aggregation.
+ Memory starvation on the database host; resolve by adding an in-memory Redis cache in front of every individual query.
+ Table fragmentation; resolve by dropping and rebuilding the primary key indexes on the employees table.
+6.
+An operational log table in PostgreSQL contains approximately 2 million rows. The following query is executed frequently by an administrative dashboard: SELECT id, timestamp, message FROM application_events WHERE facility_id = 'FAC_09' AND severity = 'ERROR' ORDER BY timestamp DESC LIMIT 25; Assuming the table currently has no secondary indexes, which composite B-tree index provides the best performance for this specific query pattern?
+ CREATE INDEX idx_events_perf ON application_events (timestamp DESC, facility_id, severity);
+ CREATE INDEX idx_events_perf ON application_events (facility_id, severity, timestamp DESC);
+ CREATE INDEX idx_events_perf ON application_events (message);
+ CREATE INDEX idx_events_perf ON application_events (id, facility_id);
+7.
+An active production system requires modifying a critical relational table: renaming a heavily used column status to state. The application runs 24/7 and cannot be taken offline for maintenance: -- Naive migration: ALTER TABLE operational_items RENAME COLUMN status TO state; What migration pattern should you implement to accomplish this change safely without downtime?
+ Execute the ALTER TABLE query directly during normal working hours because column renames are instantaneous metadata operations in all database engines.
+ Use the Expand-and-Contract (Parallel Run) pattern: add the new column state, update application code to write to both columns while reading from the old, backfill historical data, switch reads to the new column, and eventually drop the old column.
+ Export the database to a CSV dump, run a find-and-replace script across the files, and restore the database to a new server instance.
+ Lock the table in exclusive mode while running a batch update script over the weekend.
+8.
+In a single-page operational web dashboard built with React, users can switch between different regional facilities using a dropdown menu to load facility-specific reports. Staff report that when they click quickly between two facilities-selecting Facility A and immediately switching to Facility B before the first report finishes loading-the screen occasionally ends up displaying the data for Facility A even though Facility B is currently shown as selected in the dropdown. What technical root cause explains this defect, and what is the standard frontend engineering pattern to resolve it?
+ Browser memory leak; fix by restarting the client browser session.
+ Network race condition where the earlier request resolves after the later request and overwrites state; fix by utilizing an AbortController inside the useEffect cleanup function to cancel in-flight requests.
+ React state corruption caused by using useState; fix by replacing useState with global window variables.
+ Database deadlocking; fix by restarting the backend API web server.
+9.
+A regional catch reporting application ingests daily operational data files submitted by various field offices into a centralized information management system. Intermittent field network drops frequently cause field stations to re-submit files, and biologists occasionally submit revised counts for previous days. Without proper pipeline controls, these re-transmissions create duplicate entries and distorted historical totals. Which data architecture pattern should you implement in the information management system to achieve idempotent data ingestion, prevent duplicate records, and preserve an auditable lineage of data updates?
+ Truncate the destination database tables prior to each ingestion cycle and run a full historical reload from raw files.
+ Generate a composite unique key (e.g., station_id, record_date, sample_id) or deterministic content hash for each incoming record, applying an upsert (INSERT ... ON CONFLICT DO UPDATE) pattern while recording batch ingestion metadata in an audit log table.
+ Store incoming submissions in an unindexed archival folder and create an asynchronous background task that prompts users via email to resolve conflicting values manually.
+ Disable primary keys and unique constraints on the target database table so that all incoming rows are accepted without throwing database errors.
+10.
+Context & Scenario: You write a Python function that takes a list of user registration records, filters out expired accounts, calculates prorated access fees based on remaining days, and returns an invoice summary dictionary. Prompt: Describe the specific automated unit test cases you would write for this function to ensure it is robust against unexpected operational data, explaining how you select boundary conditions and handle edge cases.
+11.
+Context & Scenario: You are planning the architecture for a new internal workflow tracking tool that replaces several fragmented spreadsheet processes across regional offices. A team member suggests adopting an event-driven microservices architecture composed of four separate backend services, a Redis pub/sub queue, and individual databases for each service. You are the sole software developer assigned to build and maintain this system. Prompt: Evaluate the architectural viability of this microservices proposal for a solo developer, contrast it with a well-structured modular monolith architecture, and justify which approach best balances delivery speed, operational overhead, and long-term maintainability for your team.
+12.
+An external federal data service that supplies real-time ocean temperature feeds to a regional reporting tool experiences an unexpected outage, causing dashboard reports to fail with a generic system error. Which engineering and customer-communication response best maintains user trust and operational continuity?
+ Display the raw backend HTTP 502 error stack trace on the user interface so staff know the technical details of the failure.
+ Implement graceful degradation using the last-known cached dataset with a clear timestamp banner, display a plain-language status notice explaining the upstream delay, and notify affected program leads of the workaround and estimated resolution.
+ Temporarily disable user login access to the entire application until the external data provider resolves their outage.
+ Wait to notify users until the external provider restores service so staff are not alarmed by temporary disruptions.
+13.
+A field biologist contacts software support regarding an issue with an internal catch entry application: "I spent 15 minutes entering detailed catch records across 20 form fields. When I clicked 'Submit', the page refreshed completely blank and popped up an alert saying 'Error: Invalid Port Code'. All 15 minutes of my data were completely wiped out!" From a software engineering and technical customer service perspective, which architectural practice best satisfies user expectations and prevents customer frustration during form validation failures?
+ Log the validation error to the client browser's console and instruct the user to check DevTools before re-submitting.
+ Retain all valid user input in component state, display an inline, plain-language error message next to the invalid port field, and keep focus on that field so the customer does not have to re-enter their data.
+ Suppress the validation check entirely and allow invalid port codes into the database to avoid interrupting the user's workflow.
+ Add an automated timer that saves entries only when the user remains idle on the page for more than 5 minutes.
+14.
+Context & Scenario: Users report that a form in a web application sometimes appears to freeze after clicking "Submit." The spinner continues spinning indefinitely, no confirmation appears, and no error message is displayed on the screen. Prompt: Describe step-by-step how you use browser developer tools (such as the Network tab, Console, and Sources/Debugger) to isolate the failure, and share a specific situation from your own experience where a web page failed silently and what the root cause turned out to be.
+15.
+During Section 508 accessibility testing of an internal permit-tracking web application, a keyboard-only user opens a custom confirmation dialog box to delete an outdated record. While the dialog box is open on screen, pressing the Tab key moves keyboard focus out of the dialog and into the background webpage links behind the overlay. Furthermore, when the user closes the dialog box, keyboard focus is lost entirely and resets to the top of the browser document. What technical behaviors are required to make this dynamic dialog compliant with federal web accessibility standards?
+ The modal must automatically submit the form when the Enter key is pressed from any element on the page.
+ The modal container must implement role="dialog", trap keyboard Tab navigation within its interactive elements while open, close on the Escape key, and restore focus back to the button that originally triggered it upon closing.
+ The developer must increase the CSS font size to at least 18px and use high-contrast border styling.
+ The webpage must disable keyboard navigation entirely while the modal is visible and require mouse interaction.
+16.
+You inspect a pull request and find a new integration test script that contains the following configuration: # tests/test_external_api.py import requests DEV_API_TOKEN = "sec_test_99a8b7c6d5e4f3a2b1" def test_api_connectivity(): headers = {"Authorization": f"Bearer {DEV_API_TOKEN}"} response = requests.get("https://staging-api.agency.gov/health", headers=headers) assert response.status_code == 200 The developer explains: "This is only an internal development token on our isolated staging server, so committing it to Git is harmless." Which of the following responses reflects proper software security practice?
+ Accept the PR, because test environments do not hold real operational data.
+ Require the token to be renamed to MOCK_KEY so automated CI/CD secret detection scanners will ignore it.
+ Reject the PR; require that all secrets be read from local environment variables or ignored configuration files, because committed credentials persist in Git commit history and trigger automated build halts.
+ Accept the PR as long as the repository is marked private rather than public.
+17.
+While integrating your feature branch with the primary development branch, Git reports a merge conflict in a configuration helper file: def get_api_timeout(): return 30 ======= def get_api_timeout(): return int(os.environ.get("API_TIMEOUT_SECONDS", 60)) >>>>>>> main What do these conflict markers signify, and what is the correct developer action to complete the merge?
+ The HEAD section shows the incoming change from main; delete the entire function and run git merge --abort.
+ The HEAD section represents the code on your current branch, while the section below the divider represents incoming changes from main; edit the file to keep the desired logic, delete the marker lines, stage with git add, and run git commit.
+ The file has experienced disk corruption; delete the local repository clone and check out a fresh copy.
+ Git automatically resolves the conflict upon running git push --force; the markers are informational warnings that can remain in the committed source code.
+18.
+A developer wants to leverage an AI coding assistant to quickly generate a suite of automated unit tests for an existing Python data transformation function. Which prompting and workflow strategy yields the highest testing accuracy and developer efficiency while minimizing the risk of the AI hallucinating non-existent APIs or missing edge cases?
+ Submit a single open-ended prompt ("Write 10 unit tests for my project") without code context, allowing the model to freely infer project data structures and dependencies.
+ Provide the target function implementation, type definitions, and representative sample input/output fixtures, explicitly constraining the model to use the project's existing testing framework (e.g., pytest) without inventing uninstalled third-party libraries.
+ Instruct the AI to execute terminal commands autonomously with auto-approve privileges to install any libraries it considers useful for testing.
+ Prompt the AI to generate tests in natural language text first, translating them manually into executable code afterwards.
+19.
+Context & Scenario: You prompt an AI coding assistant to write a Python helper function that calls an internal REST service and extracts active document download URLs. The AI generates the following implementation: def extract_active_urls(client_session, account_id): endpoint = f"https://api.internal.agency.gov/v1/accounts/{account_id}/files" response = client_session.get(endpoint) payload = response.json() active_files = [ item for item in payload["results"] if item.get("status") == "active" ] return [file.download_url() for file in active_files] Prompt: Analyze this AI-generated snippet to identify at least two operational bugs or fragile assumptions that could cause runtime crashes or silent failures, and describe the systematic technical checks you perform before integrating any AI-generated code into an application feature.
+20.
+When designing an authentication architecture for a single-page web application (e.g., React frontend communicating with a Python REST API backend), which storage strategy provides the strongest defense against Cross-Site Scripting (XSS) token theft?
+ Storing the JWT session token in the browser's localStorage so it is easily accessible by JavaScript client scripts.
+ Storing the JWT session token in the browser's sessionStorage so it is automatically cleared when the tab closes.
+ Storing the session token in an HttpOnly, Secure, SameSite cookie, preventing client-side JavaScript from reading the token directly.
+ Encoding the token inside the HTML body as a hidden input field on every rendered page.
+21.
+An automated CI/CD pipeline security scan halts a build due to a High-severity vulnerability (CVSS 7.8) detected in an open-source data export library. The vulnerability allows arbitrary file reads if an un-sanitized template string is passed to an internal helper function. Upstream maintainers have not yet released a patch, but regional staff rely on this export feature for weekly reporting. What is the correct initial engineering response?
+ Disable the automated security scanner in the pipeline configuration to force the deployment through.
+ Conduct reachability analysis to verify whether application code invokes the vulnerable function; if reachable, enforce strict input sanitization or isolate the task, while tracking upstream patches and documenting a formal risk exception.
+ Rewrite the entire open-source library from scratch over the weekend.
+ Shut down the entire application immediately and wait until the third-party open-source project releases a new version.
+22.
+Context & Scenario: A production application deployed in a secure cloud environment begins returning intermittent HTTP 500 errors during peak morning usage. The application works completely fine in your local development environment. Because the cloud environment strictly enforces Zero Trust access guidelines, developers have zero SSH, terminal, or direct host access to the running application instances, and all deployments are managed exclusively through automated CI/CD service accounts. Prompt: Explain your methodology for diagnosing and identifying the root cause of this intermittent production failure without interactive host access, detailing the telemetry tools and forensic evidence you rely on.
+23.
+Context & Scenario: You are assigned to refactor a legacy calculation function that processes natural resource records: def process_resource_records(records, adjustment_rate, mode): results = {} for r in records: if r.get('active'): if mode == 'standard' and r['type'] in [1, 2, 5]: val = (r['raw_count'] * 1.05) - (adjustment_rate * 0.12) elif mode == 'legacy' or r['type'] == 9: val = r['raw_count'] * 0.98 else: val = 0.0 results[r['id']] = round(val, 2) return results The production function is undocumented and contains nested magic numbers, but regional workflows depend strictly on its output values remaining 100% mathematically consistent. You decide to use an AI coding assistant to accelerate refactoring this code into clean, modular functions. Prompt: Explain how you would structure your prompting strategy and iterative workflow with an AI coding assistant to safely refactor this legacy logic, specifying the exact context, constraints, and verification steps you would embed in your prompts to prevent hallucinations and guarantee mathematical equivalence.
+.
+Select “Yes” or “No” to the following question(s).
+24.
+I certify that I did not use a consultant or artificial intelligence tool (such as a large language model) to complete the responses above. To the best of my knowledge, all information provided in my application is true and accurate. I affirm that I have truthfully and accurately represented my work experience, knowledge, skills, abilities, and education. I understand that providing false or misleading information may result in disqualification from consideration or termination of employment if hired. I further certify that I have read the entire vacancy announcement, reviewed my responses to the eligibility questions for accuracy, and understand the requirements regarding supporting documentation, including what must be submitted and applicable deadlines.
+ Yes
+ No

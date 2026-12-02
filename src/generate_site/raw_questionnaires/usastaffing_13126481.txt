@@ -1,0 +1,93 @@
+Position Title
+Interdisciplinary
+Agency
+Office of the Secretary of Defense
+Announcement Number
+DHA-13126481-27-KG
+Open Period
+Dec 02, 2026 to Dec 07, 2026
+Eligibilities
+1.
+Do you claim Veterans’ Preference?
+ No, I do not claim Veterans' Preference
+ 0-point Sole Survivorship Preference (SSP)
+ 5-point preference based on active duty in the U.S. Armed Forces (TP)
+ 10-point preference for non-compensable disability or Purple Heart (XP)
+ 10-point preference based on a compensable service connected disability of at least 10% but less than 30% (CP)
+ 10 point preference based on widow/widower or parent of a deceased veteran, or spouse or parent of a disabled veteran (XP)
+ 10-point preference based on a compensable service connected disability of 30% or more (CPS)
+Preferences
+1.
+Select the series you want to be considered for. You must choose at least one series.
+ 0854 - Computer Engineering
+ 1550 - Computer Science
+2.
+Current or Former Political Appointees: The Office of Personnel Management (OPM) must authorize employment offers made to current or former political appointees. If you are currently employed, or have been employed within the last 5 years, in any one of the categories below, you must disclose this information. Failure to disclose this information could result in disciplinary action including removal from Federal Service. Are you a current or former political appointee as described under 5 U.S.C. sections 5312 through 5316? - OR- Are you a current or former Schedule A or Schedule C political appointee, or an appointee who serves/served in a political capacity under agency-specific authority in the Executive Branch? -OR- Are you a current or former political appointee or non-career SES Executive Branch employee?
+ Yes
+ No
+3.
+Are you a current or prior military member of the Armed Forces who is retiring or has been retired less than 180 days? Hiring (appointments or transfers) of retiring or retired members of the Armed Forces to positions in any DoD Component during the 180 days immediately following retirement may only be made IAW DoDI 1402.01 and may require a waiver for appointment prior to the 180 days from official military retirement.
+ Yes
+ No
+4.
+Are you a former Federal employee who has retired and is receiving an annuity either under the Civil Service Retirement System (CSRS) or Federal Employees Retirement System (FERS)? NOTE: If you are receiving a temporary medical disability retirement OR are a retired Military Service Member your response should be NO .
+ Yes
+ No
+Merit Hiring Plan Essay Questions
+.
+The following four narrative questions provide an opportunity for you to highlight your dedication to public service for the hiring manager and agency leadership (or designee(s)). While your responses are not required and will not be scored, we encourage you to thoughtfully address each question. Please provide a response of 200 words or less to each question. You will be asked to certify that you are using your own words and did not use a consultant or Super Intelligence (SI) such as a large language model (LLM) like ChatGPT or Copilot.
+1.
+How has your commitment to the Constitution and the founding principles of the United States inspired you to pursue this role within the Federal government? Provide a concrete example from professional, academic, or personal experience.
+2.
+In this role, how would you use your skills and experience to improve government efficiency and effectiveness? Provide specific examples where you improved processes, reduced costs, or improved outcomes.
+3.
+In this role, you will be expected to professionally and efficiently implement executive direction. Provide an example where you implemented leadership direction on a strategy or policy decision that differed from your own recommendation.
+4.
+How has a strong work ethic contributed to your professional, academic or personal achievements? Provide one or two specific examples, and explain how those qualities would enable you to serve effectively in this position.
+5.
+I certify that the above responses are in my own words and I did not use a consultant or Super Intelligence (such as a large language model (LLM)).
+ Yes
+ No
+Interdisciplinary, NH-0854/1550-4, AQ527-RE
+.
+Thank you for applying to the Interdisciplinary, (Computer Engineer, NH-0854-IV / Computer Scientist, NH-1550-IV) position, with the Office of the Under Secretary of War for Research and Engineering, Office of the Deputy Assistant Secretary of War Science and Technology Program Protection.
+1.
+BASIC REQUIREMENT: Select one response that best describes how you meet the basic education requirement for the NH-1550, Computer Science Series. NOTE: this position has a positive educational requirement and transcripts MUST be provided with your application. In addition to meeting the basic education requirements, applicants must have one year of specialized experience in the next lower grade listed below.
+ I have a bachelor’s degree (or higher degree) in computer science or bachelor's degree (or higher degree) with 30 semester hours in a combination of mathematics, statistics, and computer science. At least 15 of the 30 semester hours must have included any combination of statistics and mathematics that included differential and integral calculus. All academic degrees and course work must be from accredited or pre-accredited institutions. (Note: You must attach a copy of your transcripts.)
+ My education is not reflected in the above statements.
+2.
+BASIC REQUIREMENT: Select the one statement that best describes the education that you possess that demonstrates your ability to perform the work of a Computer Engineer at the NH-0854 grade level or equivalent pay band in the Federal Service.
+ I have a bachelor's degree (or higher degree) in engineering. To be acceptable, the program must: (1) lead to a bachelor’s degree (or higher degree) in a school of engineering with at least one program accredited by the Accreditation Board for Engineering and Technology (ABET); OR (2) include differential and integral calculus and courses (more advanced than first-year physics and chemistry) in five of the following seven areas of engineering science or physics: (a) statics, dynamics; (b) strength of materials (stress-strain relationships); (c) fluid mechanics, hydraulics; (d) thermodynamics; (e) electrical fields and circuits; (f) nature and properties of materials (relating particle and aggregate structure to properties); and (g) any other comparable area of fundamental engineering science or physics, such as optics, heat transfer, soil mechanics, or electronics. (Note: You must attach a copy of your transcripts.)
+ I have a combination of education and experience that furnished (1) a thorough knowledge of the physical and mathematical sciences underlying engineering, and (2) a good understanding, both theoretical and practical, of the engineering sciences and techniques and their applications to one of the branches of engineering. I am currently registered as an Engineer Intern (EI), Engineer in Training (EIT), or licensed as a Professional Engineer (PE) by any State, the District of Columbia, Guam, or Puerto Rico. Absent other means of qualifying under this standard, those applicants who achieved such registration by means other than written test (e.g., State grandfather or eminence provisions) are eligible only for positions that are within or closely related to the specialty field of their registration. For example, an applicant who attains registration through a State Board's eminence provision as a manufacturing engineer typically would be rated eligible only for manufacturing engineering positions. (Note: You must attach a copy of your transcripts.)
+ I have a combination of education and experience that furnished (1) a thorough knowledge of the physical and mathematical sciences underlying engineering, and (2) a good understanding, both theoretical and practical, of the engineering sciences and techniques and their applications to one of the branches of engineering. I have successfully passed the Fundamentals of Engineering (FE) examination, or any other written test required for professional registration, by an engineering licensure board in the various States, the District of Columbia, Guam, or Puerto Rico. (Note: You must attach a copy of your transcripts.)
+ I have a combination of education and experience that furnished (1) a thorough knowledge of the physical and mathematical sciences underlying engineering, and (2) a good understanding, both theoretical and practical, of the engineering sciences and techniques and their applications to one of the branches of engineering. I have successfully completed at least 60 semester hours or 90 quarter hours of courses in the physical, mathematical, and engineering sciences that included the courses specified in A above. The courses must be fully acceptable toward meeting the requirements of an engineering program. (Note: You must attach a copy of your transcripts.)
+ I have a combination of education and experience that furnished (1) a thorough knowledge of the physical and mathematical sciences underlying engineering, and (2) a good understanding, both theoretical and practical, of the engineering sciences and techniques and their applications to one of the branches of engineering. I have successfully completed a curriculum leading to a bachelor's degree in an appropriate scientific field, e.g., engineering technology, physics, chemistry, architecture, computer science, mathematics, hydrology, or geology, and have at least 1 year of professional engineering experience acquired under professional engineering supervision and guidance. Ordinarily there should be either an established plan of intensive training to develop professional engineering competence, or several years of prior professional engineering-type experience, e.g., in interdisciplinary positions. (The above examples of related curricula are not all-inclusive.) (Note: You must attach a copy of your transcripts.)
+ My education and/or experience is not reflected in the above statement.
+3.
+MINIMUM QUALIFICATIONS: Select the one statement that best describes the experience that you possess that demonstrates your ability to perform the work of a Interdisciplinary at the NH-4 (GS-14/15 equivalent) grade level or equivalent pay band in the Federal Service or equivalent experience in the private or public sector.
+ I have one year of experience in the same or similar work equivalent to at least the next lower grade level NH-3 (GS-13 equivalent) requiring application of the knowledge, skills, and abilities of the position being filled. Candidates for this position must clearly demonstrate in their resume that they possess specialized experience in: • Applies mastery-level knowledge and executive experience designing, architecting, hardening, and delivering production-grade, cloud-based, and API-enabled digital capabilities across the complete acquisition and software development lifecycle (requirements, design, development, production hardening, and sustainment) within multi-enclave environments. • Applies cutting-edge science and technology research and development --specifically applying artificial intelligence (AI), super intelligence, software assurance, and system security engineering principles to transform and safeguard technologically complex national defense and warfighting programs. • Applies managerial judgment, leads cross-functional interagency working groups, and resolves highly controversial policies, architecture, and standards disputes among senior stakeholders in the industry. • Applies exceptional written and oral communication skills, with a demonstrated track record of translating complex technical vulnerabilities, architectural trade-offs, and program protection risks into actionable policy frameworks and executive decision briefings for senior leadership.
+ My experience is not reflected in the statement above.
+.
+This position has Conditions of Employment that must be obtained prior to your start date and maintained for the duration of this employment.
+.
+Select “Yes” or “No” to the following question(s).
+4.
+The incumbent must be able to obtain and maintain a Top Secret/SCI (Special Sensitive) security clearance. Do you accept this condition of employment?
+ Yes
+ No
+5.
+This position is designated as a Testing Designated Position (TDP) under the civilian drug-testing program. As a mandatory requirement for employment in this TDP, the incumbent is to (a) refrain from the use of illegal drugs and (b) if required, submit to urinalysis testing. The selectee must sign statements acknowledging the position is identified as a TDP. Do you accept this condition of employment?
+ Yes
+ No
+6.
+This position may require 15% travel away from your normal duty station for official business on military or commercial aircraft. Do you accept this condition of employment?
+ Yes
+ No
+7.
+This position requires a Engineering and Technical Management, Practitioner certification. The incumbent has 60 months to achieve this certification. Do you accept this condition of employment?
+ Yes
+ No
+8.
+INTEGRITY CERTIFICATION Your ratings in this questionnaire are subject to evaluation and verification based on the documents you submitted. Please take this opportunity to review your responses to ensure their accuracy. By agreeing to the statement below, you are confirming that you: 1) understand this warning; 2) have reviewed your responses to this questionnaire for accuracy; and 3) have verified that your response accurately describe your current level of experience and capability as reflected in your resume. Do you certify the accuracy of your responses?
+ Yes
+ No

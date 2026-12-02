@@ -1,0 +1,24 @@
+Position Title
+IT Specialist (Network)
+Agency
+U.S. Army Cyber Command
+Announcement Number
+DAKB-27-13126097-CES
+Open Period
+Dec 01, 2026 to Dec 22, 2026
+Eligibilities
+1.
+Current Army Cyber Excepted Service (CES) Employee Do you meet the following? Current Department of the Army CES employee; Supporting documentation: You are required to submit acceptable proof of your appointment eligibility by submitting a copy of your most recent non-award SF-50, Notice of Personnel Action that reflects "UKM" in Block 5-C, "0", "1", "2", or "3" in block 24 (Tenure), "2" in block 34 (Position Occupied), and, if applicable, your highest grade held on a permanent basis along with your application/resume package. To obtain a copy of SF-50s from employment with the Department of Defense, go to My Biz . Are you a current Army Cyber Excepted Service (CES) employee?
+ Yes
+ No
+MQ Only-KB 606371 13093545 MP
+.
+Thank you for your interest in an IT Specialist (Network) with Department of the Army. Your resume and the responses you provide to this assessment questionnaire will be used to determine if you are among the best qualified for this position. Your responses are subject to verification. Please review your responses for accuracy before you submit your application.
+1.
+Select the one statement that best describes directly applicable experience that demonstrates the possession of knowledge, skills, abilities, and competencies necessary for immediate success in the position. Qualifying experience may have been acquired in any public or private sector job, but will clearly demonstrate past experience in the application of the particular competencies or knowledge, skills, and abilities necessary to successfully perform the duties of the position. Such experience is typically in or directly related to the work of the position to be filled.
+ I have at least 1 year of applicable experience that demonstrates the possession of knowledge, skills, abilities, and competencies necessary for immediate success in the position. Qualifying experience would be demonstrated by Maintaining network system software and/or hardware which provides information to command in support of decision making for installation and local area networks; Analyzing the scope of computer network work to be automated to suggest recommendations that could determine the need for system updates; Preparing research for supervisors to develop into formal briefings for senior commands officials and others as required; and Assists Node Site Coordinator for SIPRNET and NIPRNET to coordinate installation, testing and operation of node circuits for Defense Information Systems Agency (DISA), Department of the Army, Pentagon, and contractor representatives at Fort Huachuca.
+ My experience and/or education is not reflected in any of the above statements.
+2.
+Your responses to the Announcement and Assessment Questionnaires, along with your resume and all supporting documentation are subject to evaluation and verification to ensure accuracy. Please take this opportunity to review your responses to ensure their accuracy.
+ Yes, I verify that all of my responses to this questionnaire are true and accurate. I accept that if my supporting documentation and/or later steps in the selection process do not support one or more of my responses to the questionnaire that my application may be rated lower and/or I may be removed from further consideration.
+ No. I do not accept this agreement and/or I no longer wish to be considered for this position.
