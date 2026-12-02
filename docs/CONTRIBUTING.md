@@ -8,7 +8,7 @@ If you are having a problem with this project, adding an issue in the Issue Queu
 
 ## Documentation contributions
 
-See [docs/DOCUMENTATION.md](./DOCUMENTATION.md).
+The README says what the project is, and [HANDOFF.md](./HANDOFF.md) says how it runs and why. If you change how something works, update HANDOFF in the same pull request.
 
 ## Code contributions
 
@@ -39,7 +39,7 @@ After pulling, rerun `pip install -r requirements.txt` and `git lfs pull`.
 
 #### Code styles and linting
 
-See [docs/CODING_STYLES_LINTING.md](./CODING_STYLES_LINTING.md).
+Spacing and line endings are set in `.editorconfig`; an EditorConfig plugin for your editor applies them. There is no linter configured.
 
 #### Writing tests
 

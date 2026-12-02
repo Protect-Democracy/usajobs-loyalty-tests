@@ -147,7 +147,6 @@ you expected one, look there.
 | `cap_alert.py` | daily | Tripwire: an exact count of 500 or 10,000 looks like silent pagination truncation and opens an issue. |
 | `test_collect_data_units.py`, `test_data_integrity.py` | test | Collector unit tests (API mocked); today's data vs `data_baseline.json`. |
 | `run_single.sh`, `run_parallel.sh`, `monitor_parallel.sh` | manual | Historical backfill for a date range or several years in tmux, and a progress display. |
-| `backfill_drop_descriptor.py` | one-time, done | Dropped the raw posting blob from the current-jobs parquets (it was 98.9% of the bytes and ran the runner out of memory). Kept as a record; nothing calls it. |
 
 **`src/generate_site/`: questionnaires and the site**
 
