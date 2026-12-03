@@ -1,0 +1,153 @@
+Position Title
+Supervisory Research Physicist
+Agency
+National Oceanic and Atmospheric Administration
+Announcement Number
+OAR-27-13127526-DHA
+Open Period
+Dec 03, 2026 to Dec 09, 2026
+Eligibilities
+1.
+Do you claim Veterans’ Preference?
+ No, I do not claim Veterans' Preference
+ 0-point Sole Survivorship Preference (SSP)
+ 5-point preference based on active duty in the U.S. Armed Forces (TP)
+ 10-point preference for non-compensable disability or Purple Heart (XP)
+ 10-point preference based on a compensable service connected disability of at least 10% but less than 30% (CP)
+ 10 point preference based on widow/widower or parent of a deceased veteran, or spouse or parent of a disabled veteran (XP)
+ 10-point preference based on a compensable service connected disability of 30% or more (CPS)
+2.
+Are you a current Department of Commerce employee who meets the definition of surplus or displaced definition of surplus or displaced from a position in the competitive service that makes you eligible under the Career Transition Assistance Plan (CTAP)? Note: You are required to submit supporting documentation as proof of eligibility. If yes, please confirm that you meet all the following eligibility requirements: This position is in the same local commuting area as the position of record from which you will be separated; and This position is at a grade level no higher than the grade of the position of record from which you will be separated; and This position has no greater promotion potential than the position of record from which you will be separated; and You have a current performance rating of record of at least fully successful or the equivalent; and You have not yet been separated.
+ Yes
+ No
+3.
+Are you a current or former employee of a Federal agency who meets the definition of surplus or displaced from a position in the competitive service from a Federal agency outside of the Department of Commerce that makes you eligible under the Interagency Career Transition Assistance Plan (ICTAP)? Note: You are required to submit supporting documentation as proof of eligibility. If yes , please confirm that you meet all the following eligibility requirements: This position is in the same local commuting area as the position of record from which you were separated; and This position is at a grade level no higher than the grade of the position of record from which you were separated; and This position has no greater promotion potential than the position of record from which you were separated; and Your last performance rating of record was at least fully successful or the equivalent; and You were separated from your position of record less than one (1) year ago.
+ Yes
+ No
+Preferences
+1.
+I authorize my application information being shared with hiring managers for similar positions. I understand this option may not result in further consideration for additional positions nor will it impact my application for this announcement.
+ Yes
+ No
+Merit Hiring Plan Essay Questions
+.
+The following four narrative questions provide an opportunity for you to highlight your dedication to public service for the hiring manager and agency leadership (or designee(s)). While your responses are not required and will not be scored, we encourage you to thoughtfully address each question. Please provide a response of 200 words or less to each question. You will be asked to certify that you are using your own words and did not use a consultant or Super Intelligence (SI) such as a large language model (LLM) like ChatGPT or Copilot.
+1.
+How has your commitment to the Constitution and the founding principles of the United States inspired you to pursue this role within the Federal government? Provide a concrete example from professional, academic, or personal experience.
+2.
+In this role, how would you use your skills and experience to improve government efficiency and effectiveness? Provide specific examples where you improved processes, reduced costs, or improved outcomes.
+3.
+In this role, you will be expected to professionally and efficiently implement executive direction. Provide an example where you implemented leadership direction on a strategy or policy decision that differed from your own recommendation.
+4.
+How has a strong work ethic contributed to your professional, academic or personal achievements? Provide one or two specific examples, and explain how those qualities would enable you to serve effectively in this position.
+5.
+I certify that the above responses are in my own words and I did not use a consultant or Super Intelligence (such as a large language model (LLM)).
+ Yes
+ No
+IOR and SE Questions
+1.
+I meet the Individual Occupational Requirements for the Physics Series 1310 because I have:
+ Degree: physics; or related degree that included at least 24 semester hours in physics. (Note: the courses must have included a fundamental course in general physics and, in addition, courses in any two of the following: electricity and magnetism, heat, light, mechanics, modern physics, and sound.)
+ Combination of education and experience -- courses equivalent to a major in physics totaling at least 24 semester hours, plus appropriate experience or additional education. (Note: the courses must have included a fundamental course in general physics and, in addition, courses in any two of the following: electricity and magnetism, heat, light, mechanics, modern physics, and sound.)
+ I do not meet the Individual Occupational Requirements for the Physics Series 1310.
+2.
+In addition to meeting the Individual Occupational Requirements, select the one statement that best describes your experience performing the work of a Supervisory Research Physicist, ZP-1310-5 pay band or equivalent grade level (GS-15) in the Federal service.
+ I have at least one full year (52 weeks) of specialized experience equivalent to the next lower pay band (ZP-4) or GS-14 grade level in the Federal service which includes all of the following: Designing, developing, or operating specialized instrumentation to measure atmospheric trace gases or aerosols; Analyzing and interpreting atmospheric measurement datasets to publish peer-reviewed research on climate, air quality, or stratospheric ozone depletion; and Planning, evaluating, and leading projects or teams, such as assigning work, setting priorities, and providing feedback on work assignments.
+ I do not possess the experience described above.
+JKT
+1.
+Which approach is most appropriate for ensuring the accuracy and reliability of atmospheric trace gas measurements collected from ground-based, airborne, and laboratory platforms?
+ Relying primarily on historical measurements to establish expected atmospheric concentrations.
+ Using a single measurement platform to eliminate differences between instruments.
+ Applying instrument calibration, quality assurance procedures, measurement validation, and intercomparison techniques across platforms.
+ Averaging all collected measurements without evaluating instrument performance or measurement uncertainty.
+2.
+When conducting atmospheric aerosol measurements, which factors are most important when evaluating the reliability and interpretation of collected data?
+ Instrument calibration, aerosol properties, environmental conditions, sampling methodology, and measurement uncertainty.
+ The geographic location where the measurements were collected.
+ The number of measurements collected, regardless of instrument conditions.
+ The frequency with which instruments are operated.
+3.
+Which statement best describes the relationship between atmospheric chemical composition and climate processes?
+ Atmospheric chemical composition has little influence on radiative forcing or climate processes.
+ Atmospheric composition affects only the troposphere and has no influence on stratospheric processes.
+ Climate processes are primarily determined by atmospheric temperature measurements rather than chemical composition.
+ Changes in atmospheric trace gases and aerosols can influence radiative forcing, atmospheric chemistry, and climate processes.
+4.
+Which of the following best explains how atmospheric chemical processes contribute to stratospheric ozone depletion?
+ Increased concentrations of atmospheric oxygen directly prevent ozone formation.
+ Chemical reactions involving chlorine- and bromine-containing compounds can catalytically destroy ozone molecules in the stratosphere.
+ Changes in tropospheric humidity eliminate ozone production in the stratosphere.
+ Aerosol measurements alone determine the rate of stratospheric ozone depletion.
+5.
+A research team identifies limitations in existing instrumentation used to measure atmospheric trace gases during airborne field campaigns. What is the most appropriate approach to addressing this limitation?
+ Evaluate instrument performance, identify measurement limitations, establish research requirements, and develop or modify instrumentation to improve measurement accuracy and reliability.
+ Discontinue airborne measurements and rely exclusively on laboratory measurements.
+ Continue using existing instrumentation and address measurement limitations only during data analysis.
+ Replace existing instrumentation without conducting additional testing.
+6.
+What is the primary purpose of developing and applying numerical models of atmospheric chemical and physical processes?
+ To replace direct atmospheric measurements with theoretical predictions.
+ To establish atmospheric conditions without considering observational data.
+ To simulate atmospheric processes, evaluate chemical and physical interactions, and improve understanding of atmospheric composition and variability.
+ To eliminate uncertainties associated with atmospheric measurements.
+7.
+A research team collects atmospheric measurements from multiple ground-based and airborne platforms. Which approach would best support scientifically defensible conclusions?
+ Analyze each dataset independently without considering differences in measurement techniques.
+ Evaluate data quality, account for instrument uncertainties, compare observations across platforms, and interpret findings within the context of established atmospheric processes.
+ Select measurements that most closely support the original research hypothesis.
+ Prioritize the largest dataset regardless of its accuracy or relevance.
+8.
+Which approach best demonstrates effective communication and dissemination of atmospheric research findings?
+ Preparing technical summaries exclusively for internal laboratory use.
+ Publishing research findings without documenting the methodology or supporting data.
+ Limiting research findings to verbal presentations at scientific conferences.
+ Preparing peer-reviewed publications, technical reports, presentations, and briefings that communicate research methodology, findings, limitations, and implications for atmospheric science.
+9.
+When determining future research priorities for an atmospheric research program, which approach is most appropriate?
+ Prioritize research based solely on individual scientists' interests.
+ Continue existing research activities without evaluating their scientific relevance.
+ Evaluate emerging scientific questions, research capabilities, available resources, scientific opportunities, and alignment with established research objectives.
+ Select research projects based primarily on the availability of instrumentation.
+10.
+A research program requires atmospheric measurements involving specialized instrumentation and scientific expertise available at multiple research institutions. What is the most effective approach to accomplishing the research objectives?
+ Conduct all research independently to maintain control over the scientific process.
+ Establish collaborative partnerships that define shared research objectives, responsibilities, resources, data-sharing expectations, and scientific contributions.
+ Transfer responsibility for the research to the external institution with the most available resources.
+ Limit collaboration to sharing final research publications.
+11.
+During a collaborative atmospheric field campaign, participating research institutions identify differences in measurement methodologies and data collection procedures. What should the research lead do?
+ Allow each institution to continue using its preferred methodology without coordination.
+ Exclude data collected by institutions using different methodologies.
+ Postpone the research until all institutions can purchase identical instrumentation.
+ Establish common research protocols, coordinate measurement procedures, communicate technical requirements, and develop procedures for evaluating and integrating the collected data.
+12.
+A research program produces findings related to stratospheric ozone depletion and climate change that may inform scientific discussions and public policy considerations. What is the most appropriate approach for communicating these findings?
+ Communicate scientifically supported findings, explain uncertainties and limitations, and provide objective technical information relevant to stakeholder discussions and decision-making.
+ Present preliminary research conclusions as established scientific facts to support immediate policy action.
+ Restrict communication of research findings to scientific journals.
+ Modify scientific conclusions to align with the priorities of participating stakeholders.
+13.
+A Supervisory Research Physicist is responsible for managing multiple atmospheric research projects involving laboratory experiments, field measurements, and scientific publications. Which approach best demonstrates effective workforce planning and work assignment?
+ Assign projects based primarily on employee availability without considering technical expertise.
+ Allow employees to independently determine research priorities without supervisory coordination.
+ Assign all technically complex projects to the most experienced employee.
+ Establish research priorities, evaluate employee competencies and workload, distribute assignments according to organizational objectives, and monitor progress against established schedules.
+14.
+A subordinate researcher consistently produces technically sound atmospheric measurement data but repeatedly misses project deadlines and does not adequately communicate research progress. What is the most appropriate supervisory response?
+ Evaluate the employee exclusively on the scientific quality of the research.
+ Immediately recommend disciplinary action without discussing the performance deficiencies.
+ Communicate performance expectations, document concerns, provide constructive feedback and appropriate guidance, and establish measurable performance improvement objectives.
+ Reassign the employee's research responsibilities without providing an explanation.
+15.
+A research organization is introducing new atmospheric measurement instrumentation and advanced analytical methods. Several employees require additional technical expertise to support upcoming research projects. What is the most effective supervisory action?
+ Hire additional employees rather than developing the capabilities of the existing workforce.
+ Identify employee developmental needs, establish appropriate training opportunities, provide technical mentoring, and evaluate the effectiveness of the development activities.
+ Require employees to independently acquire the necessary skills outside their assigned work responsibilities.
+ Assign the new instrumentation responsibilities exclusively to employees who already possess the required expertise.
+.
+Select “Yes” or “No” to the following question(s).
+16.
+I certify that I did not use a consultant or artificial intelligence tool (such as a large language model) to complete the responses above. To the best of my knowledge, all information provided in my application is true and accurate. I affirm that I have truthfully and accurately represented my work experience, knowledge, skills, abilities, and education. I understand that providing false or misleading information may result in disqualification from consideration or termination of employment if hired. I further certify that I have read the entire vacancy announcement, reviewed my responses to the eligibility questions for accuracy, and understand the requirements regarding supporting documentation, including what must be submitted and applicable deadlines.
+ Yes
+ No
