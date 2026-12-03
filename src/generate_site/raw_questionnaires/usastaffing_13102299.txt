@@ -1,0 +1,352 @@
+Position Title
+Materials Handler Leader (Forklift Operator)
+Agency
+Internal Revenue Service
+Announcement Number
+27-13102299B-TSX-6907-5
+Open Period
+Dec 02, 2026 to Dec 10, 2026
+Eligibilities
+1.
+Do you claim Veterans’ Preference?
+ No, I do not claim Veterans' Preference
+ 0-point Sole Survivorship Preference (SSP)
+ 5-point preference based on active duty in the U.S. Armed Forces (TP)
+ 10-point preference for non-compensable disability or Purple Heart (XP)
+ 10-point preference based on a compensable service connected disability of at least 10% but less than 30% (CP)
+ 10 point preference based on widow/widower or parent of a deceased veteran, or spouse or parent of a disabled veteran (XP)
+ 10-point preference based on a compensable service connected disability of 30% or more (CPS)
+2.
+IRS CTAP Candidate - Are you a current displaced or surplus IRS employee and: you are located either within or outside the local commuting area of this vacancy, AND your grade is equivalent to or below the grade level of this vacancy, AND your position has the same or higher promotion potential of this vacancy, AND your last performance rating of record is at least fully successful or the equivalent? If you indicate "Yes" for this question, you MUST submit supporting documentation to validate your claim of CTAP eligibility such as a Reduction in Force (RIF) separation notice or a Certificate of Expected Separation (CES) AND a copy of your most recent annual performance appraisal AND a copy of your most recent SF-50 (Notification of Personnel Action). For more information, review Career Transition Assistance Plan (CTAP)/Interagency Career Transition Assistance Plan (ICTAP).
+ Yes
+ No
+3.
+Treasury CTAP Candidate - Are you a current displaced or surplus Department of Treasury (non-IRS) employee and: you are located within the same local commuting area of this vacancy, AND your grade is equivalent to or below the grade level of this vacancy, AND your position has the same or higher promotion potential of this vacancy, AND your last performance rating of record is at least fully successful or the equivalent? If you indicate "Yes" for this question, you MUST submit supporting documentation to validate your claim of CTAP eligibility such as a Reduction in Force (RIF) separation notice or a Certificate of Expected Separation (CES) AND a copy of your most recent annual performance appraisal AND a copy of your latest SF-50 (Notification of Personnel Action). For more information, review Career Transition Assistance Plan (CTAP)/Interagency Career Transition Assistance Plan (ICTAP).
+ Yes
+ No
+4.
+ICTAP Candidate - Are you a current or former federal employee displaced from a position in a federal agency other than the agency hiring for this position and: you are located within the same local commuting area of this vacancy, AND your grade is equivalent to or below the grade level of this vacancy, AND your position has the same or higher promotion potential of this vacancy, AND your last performance rating of record is at least fully successful or the equivalent? If you indicate "Yes" for this question, you MUST submit supporting documentation to validate your claim of ICTAP eligibility such as a Reduction in Force (RIF) separation notice or a Proposed Removal/Separation notice AND a copy of your most recent annual performance appraisal, AND a copy of your most recent SF-50 (Notification of Personnel Action) or equivalent personnel action form. For more information, review Career Transition Assistance Plan (CTAP)/Interagency Career Transition Assistance Plan (ICTAP).
+ Yes
+ No
+5.
+U.S. Citizen Candidate - Are you a U.S. citizen (either by birth or naturalization) or national of the United States?
+ Yes
+ No
+Preferences
+1.
+Employees of the Internal Revenue Service (IRS) must demonstrate the highest level of ethics and integrity, and must be in compliance with all Federal Tax requirements. Applicants being considered for employment with the IRS will be subject to a tax check. You can "Get Your Tax Record" at http://www.irs.gov/ ( https://www.irs.gov/individuals/get-transcript ) and check the status of your account, balance owed, payment history, make a payment, or review answers to tax questions. Applicants not in compliance will be determined unsuitable for employment with IRS. Your responses to the following questions will be verified; Applicants providing false information may be made ineligible and will be subject to debarment for future employment opportunities with the IRS. Please select the response that best describes your compliance with all Federal Tax requirements. You will be subject to a tax check that will verify your response to this question.
+ I am currently compliant with all Federal Tax requirements. I have filed all tax returns, and, if applicable, paid any balance that was due.
+ I currently have an outstanding tax obligation and/or balance due and have made the necessary arrangements with IRS to satisfy my Federal Tax obligations.
+ I have an outstanding tax obligation and/or balance due and have NOT made any arrangements with IRS to satisfy my Federal Tax obligations.
+ None of the above.
+2.
+The following question is regarding your Selective Service status. If you are a male born after December 31, 1959, and are at least 18 years of age, civil service employment law ( 5 U.S.C. 3328 ) requires that you must be registered with the Selective Service System, unless you meet certain exemptions under Selective Service law . If you are required to register but knowingly and willfully fail to do so, you are ineligible for appointment by executive agencies of the Federal Government (5 CFR 300.704). Visit http://www.sss.gov/ for additional information.
+ I certify that I have registered for Selective Service.
+ I have not registered for Selective Service, but I have an approved exemption or served in the military continuously from age 18 to age 26.
+ I have not reached my 18th birthday and understand I am required by law to register at that time.
+ I was required to register for Selective Service and did not register. I do not have an approved exemption, and I have not served in the military.
+ I was born female or born before January 1, 1960, and I am not required to register by law
+3.
+If you are a current Federal employee, by what agency and organization are you employed?
+ Treasury - (BEP) Bureau of Engraving and Printing
+ Treasury - (DO) Departmental Offices
+ Treasury - (FinCEN) Financial Crimes Enforcement Network
+ Treasury - (FS) Bureau of the Fiscal Service
+ Treasury - IRS
+ Treasury - IRS Office of the Chief Counsel
+ Treasury - (MINT) United States Mint
+ Treasury - (OCC) Office of the Comptroller of the Currency
+ Treasury - (OIG) Office of Inspector General
+ Treasury - (SIGTARP) Special Inspector General for TARP
+ Treasury - (TIGTA) Treasury Inspector General for Tax Admin
+ Treasury - (TTB) Alcohol & Tobacco Tax and Trade Bureau
+ AFRH - Armed Forces Retirement Home
+ DHS - (USSS) United States Secret Service
+ DOJ - (ATF) Bureau of Alcohol, Tobacco, Firearms and Explosives
+ FHFA - (OIG) Office of the Inspector General
+ FMSHRC - Federal Mine Safety and Health Review Commission
+ GAO - Government Accountability Office
+ HUD - (OIG) Office of Inspector General
+ USDA - (FNS) Food and Nutrition Service
+ USDA - (OCIO) International Technology Services
+ USOGE - (OGE) Office of Government Ethics
+ Veterans Affairs - (OIG) Office of Inspector General
+ Other
+ Not Applicable
+4.
+If you selected "Other", please enter the agency and organization.
+5.
+If you are a current Federal employee, what is your duty station? [City, State]
+6.
+If you are a Federal employee, under what type of appointment are you currently serving?
+ Career Appointment, competitive service
+ Career-conditional Appointment, competitive service
+ Career Appointment, Excepted service - Treasury - Office of the Comptroller of the Currency (OCC)
+ Career-Conditional Appointment, Excepted service - Treasury - Office of the Comptroller of the Currency (OCC)
+ Permanent Excepted Service Appointment (Government Accountability Office)
+ Other Excepted Service Appointment (Government Accountability Office)
+ Excepted Service Appointment (other than listed)
+ Temporary (Time-Limited Appointment - not to exceed 1 year or less)
+ Term (Time-Limited Appointment - more than one year, not more than 4 years)
+ Pathways Program (Internship, Recent Graduates, or Presidential Management Fellows)
+ Not Applicable
+7.
+If you are, or ever were a Federal civilian employee, please provide your current or last pay plan, series, and grade level or pay band. For example: GS-0303-05, IR-0343-02, WG-5400-04.
+8.
+If you are, or ever were a Federal civilian employee, indicate the pay plan and grade level or pay band of the highest graded position you have ever held. For example: GS-05, IR-02, WG-04.
+9.
+Are you a current or former Federal employee with reinstatement eligibility?
+ Yes
+ No
+ Not Applicable
+10.
+Are you a retiree receiving a Federal annuity, either military or civilian? Note: If you are an annuitant, your salary or annuity may be reduced upon employment.
+ Yes
+ No
+11.
+Have you received a Voluntary Separation Incentive Payment (VSIP) within the past 5 years from the federal government, this is also known as a buyout? If "Yes", you must provide a copy of your separation SF-50 (Notification of Personnel Action) that documents the separation incentive/buyout. If you received a separation incentive and re-employed within 5 years following the effective date of separation you will be required to repay the entire amount of the buyout (including all deductions for taxes) to your former agency. I understand this requirement applies to any employment, of any length, in any entity of the Federal Government. Depending on the Public Law code, the separation incentive was awarded under, it may require the repayment be made prior to the employee's first day of employment or allow for the repayment be made over an extended period of time.
+ Yes
+ No
+ Not Applicable
+12.
+Regarding the effectiveness of our recruitment strategies; how did you first hear about this job?
+ Automated USAJOBS saved search notification
+ Posting on a job board or search agent other than USAJOBS (Monster, CareerBuilder, Indeed, LinkUp, etc.)
+ Social Media posting (Twitter, Facebook, LinkedIn, on-line job fairs, etc.)
+ IRS Careers Website
+ Referred by an IRS employee
+ Attended a recruitment event Job/Career Fair, Open House, Meet and Greet, Meetup, etc.
+ IRS Veterans Program Office
+ School/University announcement/career counselor
+ Organizational third party referral diversity or community organization, church, unemployment office, etc.
+ Newspaper print or online
+ Radio
+ Transit/Bus Advertisement
+ Banner Advertisement - Major News Websites
+ Banner Advertisement-Movie Theater Websites
+ IRS Post Card Mailing
+ Classified Advertisement Website, Craigslist, Angies List, etc.
+ IRS/FNS Hiring Event
+ Other
+ I prefer not to answer
+13.
+If you answered " Posting on a job board or search agent other than USAJOBS (Monster, CareerBuilder, Indeed, LinkUp, etc. " in the previous question, please indicate in the box below the name of the job board or search agent other than USAJOBS you saw the advertisement. If you answered " Social Media posting (Twitter, Facebook, LinkedIn, on-line job fairs, etc.) " in the previous question, please indicate in the box below the name of the Social Media platform you saw the advertisement. If you answered " Attended a recruitment event (Job/Career Fair, Open House, Meet & Greet, Meetup, etc.) " in the previous question, please indicate in the box below the name and state of the recruiting event. If you answered " School/University announcement/career counselor " in the previous question, please indicate in the box below the name of the school/university of the announcement where you saw the advertisement. If you answered " Third party referral, such as diversity or community organization, or employment office (Federal, state or local) " in the previous question, please indicate in the box below the name of the third party referral and the state you saw the advertisement. If you answered " Newspaper (print/online) " in the previous question, please indicate in the box below the name of the newspaper and the state you saw the advertisement. If you answered " Radio " in the previous question, please indicate in the box below the name of the radio station and state you heard the advertisement. If you answered " Transit/Bus Advertisement " in the previous question, please indicate in the box below the city and state you saw the advertisement. If you answered " Banner Advertisement - Major News Websites " in the previous question, please indicate in the box below the website. If you answered " Banner Advertisement - Movie Theater Websites " in the previous question, please indicate in the box below the website. If you answered " Classified Advertisement Website (Craigslist, Angie's List, etc.) " in the previous question, please indicate in the box below the name of the website, city and state. If you answered " Other " in the previous question, please specify in the box below.
+14.
+Current or Former Political Appointees: The Office of Personnel Management (OPM) must authorize employment offers made to current or former political appointees. If you are currently employed, or have been employed within the last 5 years, in any one of the categories below, you must disclose this information. Failure to disclose this information could result in disciplinary action including removal from Federal Service. Are you a current or former political appointee as described under 5 U.S.C. sections 5312 through 5316 (relating to the Executive Schedule)? -OR- Are you a current or former political Schedule A, Schedule C, or an individual who serves or served in a political capacity under agency-specific authority in the Executive Branch? -OR- Are you a current or former noncareer SES appointee, or an individual who serves or served in a political capacity under Limited Term SES or Limited Emergency SES appointment in the Executive Branch?
+ Yes
+ No
+15.
+If yes, identify the position held, the employing agency/organization, and the dates of the appointment. Please provide SF-50s showing your political appointment and, if applicable, resignation/termination SF-50.
+16.
+For positions with an education requirement, or if you are qualifying for this position by substituting education or training for experience, are you aware that you must submit a copy of your transcripts or equivalent as specified in this announcement. An official transcript will be required if you are selected. FOREIGN EDUCATION: You must show proof the education credentials have been deemed to be at least equivalent to that gained in conventional U.S. education program. It is your responsibility to provide such evidence when applying. We recommend choosing an evaluator from a member organization of one of the following national associations of credential evaluation services: National Association of Credential Evaluation Services (NACES) or Association of International Credentials Evaluators (AICE) .
+ Yes
+ No
+17.
+Have you attended any of Treasury's information sessions? (Please click all that apply)
+ Navigating USAJOBS
+ Writing Your Federal Resume
+ Interviewing Techniques
+ Early Career Programs (Students, Recent Graduates, Entry Level, Apprenticeship)
+ None of the above
+18.
+Applicants must meet the minimum age requirements for this position. Please indicate the option which best describes your current status. If you are 16 or 17 years of age, you MUST submit documentation of graduation from high school (or equivalent); OR completion of a formal vocational training program; OR statement from school authorities agreeing with your decision to pursue employment rather than continuing your education.
+ I am 18 years of age or older.
+ I am 16 or 17 years of age and have graduated from high school or have been awarded a certificate equivalent to graduating from high school.
+ I am 16 or 17 years of age and have completed a formal vocational training program.
+ I am 16 or 17 years of age and have a statement from school authorities agreeing with my decision to pursue employment rather than continuing my education.
+ I am 16 or 17 years of age and am currently enrolled in high school (a student).
+ I am under 16 years of age.
+19.
+To qualify for this position and receive full credit for your relevant experience you must include the following for each position: Employer Name & Job Title, Employment ( MM/DD/YYYY ) start and end date or present, Number of hours worked per week Brief description of duties that clearly demonstrate your qualifications. Include pay plan, series, and grade (e.g., GS-0301-09) for all federal service jobs. Do you understand that failure to provide sufficient evidence in your resume may result in a "not qualified" determination.
+ Yes
+ No
+SAMPLE EXTERNAL FOR TA&E ONLY
+.
+Thank you for your interest in applying for this position. Your responses to the following questions supplement the information provided in your resume.
+.
+QUALIFICATIONS: EXPERIENCE WL-6907-05: A specific length of training and experience is not required, but you must show evidence of training or experience of sufficient scope and quality of your ability to do the work of this position. To be qualifying your experience must include: Applying warehouse technical knowledge and leadership methods to assign and distribute work, establish priorities, demonstrate work methods, coach employees, monitor work completion, coordinate receiving, storage, picking, and shipping activities, and resolve routine work-related problems. Operating forklifts to safely and efficiently load and unload trucks, carts, and pallets. Receiving, storing, processing, and assembling a variety of bin and bulk supplies, materials, equipment, and commodities for issue, shipment, and distribution using manual, mechanized, and automated material-handling equipment, devices, and systems. Applying established warehousing methods and procedures to select storage locations, arrange, stack, palletize, inventory, and relocate materials based on product size, weight, quantity, and storage requirements. Loading, unloading, and moving materials using appropriate stock movement methods and equipment, applying knowledge of load capacities, load balance, lifting requirements, and equipment maneuverability to prevent product damage. Operating, inspecting, cleaning, and performing routine adjustments and minor maintenance on forklifts and other material-handling equipment; following safety procedures to recognize, address, and report equipment deficiencies and workplace hazards. WAGE LEADER (WL) LEADERSHIP QUALIFICATIONS - ELEMENT 73 Applicants must demonstrate the ability to lead employees performing materials-handling and warehouse operations. This includes distributing work, establishing priorities, explaining assignments, providing work instructions, monitoring work, coordinating workflow, and addressing routine work-related problems. PHYSICAL REQUIREMENTS The position requires frequent standing, walking, bending, stooping, reaching, and lifting and carrying materials weighing up to approximately 70 pounds. Heavier materials may be handled with assistance or mechanical lifting devices. Work may involve operating material-handling equipment and working in industrial warehouse environments, including dock and outside areas.
+1.
+EXPERIENCE WL-05: To be qualifying your experience must include: Applying warehouse technical knowledge and leadership methods to assign and distribute work, establish priorities, demonstrate work methods, coach employees, monitor work completion, coordinate receiving, storage, picking, and shipping activities, and resolve routine work-related problems. Operating forklifts to safely and efficiently load and unload trucks, carts, and pallets. Receiving, storing, processing, and assembling a variety of bin and bulk supplies, materials, equipment, and commodities for issue, shipment, and distribution using manual, mechanized, and automated material-handling equipment, devices, and systems. Applying established warehousing methods and procedures to select storage locations, arrange, stack, palletize, inventory, and relocate materials based on product size, weight, quantity, and storage requirements. Loading, unloading, and moving materials using appropriate stock movement methods and equipment, applying knowledge of load capacities, load balance, lifting requirements, and equipment maneuverability to prevent product damage. Operating, inspecting, cleaning, and performing routine adjustments and minor maintenance on forklifts and other material-handling equipment; following safety procedures to recognize, address, and report equipment deficiencies and workplace hazards. Which of the following best describes your ability to perform the duties of a Materials Handler Leader (Forklift Operator), WG-6907-05, without more than minimal supervision?
+ I have the ability to perform the most difficult and complex Materials Handler activities with a high degree of independence. I am considered an expert in warehouse operations and material handling and can apply advanced technical knowledge and leadership methods to assign and distribute work, establish priorities, demonstrate work methods, coach employees, monitor work completion, coordinate receiving, storage, picking, shipping, and distribution activities, and resolve difficult or unusual work-related problems. I am highly skilled in operating forklifts and other material-handling equipment to load, unload, and move trucks, carts, pallets, and materials. I can receive, store, process, assemble, inventory, palletize, and distribute supplies and commodities; determine appropriate storage locations; evaluate load capacities, balance, lifting requirements, and equipment maneuverability; and inspect, adjust, and perform minor maintenance on equipment while identifying and addressing safety hazards.
+ I have the ability to perform the full range of Materials Handler activities independently under general supervision. I can coordinate assigned warehouse activities, establish work priorities, demonstrate proper work methods, provide guidance to employees, monitor work completion, and resolve routine operational problems. I am skilled in operating forklifts and other material-handling equipment; receiving, storing, processing, assembling, inventorying, palletizing, loading, unloading, and distributing materials. I can select appropriate storage locations, arrange and relocate materials based on size, weight, quantity, and storage requirements, and apply established procedures for equipment inspection, routine adjustments, minor maintenance, and workplace safety. My work is subject to occasional inspection.
+ I have the ability to perform common Materials Handler activities using established warehouse procedures and methods. I can operate a forklift to load, unload, and move trucks, carts, pallets, and materials. I can receive and process stock movement orders through paper documents, automated systems, or radio frequency devices; identify and locate required materials using computer locator systems or RF equipment; receive, store, pick, assemble, inventory, and distribute materials; and arrange, stack, palletize, and relocate items according to established storage and handling requirements. I can follow load capacity and safety requirements, conduct routine equipment inspections, identify and report equipment deficiencies and workplace hazards, and assist with daily warehouse activities under normal supervision.
+ I have the ability to perform limited or simple Materials Handler activities. I have received training or instruction in warehouse operations, material handling, and forklift operation, but my practical experience is limited. I require additional guidance and assistance when operating equipment, locating materials, processing stock movement orders, storing or relocating supplies, and applying warehouse safety and handling procedures.
+ I do not have the knowledge, training, or experience necessary to perform the Materials Handler duties described above.
+2.
+WAGE LEADER (WL) LEADERSHIP QUALIFICATIONS - ELEMENT 73 Applicants must demonstrate the ability to lead employees performing materials-handling and warehouse operations. This includes distributing work, establishing priorities, explaining assignments, providing work instructions, monitoring work, coordinating workflow, and addressing routine work-related problems. Which of the following best describes your experience leading or providing work direction to employees performing materials-handling or warehouse operations?
+ I have distributed work among employees, established daily priorities, explained assignments, coordinated work between receiving, storage, picking, and shipping activities, monitored work completion, and adjusted assignments when workload or operational requirements changed.
+ I have assigned daily work, explained procedures, answered employee questions, checked work progress, and notified management when assignments were delayed, or work did not meet requirements.
+ I have provided work direction by explaining assigned tasks, demonstrating work methods, answering questions about procedures, and checking whether employees completed assigned work.
+ I have assisted coworkers with individual tasks or demonstrated how to operate equipment but have not assigned, directed, or monitored their work.
+ None of the above.
+.
+Select “Yes” or “No” to the following question(s).
+3.
+Physical Requirement: The position requires frequent standing, walking, bending, stooping, reaching, and lifting and carrying materials weighing up to approximately 70 pounds . Heavier materials may be handled with assistance or mechanical lifting devices. Work may involve operating material-handling equipment and working in industrial warehouse environments, including dock and outside areas. Do you meet the requirements above?
+ Yes
+ No
+4.
+Which of the following best describes your experience performing the duties of a Materials Handler (Forklift Operator)?
+ I have performed manual warehouse activities such as sorting, stacking, packing, or moving supplies and materials.
+ I have received, stored, moved, or retrieved materials using manual or powered material-handling equipment.
+ I have performed receiving, storage, stock selection, order assembly, and shipping activities using warehouse equipment and inventory documents or systems.
+ I have performed the full sequence of warehouse operations, including receiving and inspecting products, entering inventory transactions, selecting and assembling orders, verifying shipments, and processing stock movements or returns.
+ None of the above.
+5.
+What is your level of experience in checking, counting, verifying, and sorting printed materials and other warehouse products for accuracy?
+ Counting cartons, boxes, or pallets and sorting products according to labels or product descriptions.
+ Comparing quantities received or selected against packing lists, receiving documents, or picking tickets.
+ Verifying product descriptions, product codes, revisions, and quantities against order requirements before accepting, storing, or issuing products.
+ Reconciling physical counts against inventory records, identifying differences involving quantities or product identification, and documenting discrepancies for correction.
+ None of the above.
+6.
+What is your level of experience in maintaining records, logs, or inventories?
+ Recording quantities received, issued, returned, or moved on paper documents or inventory logs.
+ Entering receipts, issues, transfers, and location changes into an electronic inventory system.
+ Updating inventory records using RF terminals, barcode scanners, or computerized inventory systems and verifying that transactions reflect the actual movement of stock.
+ Comparing physical inventory with system records, researching quantity or location discrepancies, documenting findings, and processing or coordinating authorized inventory corrections.
+ None of the above.
+7.
+What is your level of experience utilizing reports for accuracy of materials, back-ordered items, or completeness of shipments?
+ Reviewing order documents or reports to locate product descriptions, order numbers, and required quantities.
+ Comparing picking tickets, shipping documents, or inventory reports against products selected or prepared for shipment.
+ Using inventory or shipment reports to identify shortages, back orders, incorrect quantities, or incomplete orders.
+ Researching reported discrepancies, identifying the source of errors, and coordinating corrective action to complete or correct orders.
+ None of the above.
+8.
+What is your level of experience operating a variety of stock-moving equipment, including forklifts, pallet jacks, electric hand trucks, stock selectors, or similar equipment?
+ Operating manual equipment such as hand trucks, dollies, and manual pallet jacks.
+ Operating powered pallet jacks or electric hand trucks to move palletized materials.
+ Operating forklifts to load, unload, stack, retrieve, and relocate materials in warehouse or dock areas.
+ Operating multiple types of powered warehouse equipment, including forklifts, stock selectors, or swing-reach equipment, to retrieve and position materials at different storage levels or locations.
+ None of the above.
+9.
+Do you have experience safely operating forklift equipment in a work environment?
+ Yes. I have independently operated forklifts to load, unload, transport, stack, and retrieve materials while following applicable operating and safety procedures.
+ I have received forklift training or operated forklifts under direct supervision but have not independently performed these activities.
+ No. I have no forklift operating experience or training.
+10.
+What is your level of experience identifying workplace hazards and recommending or implementing changes to promote a safe working environment?
+ Identifying and reporting hazards such as blocked aisles, spills, damaged pallets, or unsafe storage conditions.
+ Following established procedures to isolate or address identified hazards and notifying the appropriate supervisor or responsible employee.
+ Identifying recurring unsafe conditions and recommending changes to equipment placement, storage practices, traffic patterns, or material-handling procedures.
+ Reviewing warehouse work practices, identifying patterns of safety problems, and recommending changes to procedures, equipment use, or work assignments to prevent recurrence.
+ None of the above.
+11.
+Select the response that best describes your ability to read and interpret written instructions, specifications, and procedures regarding the handling of materials.
+ Reading product labels, location identifiers, picking lists, and basic written directions.
+ Following written receiving, storage, picking, or shipping instructions to complete assigned tasks.
+ Comparing work orders and specifications with product descriptions, quantities, product codes, and revision requirements to determine the correct materials-handling action.
+ Reviewing multiple procedures or reference documents to determine which requirements apply when processing unusual orders, damaged products, inventory discrepancies, or other situations not covered by routine instructions.
+ None of the above.
+12.
+Which of the following best describes your ability to analyze, interpret, and distribute routine operational information?
+ Reading and relaying work assignments, order information, schedules, or routine operational notices.
+ Reviewing order status, inventory information, or shipment schedules and identifying information that requires follow-up.
+ Comparing workload requirements, available inventory, and order deadlines to identify work priorities or potential processing delays.
+ Reviewing operational information, determining which employees or work areas need the information, communicating changes in priorities, and coordinating adjustments to assigned work.
+ None of the above.
+13.
+Do you have experience using basic hand tools and manual warehouse equipment such as hand trucks, trash compactors, dollies, heavy-duty staplers, or similar equipment?
+ Yes. I have used hand tools and manual warehouse equipment to perform materials-handling, packing, equipment cleaning, or related warehouse duties.
+ I have used some of the listed equipment for limited tasks or with assistance.
+ No. I have no experience using this equipment.
+14.
+Select the response that best describes your experience using electric hand trucks, pallet jacks, dollies, and other material-handling equipment.
+ Moving individual cartons, packages, or small loads using hand trucks or dollies.
+ Moving palletized materials using manual or powered pallet jacks.
+ Loading, unloading, and transporting palletized materials using powered equipment in warehouse or dock areas.
+ Selecting and using different types of material-handling equipment based on load size, weight, storage location, and movement requirements, while observing equipment operating limitations.
+ None of the above.
+15.
+What is your level of experience meeting work schedules, prioritizing assignments, and completing work within established deadlines?
+ Completing individual work assignments according to an established schedule.
+ Organizing assigned tasks to complete multiple orders or work activities within required timeframes.
+ Adjusting the sequence of assigned work to accommodate changes in order volume, inventory availability, or shipping deadlines.
+ Coordinating the sequence and distribution of multiple warehouse activities to meet receiving, picking, shipping, and distribution deadlines when workload or priorities change.
+ None of the above.
+16.
+Select the answer that best describes your experience lifting, carrying, loading, and unloading heavy objects.
+ Moving individual cartons, boxes, or packages by hand.
+ Lifting and carrying cartons or materials weighing up to approximately 70 pounds as part of assigned work.
+ Loading and unloading cartons, pallets, or other materials using appropriate manual methods and mechanical assistance when necessary.
+ Handling loads of different sizes and weights by determining appropriate lifting assistance, equipment, pallet arrangements, and load placement to prevent injury or product damage.
+ None of the above.
+17.
+This position requires considerable physical effort in standing, stooping, bending, climbing, and reaching for extended periods. Work may involve receiving, stocking, unloading, and loading materials in warehouse, dock, and outside areas. The work environment may include dust, noise, grease, oil, and changing temperatures. Which response best describes your experience performing work under these conditions?
+ I have performed warehouse or industrial work involving prolonged physical activity, materials handling, equipment operation, and work in dock or outside areas under varying environmental conditions.
+ I have performed warehouse or industrial work involving prolonged standing, walking, lifting, bending, and moving materials, but have limited experience working in outside or dock environments.
+ I have performed some manual labor or materials-handling duties involving standing, walking, lifting, or bending for extended periods.
+ My work experience has primarily involved sedentary or office duties with limited physical activity.
+ None of the above.
+18.
+Which response best describes your experience monitoring and maintaining clean, orderly, and safe warehouse conditions?
+ Removing packaging, debris, and discarded materials from work areas.
+ Keeping aisles, docks, storage locations, and equipment areas clear and following established housekeeping procedures.
+ Identifying and reporting damaged pallets, blocked aisles, spills, unstable loads, or other conditions that could affect warehouse safety or product handling.
+ Checking warehouse work areas for housekeeping and storage problems, communicating required corrective actions, and following up to verify that reported conditions have been addressed.
+ None of the above.
+19.
+Which response best describes your experience performing warehouse duties that require prolonged standing, walking, bending, stooping, and reaching?
+ Performing individual warehouse tasks that require occasional standing, walking, bending, or reaching.
+ Performing picking, packing, stocking, or receiving activities that require repeated standing, walking, bending, and reaching throughout a work shift.
+ Performing a combination of receiving, stocking, picking, loading, and unloading activities involving prolonged physical movement throughout a work shift.
+ Performing warehouse activities involving prolonged physical movement while also operating material-handling equipment and moving materials between storage, fulfillment, and shipping areas.
+ None of the above.
+20.
+Select the response that best describes your knowledge and experience applying an overall warehouse plan and established warehousing methods.
+ Identifying available storage locations based on product labels, location numbers, or written directions.
+ Selecting storage locations based on product size, quantity, weight, and available space.
+ Selecting storage locations and arranging, stacking, and palletizing products based on product characteristics, frequency of use, and potential for damage or deterioration.
+ Applying warehouse storage and movement procedures to coordinate product placement, replenishment, stock relocation, order fulfillment, and shipping requirements while maintaining inventory accuracy.
+ None of the above.
+21.
+What is your experience performing materials-handling duties using powered or manual material-moving equipment such as forklifts, electric hand trucks, pallet jacks, and dollies?
+ I have used manual equipment such as hand trucks and dollies to move cartons or packages.
+ I have used manual or powered pallet jacks to move palletized materials.
+ I have operated forklifts or other powered equipment to load, unload, stack, retrieve, or relocate warehouse materials.
+ I have operated multiple types of material-moving equipment to perform receiving, storage, replenishment, picking, and shipping activities in a warehouse operation.
+ None of the above.
+22.
+Have you attended or completed occupational safety training related to warehouse operations, materials handling, forklift operation, or other industrial work activities?
+ Yes. I have completed occupational safety training related to warehouse or materials-handling operations.
+ No. I have not completed occupational safety training related to these activities.
+23.
+Which response describes your experience applying safety rules and practices to prevent injury to yourself and coworkers during warehouse and materials-handling operations?
+ Following posted safety instructions and using required personal protective equipment.
+ Conducting required equipment checks and following established procedures for operating forklifts and other material-handling equipment.
+ Recognizing unsafe loads, obstructed travel paths, improper storage, and equipment problems and taking or reporting appropriate corrective action.
+ Evaluating warehouse work practices for safety concerns, identifying recurring hazards, communicating corrective requirements, and recommending changes to prevent future incidents.
+ None of the above.
+24.
+Choose the response that best describes your ability to read and interpret instructions for procedures and processes regarding the handling of materials.
+ Reading and following individual instructions on picking tickets, product labels, or work orders.
+ Following written instructions for receiving, storing, picking, packing, or shipping products.
+ Applying multiple written procedures to complete an assignment involving product identification, inventory transactions, storage, or shipment requirements.
+ Reviewing different procedures or reference documents to determine the appropriate requirements for an unfamiliar work situation, discrepancy, or exception to routine processing.
+ None of the above.
+25.
+Select the response that best describes your ability to interpret and understand warehouse symbols, product identification codes, labels, and location designations.
+ Recognizing common warehouse signs, safety symbols, and storage location labels.
+ Reading product descriptions, carton labels, pallet markings, and warehouse location identifiers.
+ Using product codes, revision identifiers, barcode labels, and location information to select and verify the correct materials for an order.
+ Comparing product codes, revision information, barcode data, and inventory locations to identify mismatches and determine the appropriate corrective action under established procedures.
+ None of the above.
+26.
+Select the response that best describes your ability to receive and complete work assignments through verbal or written instructions using standard operating procedures.
+ Completing individual tasks based on verbal or written instructions.
+ Using work orders, picking tickets, receiving documents, or shipping instructions to complete assigned warehouse activities.
+ Using multiple work documents and established procedures to complete receiving, inventory, picking, shipping, or return transactions.
+ Applying the appropriate procedures to work assignments involving multiple warehouse activities, changing priorities, inventory discrepancies, or special product-handling requirements.
+ None of the above.
+27.
+Which of the following best describes your ability to complete assignments after receiving instructions, with minimal follow-up guidance?
+ Completing individual tasks when the required steps and procedures are provided.
+ Completing routine assignments by following available work instructions and reference materials.
+ Determining which established procedure applies to an assignment, completing the work, and referring deviations or unfamiliar situations to the supervisor.
+ Completing assignments involving multiple warehouse processes, identifying and resolving routine problems within established procedures, and referring matters requiring supervisory decisions to the appropriate supervisor.
+ None of the above.
+28.
+I certify that, to the best of my knowledge and belief, all of the information included in this questionnaire is true, correct, and provided in good faith. I understand if I make an intentional false statement or commit deception or fraud in this application and its supporting materials, or in any document or interview associated with the examination process, I may be fined or imprisoned (18 U.S.C. 1001); my eligibilities may be cancelled, I may be denied an appointment, or I may be removed and debarred from Federal service (5 C.F.R. part 731). I understand any information I give may be investigated. I understand that responding "No" to this item will result in my not being considered for this position. Failure to agree or respond to the statement below will disqualify you from further consideration for the position. Select the most appropriate response below.
+ Yes, I verify that all of my responses to this questionnaire are true and accurate and accept that if my supporting documentation and/or later steps in the selection process do not support one or more of my responses to the questionnaire that my application may be rated lower and/or I may be removed from further consideration. I understand that any false statements or attempts to conceal information may be grounds for not hiring me or firing me after I begin work. I also understand that false or fraudulent statements may be punishable by fine or imprisonment (18 U.S.C. 1001).
+ No, I do not accept this agreement and/or I no longer wish to be considered for this position.
