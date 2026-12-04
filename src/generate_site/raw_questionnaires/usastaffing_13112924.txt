@@ -1,0 +1,261 @@
+Position Title
+Materials Handler
+Agency
+U.S. Mint
+Announcement Number
+27-MINT-13112924
+Open Period
+Dec 03, 2026 to Dec 17, 2026
+Eligibilities
+1.
+Do you claim Veterans’ Preference?
+ No, I do not claim Veterans' Preference
+ 0-point Sole Survivorship Preference (SSP)
+ 5-point preference based on active duty in the U.S. Armed Forces (TP)
+ 10-point preference for non-compensable disability or Purple Heart (XP)
+ 10-point preference based on a compensable service connected disability of at least 10% but less than 30% (CP)
+ 10 point preference based on widow/widower or parent of a deceased veteran, or spouse or parent of a disabled veteran (XP)
+ 10-point preference based on a compensable service connected disability of 30% or more (CPS)
+2.
+Are you a surplus or displaced Federal employee eligible under the Career Transition Assistance Plan (CTAP)? Click CTAP for eligibility and a detailed list of required documents you must submit in order to be eligible.
+ Yes
+ No
+3.
+Are you a displaced Federal employee eligible under the Interagency Career Transition Assistance Plan (ICTAP)? Click ICTAP for eligibility and a detailed list of required documents you must submit in order to be eligible.
+ Yes
+ No
+4.
+Are you a current Excepted Service employee of a Federal Agency covered by an OPM Interchange agreement that conveys noncompetitive eligibility? For more information, review Interchange Agreements with Other Merit Systems. https://www.opm.gov/policy-data-oversight/hiring-information/competitive-hiring/#url=InterchangeAgreementsWithOtherMeritSystems To verify your eligibility , you must submit a copy of your Notification of Personnel Action, Standard Form (SF-50) reflecting your status.
+ Yes
+ No
+5.
+Are you eligible for competitive consideration under any of the following merit promotion categories? Current Federal civilian employee in the Competitive service on a permanent career or career-conditional appointment Current Excepted service employee covered by an Interchange Agreement Former Federal employee with Reinstatement eligibility Veterans Employment Opportunities Act of 1998 (VEOA) Current Federal employee serving on a VRA appointment Land Management Employee eligible under Public Law 114-47 Other competitive category not listed above (you must submit proof of eligibility)
+ Yes
+ No
+6.
+Are you eligible to be appointed under the Military Spouse Noncompetitive Appointing Authority based on any of the following categories? You are the spouse of an active duty member of the Armed Forces. You are the spouse of a member of the Armed Forces who retired with a disability rating at the time of retirement of 100 percent or the spouse of a member of the Armed Forces who retired or separated from the Armed Forces and has a disability rating of 100 percent from the Department of Veterans Affairs. You are the widow or widower of a member of the Armed Forces killed while in active duty status, and you have not re-married. For more information, review USAJOBS Veterans resources. ( https://www.usajobs.gov/Veterans )
+ Yes
+ No
+7.
+Are you a former federal employee that has been separated for at least one full year and is eligible to be non-competitively reinstated to a higher grade or full-performance level than which you left federal employment?(Note: you MUST provide: 1) a copy of your separation SF-50 (the "position occupied" block on the SF-50 should show a "1" and your "tenure" block should show a "1" or "2"); AND 2) the last performance appraisal you received from your federal employment which shows at least a fully successful rating.)
+ Yes
+ No
+8.
+Do you currently hold (or have you previously held) on a permanent basis, a position in the competitive service (or in another merit system with which OPM has an interchange agreement), with promotion potential equivalent to (or higher than) the full performance level of the position advertised in this vacancy announcement?
+ Yes
+ No
+9.
+Are you eligible under any other miscellaneous appointing authority not listed thus far, such as (but not all inclusive to): Postal Career Service Employee; Postal Rate Commission Employee; Government Accountability Office (GAO) Employee; Administrative Office of the U.S. Courts Employee; or Foreign overseas employee or eligible family member of former overseas employee For more information, review Miscellaneous Authorities Not Regulated By U.S. Office of Personnel Management. https://www.opm.gov/policy-data-oversight/hiring-information/competitive-hiring/#url=MiscellaneousAuthoritiesNotRegulated . To verify your eligibility , you must submit a copy of your Notification of Personnel Action, Standard Form (SF-50) reflecting your status. For more information on Foreign overseas employment please review the following: https://www.opm.gov/policy-data-oversight/hiring-information/competitive-hiring/#NontemporaryForeignService or https://www.state.gov/global-community-liaison-office/family-member-employment/family-member-employment-in-the-d-c-area/non-competitive-eligibility-nce/#NCE5
+ Yes
+ No
+10.
+Are you eligible for consideration as a Peace Corps, VISTA, or Action volunteer? If you select this option, you are required to provide acceptable documentation of your appointment eligibility by submitting proof of employment from the appropriate agency with your completed application.
+ Yes
+ No
+11.
+Do you have a severe physical, psychiatric or mental disability that qualifies you for a Schedule A Disability appointment? For more information, review USAJOBS Individuals with Disabilities resources . To verify your eligibility, you must provide appropriate medical documentation, i.e., a letter signed by a licensed medical professional or licensed vocational rehabilitation specialist stating your condition and restrictions.
+ Yes
+ No
+12.
+Are you a veteran who separated from active duty under honorable conditions and you: • recently separated (within the past 3 years) • are a disabled veteran • served on active duty during a war, campaign or expedition OR • received an Armed Forces Service Medal If eligible, submit a copy of your latest Certificate of Release or Discharge from Active Duty, DD-214 (copy indicating character of service) or other proof of your service which includes character of service. If claiming disability preference, provide the disability letter from the Department of Veterans Affairs or Armed Service and the Application for 10-Point Veteran Preference, Standard Form 15. For more information, review USAJOBS Veterans resources.
+ Yes
+ No
+Preferences
+1.
+Are you currently serving or have served in the last five years in a Political Appointment in the Federal Government?
+ Yes
+ No
+2.
+Where did you learn about this Department of the Treasury job opportunity?
+ FedExperience website
+ USAJOBS website
+ Community Organization
+ Employment Office (Federal/State or Local)
+ Friend/Relative
+ Job Fair, Conference, or Convention
+ Magazine
+ Newspaper
+ School, College, Counselor
+ Vacancy Announcement Posting
+ Professional Organization
+ Radio/TV
+ Other
+3.
+If you were born a male after December 31, 1959, and are at least 18 years of age, have you registered with the Selective Service System (select "Not applicable" if this question does not apply to you)?
+ Yes
+ No
+ No, but I have an approved exemption
+ Not applicable
+4.
+Are you a current Federal employee?
+ Yes
+ No
+5.
+If you are, or ever were a Federal civilian employee, indicate the pay plan and grade level or pay band of the highest graded position you have ever held.
+6.
+Have you attended any of Treasury's information sessions? (Please click all that apply.)
+ Navigating USAJOBS
+ Writing Your Federal Resume
+ Interviewing Techniques
+ Early Career Programs (Students, Recent Graduates, Entry Level, Apprenticeship)
+ I have not attended any sessions.
+7.
+If you are currently employed by the U.S. Department of Treasury, please select your current bureau/agency below. If you are not a current Treasury employee, please select N/A.
+ Alcohol and Tobacco Tax and Trade Bureau (TTB)
+ Bureau of Engraving and Printing (BEP)
+ Bureau of the Fiscal Service (BFS)
+ Departmental Offices (DO)
+ Financial Crimes Enforcement Network (FinCEN)
+ Internal Revenue Service (IRS)
+ Office of Inspector General (OIG)
+ Office of the Comptroller of the Currency (OCC)
+ Treasury Inspector General for Tax Administration (TIGTA)
+ U.S. Mint
+ N/A
+8.
+I authorize my application information being shared with hiring managers for similar positions. I understand this option may not result in further consideration for additional positions nor will it impact my application for this announcement.
+ Yes
+ No
+Merit Hiring Plan Essay Questions
+.
+The following four narrative questions provide an opportunity for you to highlight your dedication to public service for the hiring manager and agency leadership (or designee(s)). While your responses are not required and will not be scored, we encourage you to thoughtfully address each question. Please provide a response of 200 words or less to each question. You will be asked to certify that you are using your own words and did not use a consultant or Super Intelligence (SI) such as a large language model (LLM) like ChatGPT or Copilot.
+1.
+How has your commitment to the Constitution and the founding principles of the United States inspired you to pursue this role within the Federal government? Provide a concrete example from professional, academic, or personal experience.
+2.
+In this role, how would you use your skills and experience to improve government efficiency and effectiveness? Provide specific examples where you improved processes, reduced costs, or improved outcomes.
+3.
+In this role, you will be expected to professionally and efficiently implement executive direction. Provide an example where you implemented leadership direction on a strategy or policy decision that differed from your own recommendation.
+4.
+How has a strong work ethic contributed to your professional, academic or personal achievements? Provide one or two specific examples, and explain how those qualities would enable you to serve effectively in this position.
+5.
+I certify that the above responses are in my own words and I did not use a consultant or Super Intelligence (such as a large language model (LLM)).
+ Yes
+ No
+1005629
+1.
+Mark the statement that best describes the supervision you received while performing your work. Mark only one statement.
+ I have independently performed a full range of warehouse duties, including operating a forklift and powered industrial truck, with minimal supervision. I adjusted work priorities as needed, received general instructions for new assignments, and referred only unusual or complex situations to my supervisor.
+ I have performed recurring warehouse duties, including operating a forklift or powered industrial truck, with limited supervision. I independently completed routine assignments and referred unusual situations to my supervisor.
+ I have performed recurring warehouse duties under regular supervision. My supervisor provided guidance and reviewed my work, and I referred unusual situations for assistance.
+ I have assisted with basic warehouse duties or forklift-related operations under close supervision, receiving detailed instructions and frequent guidance.
+ I have not performed warehouse duties or forklift-related operations.
+2.
+From the statement that was marked above please specify where this experience is documented in your resume. (By indicating place of employment, job title and length of time performing the duties).
+3.
+Do you have on the job training that provided operation and knowledge to maneuver material handling equipment such as forklifts and work savers?
+ Yes
+ No
+4.
+Do you have a valid state issued driver's license?
+ Yes
+ No
+5.
+Describe your experience of storing materials and replenishing warehouse stock while responding to changing requirements.
+ I independently organize storage and replenish varied stock while adjusting promptly to sudden changes.
+ I routinely store and replenish materials with limited direction and respond to changing priorities.
+ I independently perform either storage or replenishment using established instructions.
+ I assist with storing or replenishing materials under close supervision.
+ I have no experience with these tasks.
+6.
+Describe your experience tracking shipments, palletizing items, and securing materials.
+ I independently track incoming shipments, stack and palletize items, and secure materials in storage, shipping, and staging areas.
+ I have stacked, and palletized items based on established procedures.
+ I perform two of these activities with occasional guidance.
+ I assist with one of these activities under close supervision.
+ I have no experience with these activities.
+7.
+Please specify where this experience is documented in your resume. (By indicating place of employment, job title and length of time performing the duties).
+8.
+Describe your experience following oral or written instructions to inspect, package, count, and electronically track materials.
+ I independently perform all four activities and reconcile related records.
+ I routinely perform at least three of these activities following instructions.
+ I perform two of these activities following instructions.
+ I have assisted with one of these activities under supervision.
+ I have no experience with these activities.
+9.
+Describe your experience calculating shipment gross weights and container tare weights.
+ I independently calculate and verify both gross and tare weights for shipments.
+ I routinely calculate both weights using established procedures.
+ I calculate either gross or tare weights independently.
+ I assist with weighing or weight calculations under supervision.
+ I have no experience with these calculations.
+10.
+Describe your experience of storing materials and replenishing warehouse stock while responding to changing requirements.
+ I independently organize storage and replenish varied stock while adjusting promptly to sudden changes.
+ I routinely store and replenish materials with limited direction and respond to changing priorities.
+ I independently perform either storage or replenishment using established instructions.
+ I assist with storing or replenishing materials under close supervision.
+ I have no experience with these tasks.
+11.
+Please select the one statement that best describes your work experience with schedules and deadlines.
+ I have followed a schedule of work activities determined by my supervisor or team leader, with some interruptions.
+ I have independently scheduled my work and others to meet required deadlines, sometimes with frequent changes in specifications and instructions.
+ I have experience in scheduling my work to meet deadlines for working around interruptions and changes.
+ I complete assigned scheduled tasks under close supervision.
+ I have no experience working to assigned schedules or deadlines.
+12.
+Describe your experience calibrating or testing scales, monitoring equipment accuracy, and sorting products.
+ I independently perform all three activities and address routine accuracy issues.
+ I routinely perform all three activities using established procedures.
+ I perform two of these activities with occasional guidance.
+ I assist with one of these activities under supervision.
+ I have no experience with these activities.
+13.
+Please specify where this experience is documented in your resume. (By indicating place of employment, job title and length of time performing the duties).
+14.
+Describe your experience maintaining inventory records, documenting goods received or shipped, and calculating quantities.
+ I independently perform all three activities and reconcile discrepancies.
+ I routinely perform all three activities using established procedures.
+ I independently perform two of these activities.
+ I assist with one of these activities under supervision.
+ I have no experience with these activities.
+15.
+Describe your experience using computerized systems for work orders, inventory databases, and spreadsheets.
+ I independently use all three types of systems to track materials and maintain accurate records.
+ I routinely use all three types of systems following established procedures.
+ I independently use two of these system types.
+ I have basic experience with one of these system types.
+ I have no experience using computerized systems for these purposes.
+16.
+Please specify where this experience is documented in your resume. (By indicating place of employment, job title and length of time performing the duties).
+17.
+Select the best statement below that describes your material moving experience:
+ I have experience in operating, maneuvering, and using forklifts and other material moving equipment in a warehouse and have been certified to use a forklift.
+ I have experience in using handheld or electric pallet jacks to move materials in a warehouse.
+ I have experience using dollies and hand trucks to move items/materials in a non-warehouse environment.
+ I have no experience using material moving equipment.
+18.
+Describe your experience with inventory control and inspection in a warehouse.
+ I independently perform both inventory control and inspection, resolve discrepancies, and maintain accurate records.
+ I routinely perform both inventory control and inspection with limited guidance
+ I perform inventory control or inspection independently, but not both.
+ I assist with inventory checks or inspections under close supervision.
+ I have no experience with inventory control or inspection.
+19.
+Describe your experience applying safe lifting techniques and forklift safety rules.
+ I routinely apply safe lifting practices and independently operate forklifts in accordance with safety rules.
+ I routinely apply safe lifting practices and operate forklifts with occasional guidance.
+ I routinely apply safe lifting practices but do not operate forklifts.
+ I have limited experience applying safe lifting practices under supervision.
+ I have no experience applying these safety practices
+20.
+Please select the statement that best describes your experience using equipment and applying established safety procedures, including proper lifting techniques and forklift operations, to prevent injury to yourself or others.
+ I have extensive experience operating forklifts and applying proper lifting techniques while independently following established safety procedures. I can identify potential hazards, take corrective action, and provide safety guidance to others.
+ I have experience operating forklifts and applying proper lifting techniques while independently following established safety procedures to prevent injury to myself or others.
+ I have experience operating forklifts or applying proper lifting techniques while following established safety procedures. I occasionally require guidance or assistance to ensure safe operations.
+ I have limited experience operating forklifts or applying proper lifting techniques. I require close supervision and instruction to ensure compliance with established safety procedures.
+ I have no experience operating forklifts or applying proper lifting techniques in a work environment.
+21.
+Describe your experience safely using pallet jacks or hand trucks, hoists, and electric walk-behind equipment.
+ I independently and safely operate all three equipment types.
+ I routinely and safely operate all three types using established procedures.
+ I safely operate two of these equipment types.
+ I have limited supervised experience with one of these equipment types.
+ I have no experience using this equipment.
+22.
+Please describe your experience using protective footwear, hearing protection, and gloves on the job.
+ I consistently select and use all three types of protective equipment appropriately for the hazards present.
+ I routinely use all three types of protective equipment following safety procedures.
+ I routinely use two of these types of protective equipment.
+ I have used one of these types of protective equipment.
+ I have not used these types of protective equipment on the job.
