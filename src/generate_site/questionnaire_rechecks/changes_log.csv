@@ -10342,3 +10342,6 @@ date,questionnaire_url,change,had_loyalty_q,has_loyalty_q,had_new_wording,has_ne
 2026-12-05,https://jobs.faa.gov/Preview/101493,changed,False,False,True,True,False,False,questionnaire_rechecks/2026-12-05/faa_101493.txt
 2026-12-05,https://jobs.faa.gov/Preview/101496,changed,False,False,True,True,False,False,questionnaire_rechecks/2026-12-05/faa_101496.txt
 2026-12-05,https://jobs.faa.gov/Preview/101500,changed,False,False,True,True,False,False,questionnaire_rechecks/2026-12-05/faa_101500.txt
+2026-12-06,https://jobs.monstergovt.com/gsa/ros/rosDashboard.hms?O=1&J=112960,first_seen,,False,,True,,False,questionnaire_rechecks/2026-12-06/monster_112960.txt
+2026-12-06,https://jobs.monstergovt.com/gsa/ros/rosDashboard.hms?O=1&J=112961,first_seen,,False,,True,,False,questionnaire_rechecks/2026-12-06/monster_112961.txt
+2026-12-06,https://jobs.monstergovt.com/gsa/ros/rosDashboard.hms?O=1&J=112977,first_seen,,False,,True,,False,questionnaire_rechecks/2026-12-06/monster_112977.txt
