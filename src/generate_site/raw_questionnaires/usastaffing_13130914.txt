@@ -1,0 +1,81 @@
+Position Title
+Investigator
+Agency
+Office of Inspector General
+Announcement Number
+HHS-OIG-27-13130914-DH
+Open Period
+Dec 07, 2026 to Dec 16, 2026
+Eligibilities
+1.
+Do you claim Veterans’ Preference?
+ No, I do not claim Veterans' Preference
+ 0-point Sole Survivorship Preference (SSP)
+ 5-point preference based on active duty in the U.S. Armed Forces (TP)
+ 10-point preference for non-compensable disability or Purple Heart (XP)
+ 10-point preference based on a compensable service connected disability of at least 10% but less than 30% (CP)
+ 10 point preference based on widow/widower or parent of a deceased veteran, or spouse or parent of a disabled veteran (XP)
+ 10-point preference based on a compensable service connected disability of 30% or more (CPS)
+2.
+Do you wish to be considered under a CTAP (Career Transition Assistance Plan) eligibility? You may qualify for CTAP eligibility if all of the statements apply to you: You are located in the same local commuting area of the vacancy. You have been (or will be) involuntarily separated from the agency advertising this position, due to a reduction-in-force. You are applying to a position that is at (or below) the grade level of the position separated from. You are applying to a position that does not have greater promotion potential than the position separated from. Your last performance rating of record is at least "fully successful" or equivalent. For more information about CTAP, please see the Career Transition Assistance site on USAJOBS . To verify your eligibility for CTAP: You must submit supporting documentation such as a Reduction in Force (RIF) separation notice or a Proposed Removal/Separation notice to include your latest performance rating (if the notice does not have this information included, you must also submit a copy of your most recent performance appraisal) and a copy of your latest SF-50: Notification of Personnel Action showing position, tenure code, grade & step, and full name/DOB/SSN.
+ Yes
+ No
+3.
+Do you wish to be considered under the ICTAP (Interagency Career Transition Assistance Plan) eligibility? You may qualify for ICTAP if all of the following statements apply to you: You are located in the same local commuting area of the position being advertised. You were (or will be) separated from a position at an agency outside of the HHS due to a reduction-in-force. You are applying to a position that is at (or below) the grade level of the position from which you have been (or will be) separated. You are applying to a position that does not have greater promotion potential than the position from which you have been (or will be) separated. Your last performance rating of record is at least "fully successful" or equivalent. For more information about ICTAP, please review the Career Transition Assistance site on USAJOBS . To verify your eligibility for ICTAP: You must submit a Reduction in Force (RIF) separation notice to include your latest performance rating (if the notice does not have this information included, you must also submit a copy of your most recent performance appraisal) and a copy of your latest SF-50: Notification of Personnel Action , showing the agency, position held, tenure and appointment codes, and full biographical information (name, DOB, and SSN).
+ Yes
+ No
+4.
+In the last five years, based on the closing date of this announcement, have you served or are you currently serving as an Executive Branch political, Schedule C, or Non-career SES appointee? You can find out if you have held one of these appointment types by looking at your Standard Form 50s in your Electronic Official Personnel Folder (eOPF), in Section 5 where the legal authorities are listed. • A political appointee is an appointment made by the President without confirmation by the Senate (5 CFR 213.3102(c)) OR an assistant position to a top-level federal official if filled by a person designated by the President as a White House Fellow (5 CFR 213.3102(z)). • A Schedule C appointee occupies a position excepted from the competitive service by the President, or by the Director of OPM, because of the confidential or policy-determining nature of the position duties (5 CFR 213.3301 and 5 CFR 213.3302). • A Non-career SES appointee is approved by the White House and serves at the pleasure of the appointing official without time limitations (5 CFR 317 Subpart F).
+ Yes
+ No
+5.
+Do you wish to be considered under the Reemployment Priority List (RPL) eligibility? You may qualify for this eligibility if any of the statements apply to you: 1) Are you a current HHS employee in the competitive service with a specific notice of RIF separation or a Certificate of Expected Separation? OR 2) Are you a former HHS employee in the competitive service separated by Reduction in Force (RIF)? OR 3) A former competitive service employee fully recovered from a compensable injury after more than 1 year? If yes, confirm: you are located in the same local commuting area of the vacancy your grade is equivalent to or higher than the grade level of the vacancy the promotion potential (full performance level) of the position you are being separated from is equal to or higher than the promotion potential of the vacancy, and your last performance rating of record is at least fully successful or the equivalent. To verify your eligibility for option 1); you must submit your RIF separation notice or Certificate of Expected Separation, your most recent SF-50 noting your current position, grade level, and duty location, and a copy of your most recent performance rating. To verify your eligibility for option 2); you must submit your RIF separation SF-50 and a copy of your most recent performance rating. To verify your eligibility for option 3); you must submit documentation showing injury compensation benefits cease or the Department of Labor's denial of an appeal for continuation of injury compensation benefits.
+ Yes
+ No
+Preferences
+1.
+Select the location(s) you want to be considered for. You must choose at least one location. You may only select up to 2 location(s).
+ Orange, CA
+ Largo, MD
+ Boston, MA
+ Philadelphia, PA
+2.
+Select the lowest grade you are willing to accept for this position.
+ 12
+ 13
+Merit Hiring Plan Essay Questions
+.
+The following four narrative questions provide an opportunity for you to highlight your dedication to public service for the hiring manager and agency leadership (or designee(s)). While your responses are not required and will not be scored, we encourage you to thoughtfully address each question. Please provide a response of 200 words or less to each question. You will be asked to certify that you are using your own words and did not use a consultant or Super Intelligence (SI) such as a large language model (LLM) like ChatGPT or Copilot.
+1.
+How has your commitment to the Constitution and the founding principles of the United States inspired you to pursue this role within the Federal government? Provide a concrete example from professional, academic, or personal experience.
+2.
+In this role, how would you use your skills and experience to improve government efficiency and effectiveness? Provide specific examples where you improved processes, reduced costs, or improved outcomes.
+3.
+In this role, you will be expected to professionally and efficiently implement executive direction. Provide an example where you implemented leadership direction on a strategy or policy decision that differed from your own recommendation.
+4.
+How has a strong work ethic contributed to your professional, academic or personal achievements? Provide one or two specific examples, and explain how those qualities would enable you to serve effectively in this position.
+5.
+I certify that the above responses are in my own words and I did not use a consultant or Super Intelligence (such as a large language model (LLM)).
+ Yes
+ No
+Min Quals
+.
+For each task in the following groups, choose the statement from the list below that best describes your experience and/or training. Select only one letter for each item. Failure to support your answers to this questionnaire in your resume may result in a loss of consideration.
+1.
+Choose the one answer that best describes your experience as related to the basic qualification requirements for the Investigator, GS-1810-12 position.
+ I have 1 year of specialized experience equivalent to the GS-11 grade level in the Federal service which provided the applicant with the particular knowledge, skills and abilities to perform the duties of the position. Qualifying specialized experience must demonstrate: (1) Conducting digital investigations involving electronic devices, systems, or stored information; (2) Supporting the examination of electronic evidence by organizing case data, documenting handling procedures, and maintaining investigative records; and (3) Preparing investigative reports and supporting legal process documents; and (4) Assisting with technical guidance and coordinating activities with investigative partners.
+ I do not have the experience described above in option A.
+2.
+Choose the one answer that best describes your experience as related to the basic qualification requirements for the Investigator, GS-1810-13 position.
+ I have 1 year of specialized experience equivalent to the GS-12 grade level in the Federal service which provided the applicant with the particular knowledge, skills and abilities to perform the duties of the position. Qualifying specialized experience must demonstrate: (1) Planning and conducting complex, large-scale or multijurisdictional investigations involving digital devices, systems, communications, or electronically stored information; (2) Applying digital investigative or forensic methods to identify, preserve, collect, analyze, and interpret electronic evidence; (3) Preparing investigative reports, legal-process documents, and technical findings for prosecutors, management officials, or judicial proceeding; and (4) Providing technical guidance on technology-facilitated crimes and coordinating investigative activities with law-enforcement or private-sector partners.
+ I do not have the experience described above in option A.
+.
+Select “Yes” or “No” to the following question(s).
+3.
+Have you obtained a digital forensic certificate?
+ Yes
+ No
+4.
+I certify that, to the best of my knowledge and belief, all of the information included in this questionnaire is true, correct, and provided in good faith. I understand that if I make an intentional false statement, or commit deception or fraud in this application and its supporting materials, or in any document or interview associated with the examination process, I may be fined or imprisoned (18 U.S.C. 1001); my eligibilities may be cancelled, I may be denied an appointment, or I may be removed and debarred from Federal service (5 C.F.R. part 731 ). I understand that any information I give may be investigated. I understand that responding 'No" to this item will result in my not being considered for this position.
+ Yes, I certify that the information provided in this questionnaire is true, correct and provided in good faith, and I understand the information provided above.
+ No, I do not certify/understand the information provided above.
