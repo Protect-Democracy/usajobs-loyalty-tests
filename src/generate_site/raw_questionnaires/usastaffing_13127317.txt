@@ -1,0 +1,106 @@
+Position Title
+LOAN SPECIALIST
+Agency
+Export-Import Bank of the United States
+Announcement Number
+IM27-AS-13127317-OSB
+Open Period
+Dec 07, 2026 to Dec 11, 2026
+Eligibilities
+1.
+Export Import Bank of the United States Employee: I am a current Export-Import Bank Employee (Current Competitive Service, Career/Career-Conditional Employees).
+ Yes
+ No
+2.
+Career Transition Assistance Plan (CTAP): I am a current or former Export Import Bank of the United States employee displaced from a position in the same local commuting area of the vacancy. I have a current (or last) performance rating of record of at least fully successful or the equivalent. Applicants eligible under CTAP are provided priority selection for vacancies within the local commuting area for which they apply and are well qualified. NOTE: If you indicate "yes" for this statement, you must submit copies of the appropriate documentation, such as a reduction in force (RIF) separation notice, a SF50 reflecting your RIF separation, or a notice of proposed removal for declining a directed reassignment or transfer of function to another commuting area. You must also submit documentation to reflect your current (or last) performance rating of record.
+ Yes
+ No
+Preferences
+1.
+Select the location(s) you want to be considered for. You must choose at least one location.
+ Washington, DC
+ Location Negotiable After Selection, United States
+Merit Hiring Plan Essay Questions
+.
+The following four narrative questions provide an opportunity for you to highlight your dedication to public service for the hiring manager and agency leadership (or designee(s)). While your responses are not required and will not be scored, we encourage you to thoughtfully address each question. Please provide a response of 200 words or less to each question. You will be asked to certify that you are using your own words and did not use a consultant or Super Intelligence (SI) such as a large language model (LLM) like ChatGPT or Copilot.
+1.
+How has your commitment to the Constitution and the founding principles of the United States inspired you to pursue this role within the Federal government? Provide a concrete example from professional, academic, or personal experience.
+2.
+In this role, how would you use your skills and experience to improve government efficiency and effectiveness? Provide specific examples where you improved processes, reduced costs, or improved outcomes.
+3.
+In this role, you will be expected to professionally and efficiently implement executive direction. Provide an example where you implemented leadership direction on a strategy or policy decision that differed from your own recommendation.
+4.
+How has a strong work ethic contributed to your professional, academic or personal achievements? Provide one or two specific examples, and explain how those qualities would enable you to serve effectively in this position.
+5.
+I certify that the above responses are in my own words and I did not use a consultant or Super Intelligence (such as a large language model (LLM)).
+ Yes
+ No
+Loan Specialist 8609
+1.
+Are you a current Export-Import Bank Employee (Current Competitive Service, Career/Career-Conditional Employees)?
+ Yes
+ No
+2.
+Do you have one year of specialized experience equivalent to the GS-13 level in the Federal service or other equivalent pay system that has equipped you to perform the major duties of this position? This specialized experience includes: • Experience in analyzing domestic and foreign financial statements of small, medium, and/or large corporations to support the credit risk analysis to underwrite asset based and commercial loans; • Experience in analyzing and summarizing domestic and foreign companies' risk, industry, financial, and sector information; • Experience in underwriting transactions, working capital and supply chain portfolio management, and lender relationship management , and • Experience in analyzing diverse transactions, which may include asset-backed transactions, commercial capital equipment transactions, supply chain transactions or underwriting financing of commodities.
+ Yes (Your resume must reflect this specialized experience in order to qualify for the GS-14 grade level)
+ My experience is not reflected in the description above. *2a. Please indicate which position(s) on your resume supports this response (include title, agency/organization, dates of experience (month/year to month/year) DO NOT COPY AND PASTE RESUME or state ‘REFER TO RESUME’.
+3.
+You are analyzing a U.S. corporate borrower whose financial statements follow US Generally Accepted Accounting Principles (GAAP) accounting standards. Reported earnings seem strong, but the notes disclose large receivables from related parties and guarantees of affiliate debt. What should you do?
+ Rely on the reported earnings for the repayment analysis, since the statements were audited locally and the related-party items are already disclosed in the notes to the statements.
+ Exclude the affiliates from the analysis and ask the lender to restate the statements under U.S. accounting principles before any credit analysis begins on the transaction.
+ Adjust earnings and leverage for the related-party balances and guarantees, then assess the group's contingent liabilities and available support before concluding on repayment capacity.
+ Calculate the standard ratios from the face of the statements and mention the related-party items in a footnote of the credit memorandum for the approver.
+ None of the Above
+4.
+You are underwriting a working capital facility for an exporter. Over three quarters, accounts receivable have grown 30% while sales have stayed flat and operating cash flow has declined. What is the best first step?
+ Rely on the receivables as collateral, since a larger receivables balance increases the borrowing base and improves the lender's security coverage.
+ Request a receivables aging and analyze collectability, customer concentration, and the effect on borrowing base eligibility, cash flow, and repayment capacity.
+ Approve the request as submitted and ask the lender to monitor the trend through its routine quarterly reporting, since reported sales remain stable.
+ Wait for the next audited annual statements before taking any action, since interim figures are not reliable enough for credit decisions.
+ None of the Above
+5.
+A delegated authority lender asks whether its transaction is eligible under the program. The guidance is ambiguous about how U.S. content should be calculated for the exporter's product. What is the best response?
+ Tell the lender the transaction is likely eligible based on how similar transactions were handled, and advise it to proceed at its own risk.
+ Tell the lender you cannot comment on eligibility and that it must submit the transaction for a formal decision by senior management before you can discuss structuring options.
+ Advise the lender to restructure the transaction to reduce the domestic content so the ambiguity no longer matters, regardless of the exporter's business needs.
+ Review the program requirements and precedents, consult Policy and Counsel as needed, and give the lender a documented interpretation with structuring alternatives to consider.
+ None of the Above
+6.
+You are coordinating the response with management to a Congressional inquiry about a program performance. The response is due in five business days, and data from two offices conflicts. What should you do?
+ Ask the Congressional office for an extension until the two offices resolve the discrepancy on their own and send you final numbers.
+ Reconcile the conflicting data with both offices, confirm the figures, and deliver an accurate response aligned with EXIM policy by the deadline.
+ Use the figures from the office with the more recent data to meet the deadline, then address any differences in a follow-up after submission.
+ Present both sets of figures in the response and let the Congressional staff decide which is more reliable for their purposes.
+ None of the Above
+7.
+You are underwriting a medium-term guarantee for an established, privately owned foreign buyer purchasing U.S.-made drilling equipment for a new mine development project. The buyer's existing operations are profitable, but repayment will begin before the new mine produces revenue, and the mine's output will be sold at volatile commodity prices. Which approach is best?
+ Approve on standard terms because the buyer's existing operations are profitable, so the new mine's schedule and commodity price risks need no separate analysis or repayment structure changes.
+ Underwrite based solely on the mine's projected revenue, since the buyer's existing operations are unrelated to the new project and should not be considered in the analysis of repayment.
+ Rely on the feasibility study prepared by the buyer's consultants and the exporter's assurances, and defer any review of the buyer's finances until after approval is granted.
+ Evaluate the buyer's existing cash flow and project revenue, run downside price and delay scenarios, and structure repayment timing, reserves, and covenants accordingly.
+ None of the Above
+8.
+A delegated authority lender asks for a waiver of a borrowing base reporting requirement, citing operational burden. The waiver would reduce visibility into a concentrated receivables pool. What is the best approach?
+ Evaluate the effect on risk, then negotiate alternative controls, such as concentration triggers or targeted reporting, and document the rationale.
+ Grant the waiver, since lenders with delegated authority are presumed to manage monitoring controls effectively and will self-report problems.
+ Deny the waivers of borrowing bases are not consistent with protecting the Bank's risk position.
+ Refer the request to the Office of General Counsel without analysis and wait for their guidance before responding to the lender.
+ None of the Above
+9.
+You are preparing a memorandum for a transaction that involves a material policy exception, and the approver prefers short memoranda. How should you write it?
+ Keep the memorandum brief by summarizing the strengths and leaving the policy exception for discussion in the committee meeting, if questions arise.
+ Recommend approval and attach all of the supporting documents, leaving the approver to identify the key risks and the policy exception on their own.
+ Recommend approval and describe the mitigants in detail but omit the alternatives that were considered since they were rejected and could confuse the approver.
+ Explain the principal risks, mitigants, the policy exception, and alternatives considered, and state the basis for the recommendation, whether approval or decline.
+ None of the Above
+10.
+Over six months, you notice that many lender submissions contain the same documentation error, causing rework and delays. What is the best course of action?
+ Correct each submission individually as it arrives and continue applying the current guidance, since the guidance has not changed and the errors are the lenders' responsibility.
+ Send each lender a reminder of the requirement and consider the matter closed unless the error recurs next quarter.
+ Analyze the pattern, identify the root cause, and recommend updates to guidance or templates to leadership, supported by data on affected cases.
+ Escalate to the Vice President that lenders are ignoring requirements and recommend placing every affected lender on a corrective plan immediately.
+ None of the Above
+11.
+I certify that, to the best of my knowledge and belief, all of the information included in this questionnaire is true, correct, and provided in good faith. I understand that if I make an intentional false statement, or commit deception or fraud in this application and all supporting materials, including my resume, or in any document or interview associated with the examination process, I may be fined or imprisoned (18 U.S.C. 1001); my eligibilities may be cancelled; I may be denied an appointment; or I may be removed and debarred from Federal service (5 C.F.R. part 731). I understand that any information I give may be investigated. I understand that I will not be considered for employment if I do not respond "Yes" to this certification item.
+ Yes
+ No

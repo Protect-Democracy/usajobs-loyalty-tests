@@ -1,0 +1,104 @@
+Position Title
+Welder
+Agency
+U.S. Coast Guard
+Announcement Number
+27-13134396-NE-SL-DE
+Open Period
+Dec 07, 2026 to Dec 17, 2026
+Eligibilities
+1.
+Do you claim Veterans’ Preference?
+ No, I do not claim Veterans' Preference
+ 0-point Sole Survivorship Preference (SSP)
+ 5-point preference based on active duty in the U.S. Armed Forces (TP)
+ 10-point preference for non-compensable disability or Purple Heart (XP)
+ 10-point preference based on a compensable service connected disability of at least 10% but less than 30% (CP)
+ 10 point preference based on widow/widower or parent of a deceased veteran, or spouse or parent of a disabled veteran (XP)
+ 10-point preference based on a compensable service connected disability of 30% or more (CPS)
+2.
+Are you a current or former federal employee displaced from the agency hiring for this position? If yes, confirm: • you are located in the same local commuting area of the vacancy; AND, • you are applying to a position that is at or below the grade level of the position from which you were or will be separated; AND, • you are applying to a position that does not have greater promotion potential than the position from which you were or will be separated; AND, • your last performance rating of record is at least fully successful or the equivalent. For more information, review the USAJOBS Help Center. To verify your eligibility, you must submit supporting documentation such as a Reduction in Force (RIF) separation notice or a Proposed Removal/Separation notice to include your latest performance rating (if the notice does not have this information included, you must submit a copy of your most recent performance appraisal) and a copy of your latest Notification of Personnel Action, Standard Form 50.
+ Yes
+ No
+3.
+Are you a current or former federal employee displaced from a position in a Federal agency other than the agency hiring for this position? If yes, confirm: • you are located in the same local commuting area of the vacancy; AND, • you are applying to a position that is at or below the grade level of the position from which you were or will be separated; AND, • you are applying to a position that does not have greater promotion potential than the position from which you were or will be separated; AND, • your last performance rating of record is at least fully successful or the equivalent. For more information, review the USAJOBS Help Center. To verify your eligibility, you must submit supporting documentation such as a Reduction in Force (RIF) separation notice to include your latest performance rating (if the notice does not have this information included, you must submit a copy of your most recent performance appraisal) and a copy of your latest Notification of Personnel Action, Standard Form 50.
+ Yes
+ No
+Preferences
+1.
+Within the last 5 years, have you accepted a Voluntary Separation Incentive Payment (VSIP)?
+ Yes
+ No
+Merit Hiring Plan Essay Questions
+.
+The following four narrative questions provide an opportunity for you to highlight your dedication to public service for the hiring manager and agency leadership (or designee(s)). While your responses are not required and will not be scored, we encourage you to thoughtfully address each question. Please provide a response of 200 words or less to each question. You will be asked to certify that you are using your own words and did not use a consultant or Super Intelligence (SI) such as a large language model (LLM) like ChatGPT or Copilot.
+1.
+How has your commitment to the Constitution and the founding principles of the United States inspired you to pursue this role within the Federal government? Provide a concrete example from professional, academic, or personal experience.
+2.
+In this role, how would you use your skills and experience to improve government efficiency and effectiveness? Provide specific examples where you improved processes, reduced costs, or improved outcomes.
+3.
+In this role, you will be expected to professionally and efficiently implement executive direction. Provide an example where you implemented leadership direction on a strategy or policy decision that differed from your own recommendation.
+4.
+How has a strong work ethic contributed to your professional, academic or personal achievements? Provide one or two specific examples, and explain how those qualities would enable you to serve effectively in this position.
+5.
+I certify that the above responses are in my own words and I did not use a consultant or Super Intelligence (such as a large language model (LLM)).
+ Yes
+ No
+Welder - WG-3703-10
+.
+Thank you for your interest in this position at our agency. We will evaluate your resume and your responses to this Assessment Questionnaire to determine if you are among the best qualified for this position. Your responses are subject to verification. Please review your responses for accuracy before you submit this questionnaire.
+.
+For each of the following task statements, choose the statement from the list below that best describes your experience and/or training. Your responses are subject to verification. Please review your responses for accuracy before you submit this questionnaire.
+1.
+Which of the following best describes your experience performing welding fabrication, and repair of metal structures, machinery, piping, and equipment?
+ I have no experience performing this task.
+ I have received training in welding but have not performed this task on the job.
+ I have performed basic welding fabrication, and repair assignments under close supervision.
+ I have independently performed welding, fabrication, and repair assignments using various welding processes with no more than normal supervision.
+ I have independently performed complex welding, fabrication, and repair assignments and have provided technical guidance or assistance to others in performing this work.
+2.
+Which of the following statements best describes your experience applying welding processes and techniques to join, fabricate, and repair metal components?
+ I have no experience performing this task.
+ I have received training in welding processes and techniques but have not applied them on the job.
+ I have applied basic welding processes and techniques under close supervision.
+ I have independently applied various gas and arc welding processes to perform difficult welds in flat, horizontal, vertical, and overhead positions.
+ I have independently applied advanced welding processes and techniques to complete complex welding assignments involving close tolerances, difficult-to-reach areas, and specialized welding requirements.
+3.
+Which of the following statements best describes your experience selecting and applying appropriate welding methods based on the characteristics of various metals and alloys?
+ I have no experience performing this task.
+ I have received training in the characteristics of metals and alloys but have not applied this knowledge on the job.
+ I have selected welding materials and methods for common metals under close supervision.
+ I have independently selected appropriate welding methods, electrodes, and materials based on metal composition, thickness, and welding requirements.
+ I have independently welded dissimilar metals and alloys and applied specialized techniques, such as preheating, heat sinks, and stress relieving, to prevent distortion and maintain required specifications.
+4.
+Which of the following statements best describes your experience interpreting blueprints, sketches, drawings, technical specifications, and work orders to accomplish welding assignments?
+ I have no experience performing this task.
+ I have received training in interpreting blueprints and technical specifications but have not performed this task on the job.
+ I have interpreted basic drawings and work instructions under close supervision.
+ I have independently interpreted blueprints, drawings, specifications, and work orders to plan and complete welding assignments.
+ I have independently interpreted complex technical drawings and specifications to determine welding requirements, select appropriate materials, and resolve unusual fabrication or repair problems.
+5.
+Which of the following statements best describes your experience measuring, fitting, aligning, and laying out metal components in preparation for welding?
+ I have no experience performing this task.
+ I have received training in measurement and layout techniques but have not performed this task on the job.
+ I have performed basic measurement, fitting, and layout assignments under close supervision.
+ I have independently measured, fitted, aligned, and laid out metal components to ensure compliance with specified dimensions and tolerances.
+ I have independently performed complex measurement and layout assignments, including devising special jigs and fixtures to maintain alignment, close tolerances, and dimensional accuracy.
+6.
+Which of the following statements best describes your experience operating, adjusting, and maintaining welding tools and equipment?
+ I have no experience performing this task.
+ I have received training in the operation of welding tools and equipment but have not used them on the job.
+ I have operated basic welding tools and equipment under close supervision.
+ I have independently operated, adjusted, and maintained various welding tools and equipment to accomplish welding and fabrication assignments.
+ I have independently operated and adjusted specialized welding equipment, resolved equipment-related problems, and selected appropriate equipment settings for complex welding assignments.
+7.
+Which of the following statements best describes your experience performing welding assignments requiring manual dexterity while complying with established safety regulations and procedures?
+ I have no experience performing this task.
+ I have received training in welding safety procedures but have not applied them on the job.
+ I have performed basic welding assignments while following established safety procedures under close supervision.
+ I have independently performed welding assignments in awkward or restricted spaces while using appropriate protective equipment and complying with established fire and safety precautions.
+ I have independently performed complex welding assignments under difficult working conditions, identified and corrected safety hazards within my authority, and provided safety guidance to others.
+8.
+I certify that, to the best of my knowledge and belief, all of the information included in this questionnaire is true, correct, and provided in good faith. I understand that if I make an intentional false statement, or commit deception or fraud in this application and its supporting materials, or in any document or interview associated with the examination process, that my eligibilities may be cancelled, I may be denied an appointment, I may be removed and debarred from Federal service (5 CFR part 731), or I may be fined or imprisoned (18 U.S.C. 1001), I understand that any information I give may be investigated.
+ Yes, I certify that the information provided in this questionnaire is true, correct and provided in good faith and I understand the information provided above.
+ No, I do not certify that the information provided in this questionnaire is true, correct and provided in good faith.

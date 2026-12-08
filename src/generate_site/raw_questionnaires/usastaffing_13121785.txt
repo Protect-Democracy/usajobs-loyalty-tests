@@ -1,0 +1,79 @@
+Position Title
+Chief Information Security Officer
+Agency
+Administrative Office of the U.S. Courts
+Announcement Number
+27-CIO-13121785
+Open Period
+Dec 08, 2026 to Dec 22, 2026
+Eligibilities
+1.
+Do you claim Veterans’ Preference?
+ No, I do not claim Veterans' Preference
+ 0-point Sole Survivorship Preference (SSP)
+ 5-point preference based on active duty in the U.S. Armed Forces (TP)
+ 10-point preference for non-compensable disability or Purple Heart (XP)
+ 10-point preference based on a compensable service connected disability of at least 10% but less than 30% (CP)
+ 10 point preference based on widow/widower or parent of a deceased veteran, or spouse or parent of a disabled veteran (XP)
+ 10-point preference based on a compensable service connected disability of 30% or more (CPS)
+2.
+Are you a veteran who separated from active duty under honorable conditions and you: • have a rating by the Department of Veterans Affairs showing a compensable service-connected disability of 10% or more OR • retired from active military service with a service-connected disability rating of 10% or more (**TP or 5 point veterans please do not answer 'yes' to this question.**) If eligible, submit a copy of your latest Certificate of Release or Discharge from Active Duty, DD-214 (copy indicating character of service) or other proof of your service which includes character of service. Please also provide the disability letter from the Department of Veterans Affairs or Armed Service and the Application for 10-Point Veteran Preference, Standard Form 15. For more information, review USAJOBS Veterans resources .
+ Yes
+ No
+3.
+Are you a current employee of the AO or the Federal Judiciary?
+ Yes
+ No
+4.
+Are you a current or former Federal employee? All applicants outside of the AO must submit a copy of your latest Notification of Personnel Action (SF-50) to verify current or former Federal employment status.
+ Yes
+ No
+Chief Information Security Officer- AOES
+.
+Thank you for your interest in a Chief Information Security Officer position with the federal government. Applicants must have demonstrated experience as listed below. This requirement is according to the AO Classification, Compensation, and Recruitment Systems which include interpretive guidance and reference to the OPM Operating Manual for Qualification Standards for General Schedule Positions. WHEN MANDATORY NARRATIVE RESPONSES ARE REQUIRED, PLEASE DO NOT DUPLICATE INFORMATION YOU HAVE ALREADY PROVIDED IN YOUR RESUME AS A RESPONSE TO THIS QUESTION. WE ARE SEEKING AN ELABORATION OF THOSE DUTIES AND SKILLS YOU HAVE MENTIONED WHICH ADDRESS THE QUESTION MORE FULLY. THIS IS YOUR OPPORTUNITY TO EXPAND ON YOUR EXPERIENCE AND/OR EDUCATION AS IT RELATES TO THE QUESTION. FAILURE TO DO THIS WILL RESULT IN YOUR BEING CONSIDERED AS INELIGIBLE.
+1.
+Applicants must have at least one full year (52 weeks) of specialized experience equivalent to the SES/GS-15/JSP-15/CL 31/ PB-2F level which is in, or directly related to, the line of work of this position. Specialized experience is demonstrated experience in ALL of the following: Leading enterprise-wide cybersecurity programs, including developing and implementing cybersecurity strategies, governance, and risk management frameworks to protect organizational information systems and mission-critical operations. Advising senior leadership on cybersecurity risks and directing enterprise-level cybersecurity operations, incident response, and risk mitigation strategies. Managing cybersecurity organizations, resources, and investments while integrating security requirements into technology modernization, cloud adoption, and emerging technology initiatives.
+ I have one year of specialized experience at the GS-15/JSP-15/CL 31/PB-2F, or equivalent level which is in or directly related to the line of work of this position.
+ No, I do not possess the specialized experience described above.
+2.
+In the space provided below, please indicate the time frame and employer(s) where we can locate this information. THIS IS A MANDATORY REQUIREMENT. Please limit your response to 250 characters or less.
+3.
+The incumbent of this position is required to maintain a Top Secret/Sensitive Compartmented Information (TS/SCI) clearance. Are you able to meet this requirement?
+ Yes, I have an active TS/SCI clearance.
+ I do not have an active TS/SCI clearance but will be able to obtain and maintain one.
+ No, I will not be able to meet this requirement.
+.
+A narrative response for each of the following Mandatory Technical Qualifications (MTQs) is MANDATORY and must be addressed in a separate document that is submitted with your application.
+.
+MTQ 1: Describe your experience conducting information technology studies, audits, designs, reviews, forensic analyses, risk assessments, and contingency planning for computer systems and installations. Include your experience evaluating security risks, identifying vulnerabilities, and developing recommendations to address identified risks and strengthen system security. (Please provide your response in a separate document)
+.
+MTQ 2: Describe your experience communicating complex and highly technical information, both verbally and in writing, to non-technical audiences, such as Judges, senior executives, and managers at all levels throughout an organization. Include your ability to clearly explain technical issues, risks, and recommendations to support informed decision-making. (Please provide your response in a separate document)
+.
+MTQ 3: Describe your experience developing IT and cybersecurity policies, plans, and strategies in accordance with applicable laws, regulations, policies, and standards. Include your experience ensuring that cybersecurity activities and initiatives align with organizational requirements and objectives. (Please provide your response in a separate document)
+.
+MTQ 4: Describe your experience applying IT security risk management processes, including methods for identifying, assessing, reporting, and mitigating information technology security risks. (Please provide your response in a separate document)
+.
+MTQ 5: Describe your experience evaluating system and application security threats and vulnerabilities and identifying appropriate mitigation strategies throughout the system development lifecycle. Include your experience with secure software development practices, independent security audits and assessments, operational system integrations, and the protection and secure disposal of sensitive information. (Please provide your response in a separate document)
+.
+A narrative response for each of the following Executive Core Qualifications (ECQs) is MANDATORY . Exception: applicants currently serving in an AOES and Court Unit Executive positions or under a career Senior Executive Service (SES) appointment, eligible for reinstatement into SES, or have successfully completed a SES Candidate Development Program (CDP) approved by OPM are not required to submit a narrative response for the Executive Core Qualifications (ECQ). All other applicants must submit responses to the ECQs . Please limit your response to two pages for each ECQ.
+.
+ECQ 1: Please provide a statement describing your experience LEADING CHANGE . This core qualification involves experience in developing and implementing an organizational vision, which integrates key national and program goals, priorities, values, and other factors. The incumbent must be able to develop new insights into situations, question conventional approaches, encourage new ideas and innovations, and design and implement new or cutting-edge programs and processes. The incumbent must also be able to think strategically, formulate objectives and priorities, and implement plans consistent with the long-term interests of the organization in a global environment while capitalizing on opportunities, managing risks, and overcoming obstacles. (Key Competencies: Creativity and Innovation, Continual Learning, External Awareness, Flexibility, Resilience, Strategic Thinking, Vision) (Please provide your response in a separate document)
+.
+ECQ 2: Please provide a statement describing your experience LEADING PEOPLE . This core qualification involves experience in designing and implementing strategies, which maximize employee potential and foster high ethical standards in meeting the organization's vision, mission, and goals, including adherence to EEO guidelines. This includes fostering a work environment where individual differences are valued, managed, and leveraged to achieve, through teamwork, the vision and mission of the organization. The incumbent should be able to develop others to perform and contribute to the organization by providing ongoing feedback and providing opportunities to learn through formal and informal methods. This includes taking a long-term view and building a shared vision with others, acting as a catalyst for organizational change, and influencing others to translate vision into action. (Key Competencies: Organizational Awareness, Interpersonal Skills, Integrity/Honesty, Conflict Management, Team Building, Developing Others) (Please provide your response in a separate document)
+.
+ECQ 3: Please provide a statement describing your BUSINESS ACUMEN . This core qualification involves experience in building and managing a workforce based on organizational goals and staffing needs. It also involves ensuring that employees are appropriately recruited, selected, appraised, and rewarded, and taking action to address performance plans. The incumbent should have experience in managing a multi-sector workforce and a variety of work situations, and in developing and managing budgets and contracts. This includes keeping up to date on technological developments, making effective use of technology to achieve results, and ensuring access to and security of technology systems. (Key Competencies: Financial Management, Human Resources Management, Technology Management, Procurement Management) (Please provide your response in a separate document)
+.
+ECQ 4: Please provide a statement describing your experience with RESULTS-DRIVEN skills. This core qualification involves experience in stressing accountability and continuous improvement, making timely and effective decisions, and producing results through strategic planning and the implementation and evaluation of programs and policies. The incumbent should have the requisite technical knowledge to identify and pursue appropriate outcomes, as well as practical experience in anticipating and meeting the needs of both internal and external customers, delivering high-quality products and services, and resolving issues and problems. (Key Competencies: Accountability, Customer Service, Decisiveness, Entrepreneurship, Problem Solving, Technical Credibility) (Please provide your response in a separate document)
+.
+ECQ 5: Please provide a statement describing your experience BUILDING COALITIONS/COMMUNICATION . This core qualification involves experience in developing networks, building alliances, and collaborating across boundaries to build strategic relationships and achieving common goals. This core qualification also involves identifying the internal and external politics that impact the work of the organization. The incumbent should have experience in persuading others, building consensus through give and take, and gaining cooperation from others to obtain information and accomplish goals. (Key Competencies: Influencing/Negotiating, Oral Communication, Written Communication, Partnering) (Please provide your response in a separate document)
+4.
+Applicants who meet the specialized experience requirements also will be assessed on Mandatory Technical Qualifications (MTQ) and Executive Core Qualifications (ECQ). Each of the MTQ must be addressed in a narrative response submitted with your application. A separate response to each ECQ is mandatory and must be addressed in a separate document that is submitted with your application. Please limit your response to two pages for each MTQ and ECQ.
+ Yes, I have addressed each MTQ and each ECQ and specialized experience with a narrative response in a separate document that is attached to my application, and I have responded to the specialized experience narrative statement.
+ No, I did not address each ECQ with a narrative response in a separate document. I have held or am currently in an AOES/SES position, have held an AOES/SES position or have successfully completed an SES Candidate Development Program (CDP) approved by OPM. I have addressed each of the MTQs in a separate document that is attached to my application, and I have responded to the specialized experience narrative statement.
+ No, I did not address each MTQ, ECQ, or specialized experience statement with a narrative response in a separate document. I understand this will result in my ineligibility for this position.
+.
+Select “Yes” or “No” to the following question(s).
+5.
+I understand that failure to provide a written statement ("See Resume" or other non-descriptive response is not sufficient) for each narrative question could result in non-consideration for this position.
+ Yes
+ No
