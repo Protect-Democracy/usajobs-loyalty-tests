@@ -1,0 +1,46 @@
+Position Title
+IT SPECIALIST (NETWORK)
+Agency
+Air National Guard Units
+Announcement Number
+OH-13138424-AF-26-543-T
+Open Period
+Dec 10, 2026 to Jan 09, 2027
+Area of Consideration
+1.
+Are you a current member of the Ohio Air National Guard or a military member who is eligible to become a member of the OHANG?
+ Yes
+ No
+2.
+Are you currently within the Grade of E-1 through E-7?
+ Yes
+ No
+2210-GS-11-D2181P01-OHANG
+.
+We will evaluate your resume and responses to this assessment questionnaire to determine if you are among the best qualified for this position. Your responses are subject to verification and must be supported by your resume and supporting documents.
+.
+Select “Yes” or “No” to the following question(s).
+1.
+Do you have experience, education or training that has provided a basic knowledge of data processing functions and general management principles that enabled the applicant to understand the stages required to automate a work process?
+ Yes
+ No
+2.
+Do you have 1-year specialized experience equivalent to at least the next lower grade, along with Experience in scheduling the use of computer time for program processing. Experience collecting and sequentially staging input media with associated program instructions for processing. Experience in at least one programming language. Translating detailed logical steps developed by others into language codes that computers accept where this required understanding of procedures and limitations appropriate to use of a programming language. Experience Interviewing subject-matter personnel to get facts regarding work processes and synthesizing the resulting data into charts showing information flow. Experience in analysis of the interrelationship of pertinent components of the system. Experience planning the sequence of actions necessary to accomplish the assignment. Experience scheduling the sequence of programs to be processed by computers where alternatives had to be weighed with a view to production efficiency?
+ Yes
+ No
+.
+Select the one statement that most accurately describes your training and experience carrying out each task using the scale provided.
+3.
+Administers the base Local Area Network (LAN). Implements new network operating systems hardware and software and develops base wide network operating procedures. Analyzes LAN utilization statistics through data collection and performance measures to ensure the smooth, reliable, and robust operation of LANs to include classified and unclassified networks. Coordinates LAN installation, maintenance, troubleshooting, and reviews, evaluates, and fine-tunes components such as virtual servers, hubs, switches, and routers to achieve peak efficiency within the overall network connectivity. Assists in the development, configuration, installation, and maintenance of network systems to include the LAN/WAN.
+ I have not had education, training, or experience in performing this task.
+ I have had education or training in how to perform this task, but have not yet performed it on the job.
+ I have performed this task on the job. My work on this task was monitored closely by a supervisor or senior employee to ensure compliance with proper procedures.
+ I have performed this task as a regular part of a job. I have performed it independently and normally without review by a supervisor or senior employee.
+ I am considered an expert in performing this task. I have supervised performance of this task or am normally the person who is consulted by other workers to assist or train them in doing this task because of my expertise.
+4.
+Conducts problem analysis to identify trends, ineffective practices or procedures, and equipment shortcomings. Identifies and documents network requirements for specific needs of customers. Determines if the facility environment can provide for network system requirements, and if infrastructure is in place to support the system. Conducts in-depth analyses of network usage, user complaints, traffic interruptions, hardware and software capabilities, and other relevant factors. Changes the components of existing equipment for efficient operation or recommends major modifications to existing systems. Recommends methods and procedures and coordinates corrective action to optimize utilization of present equipment.
+ I have not had education, training, or experience in performing this task.
+ I have had education or training in how to perform this task, but have not yet performed it on the job.
+ I have performed this task on the job. My work on this task was monitored closely by a supervisor or senior employee to ensure compliance with proper procedures.
+ I have performed this task as a regular part of a job. I have performed it independently and normally without review by a supervisor or senior employee.
+ I am considered an expert in performing this task. I have supervised performance of this task or am normally the person who is consulted by other workers to assist or train them in doing this task because of my expertise.

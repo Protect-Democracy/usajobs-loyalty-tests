@@ -1,0 +1,43 @@
+Position Title
+Engineering Technician (Drafting)
+Agency
+U.S. Army Corps of Engineers
+Announcement Number
+CEDE-27-13136246-DHAS
+Open Period
+Dec 10, 2026 to Mar 01, 2027
+Eligibilities
+1.
+Do you claim Veterans’ Preference?
+ No, I do not claim Veterans' Preference
+ 0-point Sole Survivorship Preference (SSP)
+ 5-point preference based on active duty in the U.S. Armed Forces (TP)
+ 10-point preference for non-compensable disability or Purple Heart (XP)
+ 10-point preference based on a compensable service connected disability of at least 10% but less than 30% (CP)
+ 10 point preference based on widow/widower or parent of a deceased veteran, or spouse or parent of a disabled veteran (XP)
+ 10-point preference based on a compensable service connected disability of 30% or more (CPS)
+Preferences
+1.
+Select the lowest grade you are willing to accept for this position.
+ 7
+ 8
+ 9
+MQ RH 396965 13083952 MP
+.
+Thank you for your interest in an Engineering Technician (Drafting) position with Department of the Army. Your resume and the responses you provide to this assessment questionnaire will be used to determine if you are among the best qualified for this position. Your responses are subject to verification. Please review your responses for accuracy before you submit your application.
+1.
+Select the one statement that best describes the experience that you possess that demonstrates your ability to perform the work of Engineering Technician (Drafting) at the GS-07 grade level or equivalent pay band in the Federal Service.
+ I have one year of specialized experience equivalent to the GS-06 grade level in the Federal service which includes demonstrated experience in your resume using AutoCAD (or comparable CADD software) to prepare, update, or revise basic technical drawings from markups or sketches, focused primarily on electrical layouts, wiring diagrams, panel details, or raceway plans. (NOTE: Electrical drafting is the primary core competency; documented experience substantiated in your resume drafting basic mechanical equipment or utility features will also be evaluated and credited); AND I also have demonstrated experience in my resume in at least (1) of the following areas: (1) Assisting with the conversion, translation, or clean-up of legacy drawings between different file formats (such as MicroStation to AutoCAD, or raster/PDF to CAD vectors); OR (2) Organizing, cataloging, indexing, or filing engineering drawings and project records within a digital file structure or document management system; OR (3) Gathering dimensional data, participating in field walk-downs, or applying marked-up field redlines to update as-built drawings.
+ My experience is not reflected in the above statement.
+2.
+Select the one statement that best describes the experience that you possess that demonstrates your ability to perform the work of Engineering Technician (Drafting) at the GS-08 grade level or equivalent pay band in the Federal Service.
+ I have one year of specialized experience equivalent to the GS-07 grade level in the Federal service which includes demonstrated experience in your resume using AutoCAD to create, detail, and revise intermediate to advanced engineering drawings, focused primarily on electrical systems (such as power distribution one-line diagrams, motor control centers, control wiring schematics, or equipment interconnection drawings). (Note: Electrical drafting is the primary core competency; documented experience substantiated in your resume drafting mechanical equipment layouts, piping arrangements, or facility systems will also be evaluated and credited); AND I also have demonstrated experience in my resume in at least (1) of the following areas: (1) Converting, vectorizing, or migrating legacy engineering drawings across different CAD formats or platforms (such as MicroStation .dgn to AutoCAD .dwg, or scanned PDF prints into layered vector drawings); OR (2) Managing drawing records, tracking revision histories, and maintaining drawing archives within an Electronic Document Management System (EDMS) or structured engineering repository; OR (3) Collaborating with engineers or field trades (such as electricians or mechanics) to conduct field checks, verify physical equipment layouts, and incorporate redline markups into final record drawings.
+ My experience is not reflected in the above statement.
+3.
+Select the one statement that best describes the experience that you possess that demonstrates your ability to perform the work of Engineering Technician (Drafting) at the GS-09 grade level or equivalent pay band in the Federal Service.
+ I have one year of specialized experience equivalent to the GS-08 grade level in the Federal service which includes demonstrated experience in your resume utilizing AutoCAD to independently develop, update, and finalize comprehensive, complex engineering drawing packages, focused primarily on industrial, utility, or plant electrical systems (such as primary/secondary power distribution, high/medium-voltage single-line diagrams, three-line generation schematics, DC control and protective relay circuits, switchgear, or station service systems). (Note: Electrical drafting is the primary core competency; documented experience substantiated in your resume drafting mechanical machinery layouts, piping diagrams and arrangements, or industrial plant features will also be evaluated and credited); AND I also have demonstrated experience in my resume in at least (1) of the following areas: (1) Managing the conversion, vectorization, or standardization of legacy drawings between different platforms (such as MicroStation .dgn to AutoCAD .dwg, or legacy raster/PDF scans into clean, layered CAD drawings complying with graphic standards); OR (2) Administering an engineering drawing library, including revision control, metadata indexing, document check-in/check-out, and archival/retrieval within an Electronic Document Management System (EDMS) or formal drawing archive; OR (3) Coordinating with engineers, operators, or craft personnel (such as plant electricians and mechanics) to perform field verifications, resolve layout discrepancies, and produce authoritative as-built drawing packages.
+ My experience is not reflected in the above statement.
+4.
+Your responses to the Announcement and Assessment Questionnaires, along with your resume and all supporting documentation are subject to evaluation and verification to ensure accuracy. Please take this opportunity to review your responses to ensure their accuracy.
+ Yes, I verify that all of my responses to this questionnaire are true and accurate. I accept that if my supporting documentation and/or later steps in the selection process do not support one or more of my responses to the questionnaire that my application may be rated lower and/or I may be removed from further consideration.
+ No. I do not accept this agreement and/or I no longer wish to be considered for this position.
