@@ -1,0 +1,77 @@
+Position Title
+TITLE 32 ELECTRONIC INTEGRATED SYSTEMS MECHANIC WG-2610-13
+Agency
+Air National Guard Units
+Announcement Number
+WV-13136757-AF-26-182
+Open Period
+Dec 11, 2026 to Jan 11, 2027
+Eligibilities
+1.
+All on-board federal employees/technicians within the state for which you are applying (Title 32 and Title 5, Permanent and Excepted Indefinite). Are you a current on-board federal employee or technician within the state for which this position is being advertised? To verify your eligibility, you must submit a copy of your most recent Notification of Personnel Action, Standard Form 50 (SF 50) reflecting your Tenure in Block 24 (1, 2,or 3).
+ Yes
+ No
+2.
+Current Army M-Day and current Air DSG members within the state for which you are applying. Are you a current Army M-Day or current Air DSG member within the state for which this position is being advertised?
+ Yes
+ No
+3.
+Are you a current Permanent full-time Dual Status National Guard Technician within the state for which this position is being advertised? To verify your eligibility, you must submit a copy of your Notification of Personnel Action, Standard Form 50 (SF 50) reflecting your Permanent full-time status with the state National Guard.
+ Yes
+ No
+Merit Hiring Plan Essay Questions
+.
+The following four narrative questions provide an opportunity for you to highlight your dedication to public service for the hiring manager and agency leadership (or designee(s)). While your responses are not required and will not be scored, we encourage you to thoughtfully address each question. Please provide a response of 200 words or less to each question. You will be asked to certify that you are using your own words and did not use a consultant or Super Intelligence (SI) such as a large language model (LLM) like ChatGPT or Copilot.
+1.
+How has your commitment to the Constitution and the founding principles of the United States inspired you to pursue this role within the Federal government? Provide a concrete example from professional, academic, or personal experience.
+2.
+In this role, how would you use your skills and experience to improve government efficiency and effectiveness? Provide specific examples where you improved processes, reduced costs, or improved outcomes.
+3.
+In this role, you will be expected to professionally and efficiently implement executive direction. Provide an example where you implemented leadership direction on a strategy or policy decision that differed from your own recommendation.
+4.
+How has a strong work ethic contributed to your professional, academic or personal achievements? Provide one or two specific examples, and explain how those qualities would enable you to serve effectively in this position.
+5.
+I certify that the above responses are in my own words and I did not use a consultant or Super Intelligence (such as a large language model (LLM)).
+ Yes
+ No
+T32 WG-2610-13
+.
+Select the one statement that most accurately describes your training and experience carrying out each task using the scale provided.
+1.
+What is your level of experience performing scheduled and unscheduled maintenance, inspections, operational checks, troubleshooting, repair, alignment, calibration, modification, and testing on multi-complex integrated aircraft avionics or electronic systems and related line replaceable units?
+ I have not had education, training, or experience in performing this task.
+ I have had education or training in how to perform this task, but have not yet performed it on the job.
+ I have performed this task on the job. My work on this task was monitored closely by a supervisor or senior employee to ensure compliance with proper procedures.
+ I have performed this task as a regular part of a job. I have performed it independently and normally without review by a supervisor or senior employee.
+ I am considered an expert in performing this task. I have supervised performance of this task or am normally the person who is consulted by other workers to assist or train them in doing this task because of my expertise.
+2.
+What is your level of experience reviewing and analyzing maintenance data, evaluating troubleshooting and repair criteria, devising or recommending tests or procedural changes, applying technical data and specifications, and advising on equipment modifications or engineering impacts for complex integrated avionics systems?
+ I have not had education, training, or experience in performing this task.
+ I have had education or training in how to perform this task, but have not yet performed it on the job.
+ I have performed this task on the job. My work on this task was monitored closely by a supervisor or senior employee to ensure compliance with proper procedures.
+ I have performed this task as a regular part of a job. I have performed it independently and normally without review by a supervisor or senior employee.
+ I am considered an expert in performing this task. I have supervised performance of this task or am normally the person who is consulted by other workers to assist or train them in doing this task because of my expertise.
+3.
+What is your level of experience performing on- and off-equipment maintenance; coordinating or completing bench checks, testing, repair, modification, programming, alignment, and calibration of avionics components or assemblies; identifying faulty parts; and documenting discrepancies, maintenance actions, and supply transactions in aircraft forms or automated maintenance systems?
+ I have not had education, training, or experience in performing this task.
+ I have had education or training in how to perform this task, but have not yet performed it on the job.
+ I have performed this task on the job. My work on this task was monitored closely by a supervisor or senior employee to ensure compliance with proper procedures.
+ I have performed this task as a regular part of a job. I have performed it independently and normally without review by a supervisor or senior employee.
+ I am considered an expert in performing this task. I have supervised performance of this task or am normally the person who is consulted by other workers to assist or train them in doing this task because of my expertise.
+4.
+What is your level of experience training other personnel on avionics systems and support equipment; supporting deployments, inspections, or exercises; handling due-in from maintenance assets or mission-configured equipment; and performing additional duties related to aircraft operations, munitions, emergency response, security, heavy equipment, or facility support?
+ I have not had education, training, or experience in performing this task.
+ I have had education or training in how to perform this task, but have not yet performed it on the job.
+ I have performed this task on the job. My work on this task was monitored closely by a supervisor or senior employee to ensure compliance with proper procedures.
+ I have performed this task as a regular part of a job. I have performed it independently and normally without review by a supervisor or senior employee.
+ I am considered an expert in performing this task. I have supervised performance of this task or am normally the person who is consulted by other workers to assist or train them in doing this task because of my expertise.
+.
+Select “Yes” or “No” to the following question(s).
+5.
+Do you have experience with collecting and analyzing data effectively, efficiently, and accurately; communicate clearly and effectively; skilled in duties such as, install, modify, overhaul, maintain, troubleshoot, repair, align, calibrate, and rebuild multi-system avionics complexes; format and write English in reports and presentation formats; presenting formal training presentations and briefings; applying procedures and directives by reading and interpreting material; training, mentoring, leading, and problem-solving; an applicant must have a validated understanding of the basic principles and concepts of the occupational series and grade?
+ Yes
+ No
+6.
+Do you have 12 months of experience involved duties such as, inspecting, testing, troubleshooting, repairing and modifying software controlled automated and manually controlled test stations, electronic circuit aircraft pods, peripherals, support equipment and associated subsystems; knowledgeable of stations that are used to repair and maintain all avionics line-replaceable units and pods; skilled in analyzing performance, running tests, conducting inspections, troubleshooting, identifying and isolating malfunctions, disassembling, modifying or repairing and reassembling the test stations or electronic circuit maintenance pods and their associated peripherals; skilled in reading the complex inter-related variables that resulted from a mix of computer hardware and software, stimulus and measurement systems, and special purpose test subsystems; experiences involved analyzing malfunctions using schematics, logic and wiring diagrams, programming tables, computer program flow charts, software user guides, computer program listings and factory drawings; skilled in diagnosing circuit operating characteristics using computer query, system peculiar test equipment, and computer diagnostics; experienced in isolating problems to the failing part using equipment such as, self-test diagnostics, oscilloscopes, frequency meters, signal generators, digital, and differential voltmeters, computer registers and printouts and other special and standard tools and test equipment; competent in removing and replacing components, assemblies, sub-assemblies, or parts using special and common hand tools, soldering devices and special electronic instruments; experiences involved modifying and updating avionics pods; or, support equipment and support software according to applicable technical publications; competent to analyze program data and determined if the criteria are sufficient to provide adequate testing and troubleshooting?
+ Yes
+ No
