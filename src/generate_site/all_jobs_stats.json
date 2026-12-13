@@ -1,18 +1,18 @@
 {
   "metadata": {
-    "total_jobs": 345440,
+    "total_jobs": 345444,
     "cutoff_date": "2025-06-01",
-    "generation_date": "2026-12-12T10:45:47.448589"
+    "generation_date": "2026-12-13T10:18:48.927977"
   },
   "by_service_type": {
-    "Competitive": 221056,
-    "Excepted": 122387,
+    "Competitive": 221059,
+    "Excepted": 122388,
     "Senior Executive": 1997
   },
   "by_grade_level": {
     "GS-12": 29204,
     "GS-13": 26841,
-    "GS-11": 18889,
+    "GS-11": 18891,
     "VN-00": 17596,
     "GS-14": 15178,
     "GS-9": 15125,
@@ -55,9 +55,9 @@
   },
   "by_agency": {
     "Department of Veterans Affairs": 111714,
-    "Department of the Air Force": 38723,
+    "Department of the Air Force": 38724,
     "Department of the Navy": 37953,
-    "Department of the Army": 35967,
+    "Department of the Army": 35968,
     "Department of Defense": 33464,
     "Department of Justice": 17160,
     "Department of Homeland Security": 16914,
@@ -65,7 +65,7 @@
     "Department of the Interior": 9312,
     "Department of Transportation": 6404,
     "Department of Agriculture": 6162,
-    "Department of Health and Human Services": 5405,
+    "Department of Health and Human Services": 5407,
     "Department of the Treasury": 2916,
     "Department of Commerce": 2475,
     "Department of Energy": 2392,
@@ -76,7 +76,7 @@
     "Judicial Branch": 837
   },
   "by_occupation": {
-    "0610 - Nurse": 19661,
+    "0610 - Nurse": 19663,
     "0301 - Miscellaneous Administration And Program": 14330,
     "0343 - Management And Program Analysis": 9520,
     "2210 - Information Technology Management": 9446,
