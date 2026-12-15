@@ -1,0 +1,108 @@
+Position Title
+Interdisciplinary Supervisory Engineer/Architect
+Agency
+Office of the Secretary of the Interior
+Announcement Number
+ST-27-13138612-CAWV-JZ
+Open Period
+Dec 14, 2026 to Dec 28, 2026
+Eligibilities
+1.
+Do you claim Veterans’ Preference?
+ No, I do not claim Veterans' Preference
+ 0-point Sole Survivorship Preference (SSP)
+ 5-point preference based on active duty in the U.S. Armed Forces (TP)
+ 10-point preference for non-compensable disability or Purple Heart (XP)
+ 10-point preference based on a compensable service connected disability of at least 10% but less than 30% (CP)
+ 10 point preference based on widow/widower or parent of a deceased veteran, or spouse or parent of a disabled veteran (XP)
+ 10-point preference based on a compensable service connected disability of 30% or more (CPS)
+2.
+Are you a current or former federal employee displaced from the agency hiring for this position? If yes, confirm: • you are located in the same local commuting area of the vacancy; AND , • you are applying to a position that is at or below the grade level of the position from which you were or will be separated; AND , • you are applying to a position that does not have greater promotion potential than the position from which you were or will be separated; AND , • your last performance rating of record is at least fully successful or the equivalent. For more information, review the USAJOBS Help Center. To verify your eligibility, you must submit supporting documentation such as a Reduction in Force (RIF) separation notice or a Proposed Removal/Separation notice to include your latest performance rating (if the notice does not have this information included, you must submit a copy of your most recent performance appraisal) and a copy of your latest Notification of Personnel Action, Standard Form 50.
+ Yes
+ No
+3.
+Are you a veteran who separated from active duty under honorable conditions AND you: • have a rating by the Department of Veterans Affairs showing a compensable service-connected disability of 30% or more; OR, • are retired from active military service with a service-connected disability rating of 30% or more? For more information, review USAJOBS Veterans resources . To verify your eligibility, you must submit a copy of your latest Certificate of Release or Discharge from Active Duty, DD-214 (copy indicating character of service, member 4) or other proof of your service which includes character of service. You must also submit the disability letter from the Department of Veterans Affairs or Armed Service and the Application for 10-Point Veteran Preference, Standard Form 15.
+ Yes
+ No
+4.
+This position is subject to the Indian Preference Act of 1934 (25 U.S.C. 472), which affords employment preference to qualified Native American candidates. Proof of eligibility, in the form of a completed Verification of Indian Preference, BIA - 4432 Form, must be provided with your application by the closing date to be granted such preference. Are you claiming Indian Preference, and submitting your BIA-4432 Form?
+ Yes
+ No
+5.
+Are you a current or former federal employee displaced from a position in a Federal agency other than the agency hiring for this position? If yes, confirm: • you are located in the same local commuting area of the vacancy; AND , • you are applying to a position that is at or below the grade level of the position from which you were or will be separated; AND , • you are applying to a position that does not have greater promotion potential than the position from which you were or will be separated; AND , • your last performance rating of record is at least fully successful or the equivalent. For more information, review the USAJOBS Help Center. To verify your eligibility, you must submit supporting documentation such as a Reduction in Force (RIF) separation notice to include your latest performance rating (if the notice does not have this information included, you must submit a copy of your most recent performance appraisal) and a copy of your latest Notification of Personnel Action, Standard Form 50.
+ Yes
+ No
+6.
+Do you wish to be considered as a Military Spouse? To be eligible for appointment under this authority, you must be the spouse of one of the following: Active Duty Spouse Includes all spouses of members of the armed forces on active duty Spouses do not have to relocate with active duty spouse Based on 100% Disability - As a military spouse, you may be eligible to be considered under this authority if: The military member was retired under Chapter 61 of title 10, United States Code with a 100% disability rating from the military; or Was released from active duty and has a disability rating of 100% from the Department of Veterans' Affairs or the military department. Note: There is no geographic limitation under this category. You will be required to provide documentation of your spouse's disability. Based on Service Member's Death - As the military spouse, you may be eligible if the military member was killed while on active duty (it does not have to be combat related), and you have not remarried. Note: There is no geographic limitation in this category. You will be required to provide documentation on the death of the spouse and your marital status at the time of death. In order to receive consideration, you must submit documentation showing proof of eligibility. For more information regarding Military Spouse, see here .
+ Yes
+ No
+7.
+Do you have a severe physical, psychiatric or mental disability that qualifies you for a Schedule A Disability appointment? For more information, review USAJOBS Individuals with Disabilities resources. To verify your eligibility, you must provide appropriate medical documentation, i.e., a letter signed by a licensed medical professional or licensed vocational rehabilitation specialist stating your condition and restrictions.
+ Yes
+ No
+8.
+Are you a veteran whose latest discharge was under honorable conditions AND you: • served three or more years of continuous active duty service in the military (Note: if released shortly before completing a 3-year tour, you are considered to meet the eligibility); OR, • are entitled to veterans' preference? For more information, review USAJOBS Veterans resources . To verify your eligibility, you must submit a copy of your latest Certificate of Release or Discharge from Active Duty, DD-214 (copy indicating character of service) or other proof of service which includes character of service.
+ Yes
+ No
+Preferences
+1.
+Select the series you want to be considered for. You must choose at least one series.
+ 0801 - General Engineering
+ 0808 - Architecture
+.
+Current or Former Federal Employees: Due weight will be given to performance appraisals and awards during the interview/selection process conducted by the hiring manager. If referred, all relevant documents including performance appraisals and awards submitted with your application package will be forwarded to the hiring official for review. If you do not have your most recent performance appraisal, please submit an explanation as to why it is unavailable and attach as a document.
+2.
+My performance is at an acceptable level, and I am not serving under a Notice of Opportunity to Demonstrate Acceptable Performance (NODAP) or equivalent plan to improve my performance.
+ Yes, I am on a plan to improve my performance.
+ No, I am not on a plan to improve my performance.
+3.
+This position requires a valid driver's license. Do you possess a current, valid driver's license?
+ Yes
+ No
+Merit Hiring Plan Essay Questions
+.
+The following four narrative questions provide an opportunity for you to highlight your dedication to public service for the hiring manager and agency leadership (or designee(s)). While your responses are not required and will not be scored, we encourage you to thoughtfully address each question. Please provide a response of 200 words or less to each question. You will be asked to certify that you are using your own words and did not use a consultant or Super Intelligence (SI) such as a large language model (LLM) like ChatGPT or Copilot.
+1.
+How has your commitment to the Constitution and the founding principles of the United States inspired you to pursue this role within the Federal government? Provide a concrete example from professional, academic, or personal experience.
+2.
+In this role, how would you use your skills and experience to improve government efficiency and effectiveness? Provide specific examples where you improved processes, reduced costs, or improved outcomes.
+3.
+In this role, you will be expected to professionally and efficiently implement executive direction. Provide an example where you implemented leadership direction on a strategy or policy decision that differed from your own recommendation.
+4.
+How has a strong work ethic contributed to your professional, academic or personal achievements? Provide one or two specific examples, and explain how those qualities would enable you to serve effectively in this position.
+5.
+I certify that the above responses are in my own words and I did not use a consultant or Super Intelligence (such as a large language model (LLM)).
+ Yes
+ No
+Interdisciplinary Supervisory Engineer/Architect
+.
+For each item, select the one response that most accurately describes your current level of experience and capability using the scale below. Select the appropriate answer to each of the following questions based on your current level of experience that demonstrates your ability to perform the duties of this position. When answering the questionnaire, remember that your experience is subject to verification by investigation. You may be asked to provide specific examples or documentation of experience as proof to support your answer, or you may be required to verify a response by a practical demonstration of your claimed ability to perform a task.
+1.
+BASIC REQUIREMENT - ENGINEER Please select the response that best describes how you meet the basic requirement for the GS-0801, Professional Engineering series.
+ I have a degree in professional engineering from a school of engineering with at least one program accredited by the Accreditation Board for Engineering and Technology (ABET) as a professional engineering curriculum.
+ I have a degree in professional engineering that includes differential and integral calculus and courses in at least 5 of the following 7 areas of engineering science or physics: (1) statics, dynamics; (2) strength of materials; (3) fluid mechanics, hydraulics; (4) thermodynamics; (5) electrical fields and circuits; (6) nature and properties of materials; (7) any other comparable area of engineering science or physics.
+ I have a degree in professional engineering from a foreign institution that has been accepted as equivalent to a conventional U.S. higher education program.
+ I have a combination of education and experience college-level education, training, and/or technical experience, which is demonstrated by my professional registration or licensure as an Engineer Intern (EI), Engineer in Training (EIT), or licensure as a Professional Engineer (PE) by a State, the District of Columbia, Guam, or Puerto Rico.
+ I have a combination of education and experience college-level education, training, and/or technical experience, which is demonstrated by having passed the Fundamentals of Engineering (FE) examination or any other written test required for professional registration by an engineering licensure board in a State, the District of Columbia, Guam, or Puerto Rico.
+ I have a combination of education and experience college-level education, training, and/or technical experience, which is demonstrated by my successful completion of at least 60 semester hours of courses in the physical, mathematical, and engineering sciences and that included the courses specified in option B above.
+ I have a combination of education and experience college-level education, training, and/or technical experience, which is demonstrated by my successful completion of a curriculum leading to a bachelors degree in an appropriate scientific field, such as engineering technology, physics, chemistry, architecture, computer science, mathematics, hydrology, or geology AND I have at least 1 year of professional engineering experience acquired under professional engineering supervision and guidance.
+ I do not meet any of the requirements described above.
+2.
+BASIC REQUIREMENT - ARCHITECT Please select the response that best describes how you meet the basic requirement for the GS-0808, Professional Architecture series.
+ I have a bachelor's or higher degree in architecture.
+ I have a bachelor's or higher degree in a field related to architecture that included 60 semester hours of course work in architecture or related disciplines of which at least (1) 30 semester hours were in architectural design, and (2) 6 semester hours were in each of the following: structural technology, properties of materials and methods of construction, and environmental control systems.
+ I have a combination of college-level education, training, and/or technical experience that furnished (1) a thorough knowledge of the arts and sciences underlying professional architecture, and (2) a good understanding, both theoretical and practical, of the architectural principles, methods, and techniques and their applications to the design and construction or improvement of buildings. My curriculum for a degree in either architecture or architectural engineering covers function, esthetics, site, structure, economics, mechanical-electrical, and other engineering problems related to the design and construction of buildings primarily (but not exclusively) intended to house human activities.
+ I lack a degree in architecture, but I have 1 year of experience in an architect's office or in architectural work for each year short of graduation from a program of study in architecture that demonstrates that I have acquired a thorough knowledge of the fundamental principles and theories of professional architecture. (Note - In the absence of college courses, 5 years of such experience is required).
+ I do not have the education or combination of education and experience as described above.
+.
+In addition to meeting the basic requirements, you must meet the minimum qualification requirements for the position. Select one response that best describes how your background meets the minimum qualification requirements for the position. YOUR RESUME MUST SUPPORT THE ANSWERS YOU CLAIM IN THE QUESTIONNAIRE.
+3.
+MINIMUM QUALIFICIATIONS From the descriptions below, select the response that best describes your experience which demonstrates your ability to perform the work of this position at the GS-13 level.
+ I have one year of specialized experience equivalent to at least the GS-12 level in the Federal service obtained in either the private or public sector. Performing the following types of tasks: 1) managing a facilities construction program; 2) managing multiple high value, complex programs from Planning to Design and Construction closeout; 3) preparing and reviewing Design and Construction cost estimates and Program budgets; (4) presenting program information orally and in writing to senior leadership; and (5) assigning work to subordinates in an engineering or architectural field.
+ I do not have the experience and/or specialized experience described in the above statement.
+.
+CERTIFICATION OF INFORMATION ACCURACY As previously explained, your responses to this questionnaire are subject to evaluation and verification based on the documents and references you submit. Later steps in the selection process are specifically designed to verify your experience. Deliberate attempts to falsify information may be grounds for disqualifying you or for dismissing you from the position/agency during the probation period. Please take this opportunity to review your responses to ensure their accuracy. By agreeing to the statement below, you are confirming that you: 1) understand this warning; 2) have reviewed your responses to this questionnaire for accuracy; and 3) verify that your responses accurately describe your current level of experience and capability. Certification of Information Accuracy - If you fail to answer this question, you will be disqualified from consideration from this position.
+4.
+I certify that, to the best of my knowledge and belief, all of the information included in this questionnaire is true, correct, and provided in good faith. I understand that if I make an intentional false statement, or commit deception or fraud in this application and its supporting materials, or in any document or interview associated with the examination process, I may be fined or imprisoned (18 U.S.C. 1001); my eligibilities may be cancelled, I may be denied an appointment, or I may be removed and debarred from Federal service (5 C.F.R. part 731). I understand that any information I give may be investigated. I understand that responding "No" to this item will result in my not being considered for this position.
+ Yes, I certify that the information provided in this questionnaire is true, correct and provided in good faith, and I understand the information provided above.
+ No, I do not certify/understand the information provided above.
