@@ -77,6 +77,7 @@ import requests
 
 sys.path.insert(0, str(Path(__file__).resolve().parent.parent))
 from job_fields import load_questionnaire_links  # noqa: E402
+import new_questions
 from questionnaire_utils import (  # noqa: E402
     STRUCK_MARKER,
     remove_struck_through,
@@ -1004,6 +1005,15 @@ def main():
              & (postings['checked_date'] < (today - timedelta(days=1)).isoformat())).sum()),
     }
     summary['warnings'] = run_warnings(summary, status, today)
+    # A --limit test run sees only some questionnaires, so it would record a partial picture.
+    if not args.limit:
+        departments = dict(zip(postings['usajobs_control_number'].astype(str), postings['hiring_agency']))
+        try:
+            summary['warnings'] += new_questions.check(
+                status, departments, lambda s: any(flags(s).values()), out_dir / 'new_questions.csv',
+                today.isoformat())
+        except Exception as e:  # the rest of the day's results must still be saved, and it must be seen
+            summary['warnings'].append(f"The check for new essay questions failed ({type(e).__name__}: {e}).")
     (out_dir / 'last_run.json').write_text(json.dumps(summary, indent=2) + '\n')
     print(json.dumps(summary, indent=2))
 
