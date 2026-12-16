@@ -33,7 +33,7 @@ All times UTC. Everything runs in GitHub Actions; nothing needs a laptop.
 | 07:00 | `daily-data-update.yml` | Collects current postings (Search API) and the last 7 days of historical postings. Runs `test_data_integrity.py`. Pushes branch `data-updates`, opens a PR, auto-merges it if tests pass. |
 | 09:00 | `daily-questionnaire-analysis.yml` | Extracts questionnaires, re-fetches the questionnaire of **every open posting**, rebuilds the website JSON, runs the checks, pushes branch `questionnaire-updates`, merges its PR, then dispatches `deploy-site.yml`. If the repository variable `PUBLISH_MODE` is `hold`, it stops before the merge and leaves the PR open with a summary (see "Holding a run for review"). |
 | after 09:00, and on **every push to `main`** | `deploy-site.yml` | Publishes `src/public/` to Netlify. It fires on any push to `main`, not only the 09:00 run (also by hand), so merging any pull request redeploys the site. That republishes whatever JSON is committed on `main`; only the 09:00 run changes it. |
-| on every pull request into `main` | `tests.yml` | Runs `./run_tests.sh`. |
+| on pull requests into `main` that change more than the daily data files | `tests.yml` | Runs `./run_tests.sh`. The daily workflows' own pull requests are skipped (`paths-ignore`): each runs its data checks before merging. |
 | after 07:00 and 09:00 runs | `notify-on-pipeline-failure.yml` | Safety net. If either daily workflow ends in failure, including a killed runner, it opens an issue. |
 | from 06:00 ET | (private repo) | The emailed report, sent once the day's `last_run.json` is dated today. See "The other repo" below. |
 
@@ -135,7 +135,7 @@ you expected one, look there.
 ## Every script, one line each
 
 `daily` = runs in the scheduled workflows. `manual` = you run it by hand. `test` = part of
-`run_tests.sh` (offline, also run on every pull request).
+`run_tests.sh` (offline, also run on pull requests that change code or docs).
 
 **`src/generate_data/`: collecting postings**
 

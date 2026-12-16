@@ -6,6 +6,23 @@ name: Tests
 on:
   pull_request:
     branches: [main]
+    # The files the daily workflows commit. Their pull requests are opened with
+    # GITHUB_TOKEN, so a run here would wait for a person's approval, and the
+    # merge seconds later marked it failed without running anything. Those
+    # workflows run their data checks before merging. A pull request that
+    # changes anything else still runs the tests.
+    paths-ignore:
+      - 'data/**'
+      - 'src/generate_data/data_baseline.json'
+      - 'src/generate_site/all_jobs_clean.csv'
+      - 'src/generate_site/all_jobs_stats.json'
+      - 'src/generate_site/questionnaire_known_bad.txt'
+      - 'src/generate_site/questionnaire_links.csv'
+      - 'src/generate_site/questionnaire_rechecks/**'
+      - 'src/generate_site/raw_questionnaires/**'
+      - 'src/generate_site/test_questionnaire_baseline.json'
+      - 'src/public/analysis_data.json'
+      - 'src/public/job_postings.json'
   workflow_dispatch:
 
 permissions:

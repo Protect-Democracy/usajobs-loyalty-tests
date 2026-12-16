@@ -302,6 +302,14 @@ def test_fetch_records_verified_questionnaire_owner():
         r.fetch_usastaffing_questionnaire_json = original
 
 
+def test_new_wording_matches_both_word_orders():
+    import refresh_open_questionnaires as r
+    for text in ('you will be expected to professionally and efficiently implement executive direction.',
+                 'you will be expected to implement executive direction professionally and efficiently.'):
+        assert r.flags(text)['has_new_wording'], text
+    assert not r.flags('formulate policy to support executive direction')['has_new_wording']
+
+
 def test_possible_variants_flags_rewordings_with_full_question():
     import refresh_open_questionnaires as r
     exact_eo = ("3.\nHow would you help advance the President's Executive Orders and policy priorities in this role? "
@@ -974,6 +982,7 @@ TESTS = [
     test_link_log_records_the_drop_and_what_happened,
     test_open_postings_mark_unlisted_and_oldest_check,
     test_run_warnings_for_a_day_like_2026_10_23,
+    test_new_wording_matches_both_word_orders,
     test_possible_variants_flags_rewordings_with_full_question,
     test_verified_usastaffing_link_counts_only_for_its_own_posting,
     test_announcement_only_match_dropped_when_posting_has_its_own_questionnaire,
