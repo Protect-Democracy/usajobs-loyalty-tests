@@ -1,0 +1,151 @@
+Position Title
+Program Analyst (Informatics)
+Agency
+Veterans Health Administration
+Announcement Number
+CBSY-13144350-27-KAH
+Open Period
+Dec 15, 2026 to Dec 21, 2026
+Eligibilities
+1.
+Are you currently employed by the Department of Veterans Affairs within the VISN the position is located? This includes: Career/Career Conditional or Excepted Service (i.e. Canteen, Hybrid, Title 38, etc. and meets interchange agreement requirements). This does not include temporary, term or temporary intermittent.
+ Yes
+ No
+Preferences
+1.
+Which of the following items describes your current or recent (within the last five years) political appointee service? If you responded yes to any of the items below, you will need to include a SF-50 specifying your prior service.
+ Yes, I am considered a political appointee as described under 5 U.S.C. sections 5312 through 5316.
+ Yes, I am considered a Non-career Senior Executive Service (SES), Limited Term SES, Limited Emergency SES Executive Branch employee.
+ Yes, I am considered a political Schedule A, Schedule C, or appointee who served in a political capacity under agency-specific authority in the Executive Branch.
+ Yes, I am considered a political appointee in the Executive Branch (as described in a., b. or c above) in a covered position in an agency having an interchange agreement with OPM, which allows movement from the agency's system to the competitive civil service.
+ None of the above. I am not considered a current or recent (last 5 years) political appointee as described above in items a, b, c, or d.
+.
+By submitting your application, you are certifying, to the best of your knowledge and belief, all the information submitted by you with your application for employment is true, complete, and made in good faith, and that you have truthfully and accurately represented your work experience, knowledge, skills, abilities and education (degrees, accomplishments, etc.). The information you provide as part of your application may be investigated. You are also certifying, and acknowledging, that misrepresenting your experience or education, or providing false or fraudulent information in, or with your application, may affect your eligibility for appointment and/or continued employment. False or fraudulent statements may be punishable by fine or imprisonment (18 U.S.C. 1001).
+2.
+In accordance with 38 U.S.C. 7402(d), No person shall serve in direct patient care positions unless they are proficient in basic written and spoken English. Are you proficient in basic written and spoken English?
+ Yes
+ No
+.
+If you are basing your qualifications on education (or a combination of education and experience) or if the position requires a college education to qualify, you must submit a copy of your transcripts with your application.
+3.
+I understand that this position is not remote; if selected, I understand I am required to be on-site at a VISN 23 facility and I am able to physically report to a VISN 23 facility. This is not negotiable. Please select 'no' if you are not interested in a position on-site within VISN 23.
+ Yes
+ No
+.
+If applying as an internal or status candidate with current or former Federal Service, you must provide a copy of your most recent non-award SF-50, "Notification of Personnel Action", showing the highest grade or promotion potential held, dated within the last year.
+4.
+As part of your application, please provide the name, position title, organization, affiliation (i.e. supervisor, co-worker, professor, etc.), affiliation dates, telephone number, and email address for three professional references. One reference must be a current or former supervisor who supervised you within the previous three years. If a current or former supervisory reference from the previous three years is unavailable, you may provide an alternate reference from a coworker or another employment-based source who directly observed your work. If you have limited or no employment history, an academic reference, such as a professor, teacher, or instructor, may be used. Personal references, such as friends or relatives, may be used only as a last resort when no employment or academic references are available and should be able to speak to your work skills and work habits. Please note that Hiring Officials may request alternate or additional references as needed.
+Reference Check Requirements
+1.
+Do you authorize your reference checks to be verified without further notice? By selecting "Yes", you are authorizing VHA to contact and verify references if considered a top candidate. Professional reference checks are required for finalists before an offer is extended. If you select "No", you may be contacted for further approval before reference checks are conducted. Please note that Hiring Officials may request alternate or additional references as needed.
+ Yes
+ No
+GS-0343-5T12 Program Analyst - Health Informatics (99399-S) VHASTD
+.
+Select the appropriate answer to each of the following questions based on your current level of education and/or experience that demonstrates your ability to perform the duties of this position. When answering the questionnaire, remember that your experience and education are subject to verification by investigation. You may be asked to provide specific examples or documentation of experience or education as proof to support your answers, or you may be required to verify a response by a practical demonstration of your claimed ability to perform a task.
+1.
+MINIMUM QUALIFICATIONS GS-12: Do you possess at least one (1) full year of specialized experience equivalent to at least the next lower grade level (GS-11) in the Federal Service, that is directly related to the work of the position and has equipped you with the particular knowledge, skills and abilities to successfully perform the duties as a Program Analyst - Informatics? Qualifying specialized experience includes independently performing a full range of data analysis, to include collecting, evaluating, and synthesizing of data; applies an end-to-end process to evaluate workflows, identify issues, and develop solutions based on best practice guidelines; experienced knowledge and use of national database architecture and file structure, analytical techniques, and clinical applications development techniques; acquainted with technologies that are likely to benefit healthcare delivery processes to troubleshoot functionality issues and develop solutions; and ensures the success of multidisciplinary teams to lead and manage informatics-related projects.
+ Yes
+ No
+.
+Transcript Reminder - If you are basing your qualifications on education (or a combination of education and experience) or if the position requires a college education to qualify, you must submit a copy of your transcripts with your application.
+.
+Select the one statement that most accurately describes your training and experience carrying out each task using the scale provided.
+2.
+Assisting front line operational units in developing and administering activities using national laws, policies, regulations, and precedents for patient access improvement.
+ I have not had education, training, or experience in performing this task.
+ I have had education or training in how to perform this task, but have not yet performed it on the job.
+ I have performed this task on the job. My work on this task was monitored closely by a supervisor or senior employee to ensure compliance with proper procedures.
+ I have performed this task as a regular part of a job. I have performed it independently and normally without review by a supervisor or senior employee.
+ I am considered an expert in performing this task. I have supervised performance of this task or am normally the person who is consulted by other workers to assist or train them in doing this task because of my expertise.
+3.
+Reviewing programs and/or projects to determine how they can be accomplished with the least disruption to workers and mission operations of the organization.
+ I have not had education, training, or experience in performing this task.
+ I have had education or training in how to perform this task, but have not yet performed it on the job.
+ I have performed this task on the job. My work on this task was monitored closely by a supervisor or senior employee to ensure compliance with proper procedures.
+ I have performed this task as a regular part of a job. I have performed it independently and normally without review by a supervisor or senior employee.
+ I am considered an expert in performing this task. I have supervised performance of this task or am normally the person who is consulted by other workers to assist or train them in doing this task because of my expertise.
+4.
+Communicating timely with senior executives on any urgent and significant compliance or operational issues with patient access.
+ I have not had education, training, or experience in performing this task.
+ I have had education or training in how to perform this task, but have not yet performed it on the job.
+ I have performed this task on the job. My work on this task was monitored closely by a supervisor or senior employee to ensure compliance with proper procedures.
+ I have performed this task as a regular part of a job. I have performed it independently and normally without review by a supervisor or senior employee.
+ I am considered an expert in performing this task. I have supervised performance of this task or am normally the person who is consulted by other workers to assist or train them in doing this task because of my expertise.
+5.
+Participating in regular information planning sessions to report on the status and progress of work accomplished to date and monitor work in progress.
+ I have not had education, training, or experience in performing this task.
+ I have had education or training in how to perform this task, but have not yet performed it on the job.
+ I have performed this task on the job. My work on this task was monitored closely by a supervisor or senior employee to ensure compliance with proper procedures.
+ I have performed this task as a regular part of a job. I have performed it independently and normally without review by a supervisor or senior employee.
+ I am considered an expert in performing this task. I have supervised performance of this task or am normally the person who is consulted by other workers to assist or train them in doing this task because of my expertise.
+6.
+Developing and implementing patient access program goals for operational units within the local health care system.
+ I have not had education, training, or experience in performing this task.
+ I have had education or training in how to perform this task, but have not yet performed it on the job.
+ I have performed this task on the job. My work on this task was monitored closely by a supervisor or senior employee to ensure compliance with proper procedures.
+ I have performed this task as a regular part of a job. I have performed it independently and normally without review by a supervisor or senior employee.
+ I am considered an expert in performing this task. I have supervised performance of this task or am normally the person who is consulted by other workers to assist or train them in doing this task because of my expertise.
+7.
+Exercising implementation oversight of the complex management processes and systems within the local health care system to ensure its effectiveness.
+ I have not had education, training, or experience in performing this task.
+ I have had education or training in how to perform this task, but have not yet performed it on the job.
+ I have performed this task on the job. My work on this task was monitored closely by a supervisor or senior employee to ensure compliance with proper procedures.
+ I have performed this task as a regular part of a job. I have performed it independently and normally without review by a supervisor or senior employee.
+ I am considered an expert in performing this task. I have supervised performance of this task or am normally the person who is consulted by other workers to assist or train them in doing this task because of my expertise.
+8.
+Establishing program objectives and units of measure for determining when objectives have/have not been met.
+ I have not had education, training, or experience in performing this task.
+ I have had education or training in how to perform this task, but have not yet performed it on the job.
+ I have performed this task on the job. My work on this task was monitored closely by a supervisor or senior employee to ensure compliance with proper procedures.
+ I have performed this task as a regular part of a job. I have performed it independently and normally without review by a supervisor or senior employee.
+ I am considered an expert in performing this task. I have supervised performance of this task or am normally the person who is consulted by other workers to assist or train them in doing this task because of my expertise.
+9.
+Alerting local health care system leadership of any non-compliant processes or unethical activity is detected and a hindrance to acceptable patient access.
+ I have not had education, training, or experience in performing this task.
+ I have had education or training in how to perform this task, but have not yet performed it on the job.
+ I have performed this task on the job. My work on this task was monitored closely by a supervisor or senior employee to ensure compliance with proper procedures.
+ I have performed this task as a regular part of a job. I have performed it independently and normally without review by a supervisor or senior employee.
+ I am considered an expert in performing this task. I have supervised performance of this task or am normally the person who is consulted by other workers to assist or train them in doing this task because of my expertise.
+10.
+Developing and implementing internal controls and solutions to manage and mitigate key risks that may adversely impact local health care system.
+ I have not had education, training, or experience in performing this task.
+ I have had education or training in how to perform this task, but have not yet performed it on the job.
+ I have performed this task on the job. My work on this task was monitored closely by a supervisor or senior employee to ensure compliance with proper procedures.
+ I have performed this task as a regular part of a job. I have performed it independently and normally without review by a supervisor or senior employee.
+ I am considered an expert in performing this task. I have supervised performance of this task or am normally the person who is consulted by other workers to assist or train them in doing this task because of my expertise.
+11.
+Providing regular communications to local health care system staff on the importance of timely patient access.
+ I have not had education, training, or experience in performing this task.
+ I have had education or training in how to perform this task, but have not yet performed it on the job.
+ I have performed this task on the job. My work on this task was monitored closely by a supervisor or senior employee to ensure compliance with proper procedures.
+ I have performed this task as a regular part of a job. I have performed it independently and normally without review by a supervisor or senior employee.
+ I am considered an expert in performing this task. I have supervised performance of this task or am normally the person who is consulted by other workers to assist or train them in doing this task because of my expertise.
+12.
+Drafting guidance and direction regarding program management and reporting.
+ I have not had education, training, or experience in performing this task.
+ I have had education or training in how to perform this task, but have not yet performed it on the job.
+ I have performed this task on the job. My work on this task was monitored closely by a supervisor or senior employee to ensure compliance with proper procedures.
+ I have performed this task as a regular part of a job. I have performed it independently and normally without review by a supervisor or senior employee.
+ I am considered an expert in performing this task. I have supervised performance of this task or am normally the person who is consulted by other workers to assist or train them in doing this task because of my expertise.
+13.
+Performing local health care system-wide reviews of internal controls over patient access and determine adequacy in preventing delays or scheduling issues.
+ I have not had education, training, or experience in performing this task.
+ I have had education or training in how to perform this task, but have not yet performed it on the job.
+ I have performed this task on the job. My work on this task was monitored closely by a supervisor or senior employee to ensure compliance with proper procedures.
+ I have performed this task as a regular part of a job. I have performed it independently and normally without review by a supervisor or senior employee.
+ I am considered an expert in performing this task. I have supervised performance of this task or am normally the person who is consulted by other workers to assist or train them in doing this task because of my expertise.
+14.
+Analyzing interrelated issues of effectiveness, efficiency and productivity of mission oriented programs to develop plans, goals and objectives.
+ I have not had education, training, or experience in performing this task.
+ I have had education or training in how to perform this task, but have not yet performed it on the job.
+ I have performed this task on the job. My work on this task was monitored closely by a supervisor or senior employee to ensure compliance with proper procedures.
+ I have performed this task as a regular part of a job. I have performed it independently and normally without review by a supervisor or senior employee.
+ I am considered an expert in performing this task. I have supervised performance of this task or am normally the person who is consulted by other workers to assist or train them in doing this task because of my expertise.
+15.
+Conducting qualitative/quantitative evaluation methods of program events, milestones and accomplishments to meet program goals and objectives.
+ I have not had education, training, or experience in performing this task.
+ I have had education or training in how to perform this task, but have not yet performed it on the job.
+ I have performed this task on the job. My work on this task was monitored closely by a supervisor or senior employee to ensure compliance with proper procedures.
+ I have performed this task as a regular part of a job. I have performed it independently and normally without review by a supervisor or senior employee.
+ I am considered an expert in performing this task. I have supervised performance of this task or am normally the person who is consulted by other workers to assist or train them in doing this task because of my expertise.
