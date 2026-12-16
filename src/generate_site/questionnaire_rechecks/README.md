@@ -59,6 +59,17 @@ of every currently-open posting:
   today's data. The workflow opens an "Open postings data warnings" issue for them, and
   the daily email shows them at the top.
 
+## New essay questions
+
+The flags above only find wording already known. `../new_questions.py` runs at the end of
+the daily refresh and looks for prompts that aren't in `../known_prompts.txt` (every prompt
+stored up to the day it was built) and either are asked by at least 3 departments in at
+least 10 open questionnaires, or use mostly the same words as a tracked question without
+matching it. Each is reported once: a row in `new_questions.csv` (created with the first
+one) and a line in that day's `last_run.json` warnings. It misses a new question asked by
+only one or two departments that doesn't resemble a tracked one, and any prompt without
+one of the script's cue phrases.
+
 ## Postings missing from the listing
 
 USAJobs search sometimes leaves out open postings for a day. On 2026-10-23 it left out

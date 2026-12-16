@@ -154,6 +154,7 @@ you expected one, look there.
 |---|---|---|
 | `run_questionnaire_pipeline.py` | daily (09:00) | Entry point: runs `extract_questionnaires.py`, then `generate_website_json.py`. (The workflow then runs the refresh and rebuilds the JSON once more with today's re-check.) |
 | `extract_questionnaires.py` | daily | Finds questionnaire links in the new postings (`questionnaire_links.csv`) and scrapes each questionnaire once into `raw_questionnaires/`. |
+| `new_questions.py` | daily, inside the refresh | Reports essay questions not seen before (`questionnaire_rechecks/README.md`, "New essay questions"). |
 | `questionnaire_utils.py` | daily | Shared fetching, text cleanup, and `questionnaire_links_for_posting`, the "how unlinked questionnaires get found" logic. |
 | `refresh_open_questionnaires.py` | daily | Re-fetches every open posting's questionnaire and finds its links from scratch; writes `questionnaire_rechecks/`. |
 | `recheck_blocked_portals.py` | daily | Reads portals that block scripts (jobs.faa.gov) through a real Chrome on a virtual display; called by the refresh with `--check-blocked-portals`. |

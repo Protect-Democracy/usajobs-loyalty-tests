@@ -310,6 +310,26 @@ def test_new_wording_matches_both_word_orders():
     assert not r.flags('formulate policy to support executive direction')['has_new_wording']
 
 
+def test_new_questions_reports_spreading_and_reworded_prompts_once():
+    import new_questions as n
+    import refresh_open_questionnaires as r
+    tracked = lambda s: any(r.flags(s).values())
+    spread = '1.\nHow would you support the national renewal agenda in this role?\n'
+    reworded = 'How would you help advance the Agency\'s policy priorities in this role?'
+    qs = [(f'u{i}', {f'Department {i % 3}'}, spread) for i in range(10)] + [('v', {'D'}, reworded)]
+    found = n.unfamiliar(qs, set(), tracked)
+    assert sorted(h['rule'] for h in found.values()) == ['rewording', 'spreading'], found
+    # Too few departments, already known, or already counted by the tracker: not reported.
+    assert not n.unfamiliar([(u, {'D'}, t) for u, _, t in qs[:10]], set(), tracked)
+    assert not n.unfamiliar(qs, set(found), tracked)
+    assert not n.unfamiliar([('w', {'D'}, n.TRACKED[0])], set(), tracked)
+    with tempfile.TemporaryDirectory() as d:
+        path = Path(d) / 'new_questions.csv'
+        first = n.report(found, path, '2026-01-01')
+        assert len(first) == 2 and n.report(found, path, '2026-01-01') == first
+        assert n.report(found, path, '2026-01-02') == []
+
+
 def test_possible_variants_flags_rewordings_with_full_question():
     import refresh_open_questionnaires as r
     exact_eo = ("3.\nHow would you help advance the President's Executive Orders and policy priorities in this role? "
@@ -983,6 +1003,7 @@ TESTS = [
     test_open_postings_mark_unlisted_and_oldest_check,
     test_run_warnings_for_a_day_like_2026_10_23,
     test_new_wording_matches_both_word_orders,
+    test_new_questions_reports_spreading_and_reworded_prompts_once,
     test_possible_variants_flags_rewordings_with_full_question,
     test_verified_usastaffing_link_counts_only_for_its_own_posting,
     test_announcement_only_match_dropped_when_posting_has_its_own_questionnaire,
