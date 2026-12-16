@@ -97,7 +97,9 @@ LOYALTY_Q = re.compile(
     r"How would you help advance the President(?:'|’)s Executive Orders and policy priorities in this role",
     re.IGNORECASE,
 )
-NEW_WORDING = re.compile(r"professionally and efficiently implement executive direction", re.IGNORECASE)
+# Some agencies reorder it: "implement executive direction professionally and efficiently".
+NEW_WORDING = re.compile(r"professionally\s+and\s+efficiently\s+implement\s+executive\s+direction"
+                         r"|implement\s+executive\s+direction\s+professionally\s+and\s+efficiently", re.IGNORECASE)
 # OPM's template: "This position supports [agency]'s mission and current priorities, including
 # [1-3 priorities]. Describe how your skills and experience would help the agency advance those
 # priorities in this role." Match the fixed parts, since the brackets get filled in per agency.
