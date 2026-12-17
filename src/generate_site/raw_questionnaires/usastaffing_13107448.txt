@@ -1,0 +1,175 @@
+Position Title
+Senior IT Specialist
+Agency
+Federal Energy Regulatory Commission
+Announcement Number
+FERC-OEIS-SP-27-13107448
+Open Period
+Dec 17, 2026 to Dec 31, 2026
+Eligibilities
+1.
+Do you claim Veterans’ Preference?
+ No, I do not claim Veterans' Preference
+ 0-point Sole Survivorship Preference (SSP)
+ 5-point preference based on active duty in the U.S. Armed Forces (TP)
+ 10-point preference for non-compensable disability or Purple Heart (XP)
+ 10-point preference based on a compensable service connected disability of at least 10% but less than 30% (CP)
+ 10 point preference based on widow/widower or parent of a deceased veteran, or spouse or parent of a disabled veteran (XP)
+ 10-point preference based on a compensable service connected disability of 30% or more (CPS)
+Preferences
+1.
+Select the option that best reflects how you first learned about this vacancy.
+ A job search platform (not USAJobs)
+ Referral from a FERC employee
+ University or Professional Career Fair
+ FERC Careers on Social Media (LinkedIn, X, Facebook and/or Instagram)
+ FERC Website (www.FERC.gov)
+ Email from a FERC Recruiter
+ USAJOBS Search
+ Other
+2.
+Based on your selection above, please provide additional information (which website, name of the FERC employee, which career fair, which social media page, etc).
+3.
+I understand submission of supporting documentation, e.g., transcripts, DD 214, CTAP/ICTAP documentation, may be required for this position. I also understand that my application will not be considered if the required supporting documentation is not submitted or is not submitted in accordance with the time frames indicated in the announcement.
+ Yes
+ No
+4.
+Are you currently an employee of the Federal Energy Regulatory Commission (FERC)?
+ Yes
+ No
+5.
+In the last five years, based on the closing date of this announcement, have you been or are you currently an employee in the Executive Branch serving on a political, Schedule C, or Non-career SES Appointment? If yes, and you are selected through this announcement, you may be required to obtain approval by the Office of Personnel Management (OPM) prior to beginning employment.
+ Yes
+ No
+6.
+Does the Federal Energy Regulatory Commission employ any member of your family? Family is defined as: father, mother, son, daughter, brother, sister, uncle, aunt, first cousin, nephew, niece, husband, wife, father-in-law, mother-in-law, son-in-law, daughter-in-law, brother-in-law, sister-in-law, stepfather, stepmother, stepson, stepdaughter, stepbrother, stepsister, half brother, or half sister.
+ Yes
+ No
+7.
+Please provide the name, relationship, organization in which employed, and location if known.
+8.
+Are you a retiree receiving a civilian Federal annuity? (Note: If you are an annuitant, your salary or annuity may be reduced upon employment.)
+ Yes
+ No
+9.
+Have you accepted a buyout from a Federal agency within the past 5 years?
+ Yes
+ No
+SP Spec Exp Statement
+1.
+I have significant experience developing recommendations identifying, communicating, and mitigating potential cyber and physical security threats and vulnerabilities to energy infrastructure. And I have significant experience providing assistance, expertise and advice to federal agencies, government authorities, or jurisdictional utilities, identifying, communicating, and mitigating cybersecurity threats and vulnerabilities to critical infrastructure.
+ Yes
+ No
+OIES SP Assessment
+1.
+A newly identified cybersecurity vulnerability affects operational technology systems used by multiple energy infrastructure entities. Although the vulnerability has not been widely exploited, its potential consequences could affect the reliability of energy delivery. What would be the most appropriate approach?
+ Notify affected entities of the vulnerability and recommend that they evaluate their systems and implement security measures.
+ Monitor the vulnerability for additional information or evidence of exploitation before determining whether further action is necessary.
+ Conduct an assessment of risk, attack scenarios, operational consequences, and best practice mitigation options, then prioritize recommendations based on agency and administration objectives to senior leadership.
+ Review available threat intelligence and technical information, consult selected industry stakeholders, and develop recommendations based on the most likely exploitation scenarios.
+ None of the above.
+2.
+A cybersecurity assessment identifies significant vulnerabilities affecting several energy infrastructure entities. The entities have different levels of technical capability and available resources. How should you develop mitigation recommendations?
+ Recommend that each affected entity independently evaluate its exposure and determine which mitigation measures are appropriate.
+ Prioritize vulnerabilities by consequences, exposure, and operational criticality, and provide practical mitigation options to senior leadership specifically suited to each entity.
+ Recommend adoption of the most comprehensive available cybersecurity controls regardless of implementation complexity or operational impact.
+ Recommend that all affected entities implement the same cybersecurity controls within a common timeframe to promote consistency across the industry.
+ None of the above.
+3.
+An emerging cyber threat presents a potential risk to energy infrastructure, but available information is incomplete and there is no established precedent for addressing the issue. What would you do?
+ Request additional information from industry stakeholders before developing recommendations.
+ Analyze available intelligence, attack scenarios, and consequences; identify information gaps; consult experts; and recommend actions, including best practice mitigations to senior leadership to help address the uncertainty.
+ Defer making recommendations until the threat is better understood and sufficient technical evidence is available.
+ Rely primarily on established cybersecurity practices and previously implemented mitigation strategies to develop an initial recommendation.
+ None of the above.
+4.
+Your leadership requests recommendations regarding a cybersecurity issue that could affect multiple sectors of the energy industry. The issue involves technical, operational, and regulatory considerations. What approach would best support an informed Commission decision?
+ Summarize the available technical information and provide several potential options for leadership to evaluate independently.
+ Forward the technical findings to leadership and recommend that the issue be referred to the appropriate technical organization for further evaluation.
+ Prepare a technical assessment outlining the vulnerability and recommended cybersecurity controls, with limited discussion of regulatory and operational considerations.
+ Analyze the threat, impacts, affected infrastructure, authorities, mitigation alternatives, and risks, then present supported, actionable recommendations and options to senior leadership for consideration.
+ None of the above.
+5.
+An energy infrastructure operator proposes implementing a cybersecurity solution designed for traditional IT networks within an operational technology environment. What is the most appropriate response?
+ Recommend that the operator consult its IT security personnel to determine whether the solution can be adapted for the OT environment.
+ Evaluate the solution against OT compatibility, safety, reliability, architecture, operational needs, and best practices and then recommend safeguards or alternatives to senior leadership.
+ Recommend adopting the solution because standardized IT security controls generally provide stronger protection than specialized OT practices.
+ Review the proposed solution against recognized cybersecurity standards and recommend implementation if it meets applicable security requirements.
+ None of the above.
+6.
+During a technical review, you discover that an energy infrastructure system has significant cybersecurity weaknesses, but implementing certain security controls could disrupt essential operational functions. How should you proceed?
+ Recommend immediate implementation of the security controls because cybersecurity protection should take priority over operational considerations.
+ Recommend that the operator delay implementation until the operational risks associated with the controls can be fully evaluated.
+ Balance cyber risk with operational and reliability needs, using compensating controls or alternatives that protect essential functions while addressing the immediate cybersecurity threats.
+ Recommend implementing the security controls in phases to minimize operational disruption while improving the system’s overall security posture.
+ None of the above.
+7.
+A new technology is being introduced into energy infrastructure systems. Its potential benefits are significant, but the technology creates cybersecurity concerns that have not been fully evaluated. What would be the most appropriate approach?
+ Review available industry guidance and recognized cybersecurity standards to determine whether the technology meets established security expectations.
+ Recommend postponing consideration of the technology until established cybersecurity standards specifically address its use.
+ Assess the technology’s architecture, dependencies, threats, vulnerabilities, and operational effects, consult experts, plan risk controls and develop recommendations to test the new technology without compromising essential cybersecurity protections.
+ Recommend that the technology be implemented initially in a limited environment while additional cybersecurity information is collected.
+ None of the above.
+8.
+Leadership asks you to explain the cybersecurity implications of a complex technical issue involving both IT and OT systems. The audience includes senior officials who do not have extensive technical backgrounds. What is the most effective approach?
+ Present a detailed technical explanation supported by industry standards and cybersecurity terminology to ensure the audience receives complete information.
+ Focus primarily on technical details and vulnerabilities because leadership needs to understand the underlying cybersecurity mechanisms before making decisions.
+ Eliminate unnecessary technical information including jargon and acronyms but fully explain the issue through operational consequences, infrastructure risks, mitigation options, and the decision implications of each option ensuring they meet legal and regulatory requirements.
+ Provide a brief summary of the issue and recommend that leadership consult technical personnel for additional information.
+ None of the above.
+9.
+You are representing your organization during an inter-organizational working group addressing a cybersecurity threat to energy infrastructure. Participating organizations have different authorities, priorities, and proposed approaches. How should you proceed?
+ Present my organization’s position and technical recommendations, then allow each organization to determine its own course of action.
+ Define shared objectives and responsibilities, clarify your agency’s organizational authorities and programs, and collaborate on coordinated recommendations that preserve each participating agency’s authority to help develop a collaborative approach.
+ Limit my organization’s participation to matters directly within its jurisdiction and avoid involvement in broader inter-organizational discussions.
+ Support the approach favored by the majority of participating organizations to facilitate a unified response.
+ None of the above.
+10.
+An industry stakeholder strongly disagrees with a cybersecurity recommendation developed by your organization. The stakeholder believes the recommendation would impose significant operational and financial burdens. What is the most appropriate response?
+ Reiterate your organization’s position and emphasize the importance of following the recommendations.
+ Acknowledge the stakeholder’s concerns and request that the organization submit its objections and supporting information through the appropriate channels.
+ Explain the technical basis for your organization’s recommendation and provide supporting cybersecurity guidance and industry references.
+ Explore the stakeholder’s concerns, assess the supporting information, explain the rationale, and consider and develop alternatives that address the stakeholder’s objections while meeting the security objective.
+ None of the above.
+11.
+You receive information from an industry representative concerning a potential cybersecurity threat. The information may be sensitive and could be relevant to several federal agencies. What would be the most appropriate course of action?
+ Distribute the information to relevant government and industry contacts to ensure that all potentially affected parties are aware of the threat.
+ Retain the information for internal review and request additional details from the industry representative before considering external coordination.
+ Assess relevance and sensitivity, follow government handling rules, validate the threat information as appropriate, and coordinate with authorized federal partners to consider and address the potential threat.
+ Share the information with established interagency contacts who routinely coordinate cybersecurity matters, while limiting distribution to relevant personnel.
+ None of the above.
+12.
+You are asked to represent your organization at a technical industry conference where participants are discussing cybersecurity challenges that could affect energy infrastructure. What approach would best support your organization's mission?
+ Attend the conference, participate in relevant discussions, and report significant developments and industry concerns to your leadership.
+ Communicate your agency’s policy interests, hear industry concerns, identify emerging challenges, exchange appropriate information, develop potential options for senior leadership, and pursue collaboration as appropriate.
+ Focus on delivering your organization’s prepared presentation and avoid substantive discussion of issues that could involve competing industry or regulatory interests.
+ Present your organization’s cybersecurity priorities and explain the technical recommendations your leadership supports.
+ None of the above.
+13.
+You are assigned to lead an initiative to improve coordination among federal agencies and industry stakeholders on energy infrastructure cybersecurity. There is no established framework for accomplishing this objective. What would be the most effective approach?
+ Review existing federal programs and identify opportunities to participate in initiatives already established by other agencies.
+ Request that leadership identify the participating organizations and establish the overall direction before developing an implementation plan.
+ Set objectives aligned with agency and administration priorities and goals, map stakeholders and relevant authorities, assess existing mechanisms, create an implementation strategy, develop options for senior leadership consideration, implement the approved program and measure results.
+ Convene representatives from relevant organizations to identify shared priorities and develop an initial set of collaborative activities.
+ None of the above.
+14.
+You are leading an interdisciplinary team with members who have different technical backgrounds and competing priorities. The assignment involves several complex deliverables and a demanding timeline. How should you manage the effort?
+ Assign the most complex tasks to the individuals with the greatest technical experience and allow other team members to support their efforts as needed.
+ Identify the participants’ background and goals, set objectives, timelines, deliverables, roles, priorities, and milestones; use team expertise; monitor progress; resolve constraints; and adjust as needed.
+ Focus on completing your own assigned responsibilities and allow team members to manage their individual contributions independently.
+ Divide the assignment according to individual areas of technical expertise and establish periodic meetings to review progress.
+ None of the above.
+15.
+Leadership asks you to identify opportunities to improve the organization's ability to assess and respond to cybersecurity threats affecting energy infrastructure. Resources are limited, and several initiatives are competing for attention. What would be the most appropriate approach?
+ Compile a list of proposed improvements and present the options to leadership for prioritization.
+ Recommend maintaining existing programs until additional resources become available to support new initiatives.
+ Identify the initiatives most likely to improve cybersecurity capabilities and recommend those with the greatest potential technical benefit.
+ Assess capabilities, gaps, and emerging needs; compare initiatives by impact and feasibility; and prioritize them by mission and resources, and present options to senior leadership.
+ None of the above.
+16.
+An existing organization cybersecurity initiative is no longer adequately addressing emerging risks to energy infrastructure. You are asked to recommend improvements. What would be the most effective approach?
+ Consult participating stakeholders to identify areas of concern and recommend adjustments to the initiative’s current activities.
+ Continue the existing initiative while monitoring developments to determine whether more substantial changes are necessary.
+ Review objectives, results, feedback from stakeholders, and changing threats; identify deficiencies; and propose measurable improvements, implementation steps, and accountability.
+ Update the initiative’s priorities to reflect current cybersecurity threats and emerging industry concerns.
+ None of the above.
