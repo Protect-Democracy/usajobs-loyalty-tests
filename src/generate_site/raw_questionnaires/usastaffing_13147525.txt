@@ -1,0 +1,115 @@
+Position Title
+ELECTRONIC INTEGRATED SYSTEMS MECHANIC (TITLE 32)
+Agency
+Army National Guard Units
+Announcement Number
+MO-13147525-AR-26-285
+Open Period
+Dec 16, 2026 to Jan 08, 2027
+Preferences
+1.
+Choose one answer which best describes the category you fall into:
+ Permanent Title 32 National Guard employee currently working for the TASMG AVCRAD Shop in Springfield, Missouri.
+ Indefinite Title 32 National Guard employee currently working for the TASMG AVCRAD Shop in Springfield, Missouri.
+ None of the above.
+2610-12-D0872P01-MONG
+.
+Respond to all the questions below. For each question, choose the response below that best describes your experience and/or training. Mark only one response for each question. Please note that your answers will be verified against the information you provide in your resume or application and information your references provide.
+1.
+Do you possess general experience or training which demonstrates your knowledge of electronic theories and practices to identify, isolate and repair malfunctions in one or more complex integrated systems where knowledge of the entire system is necessary to interpret error data and trace back through a number of units of the system to locate deficiencies? Thorough knowledge of principles of digital and analog circuits, electro-mechanical devices, solid state devices, digital techniques, synchro/servo operation and integrated circuit theory; and ability to interpret and trace schematics, logic and wiring diagrams and use a wide variety of test, measurement, and diagnostic equipment (TMDE).
+ Yes.
+ No.
+2.
+Do you possess specialized experience in utilizing principles, basic functions and application of theory of electronics to one or more complex integrated systems; experience which required you to solve varied arithmetic problems, including computation of unstated values on drawings, requiring trigonometry and algebra; experience which required you to understand effects of malfunctions throughout interrelated units; diagnosing and determining needed repairs for malfunctions in electronic systems where knowledge of the entire system is necessary to interpret error data and trace back through a number of units of the system to locate deficiencies; and interpreting and applying drawings, schematics and diagrams for integrated electronic systems?
+ Yes.
+ No.
+.
+For each technical area below, select the response that most accurately describes your current level of experience and demonstrated capability.
+3.
+Perform operational checks, inspections, tests and troubleshooting on electronic integrated systems composed of a number of sensor subsystems.
+ I have no knowledge or demonstrated capability in this technical area.
+ I can demonstrate an understanding of the fundamental concepts involved in this technical area. I will require formal training and close supervision to perform this work.
+ I can demonstrate an understanding of some advanced concepts within this technical area and am capable of working on most projects in this technical area with moderate assistance. I am able to perform this work with minimal supervision.
+ I can demonstrate an understanding of many advanced concepts within this technical area and am capable of mentoring others on some projects in this technical area. I am able to perform this work without supervision except in the most complex situations.
+ I can demonstrate an understanding of most advanced concepts within this technical area. I am considered an expert in the field and am frequently consulted by others about this technical area. I am responsible for mentoring and training others in this technical area.
+4.
+Complete operational checks, inspections, tests and troubleshooting of Line Replaceable Units (LRU).
+ I have no knowledge or demonstrated capability in this technical area.
+ I can demonstrate an understanding of the fundamental concepts involved in this technical area. I will require formal training and close supervision to perform this work.
+ I can demonstrate an understanding of some advanced concepts within this technical area and am capable of working on most projects in this technical area with moderate assistance. I am able to perform this work with minimal supervision.
+ I can demonstrate an understanding of many advanced concepts within this technical area and am capable of mentoring others on some projects in this technical area. I am able to perform this work without supervision except in the most complex situations.
+ I can demonstrate an understanding of most advanced concepts within this technical area. I am considered an expert in the field and am frequently consulted by others about this technical area. I am responsible for mentoring and training others in this technical area.
+5.
+Isolate unusual malfunctions using technical manuals, schematics, and wiring diagrams, tools and test equipment including automatic test equipment.
+ I have no knowledge or demonstrated capability in this technical area.
+ I can demonstrate an understanding of the fundamental concepts involved in this technical area. I will require formal training and close supervision to perform this work.
+ I can demonstrate an understanding of some advanced concepts within this technical area and am capable of working on most projects in this technical area with moderate assistance. I am able to perform this work with minimal supervision.
+ I can demonstrate an understanding of many advanced concepts within this technical area and am capable of mentoring others on some projects in this technical area. I am able to perform this work without supervision except in the most complex situations.
+ I can demonstrate an understanding of most advanced concepts within this technical area. I am considered an expert in the field and am frequently consulted by others about this technical area. I am responsible for mentoring and training others in this technical area.
+6.
+Solve problems by analyzing installation, circuitry, and operating characteristics of the systems.
+ I have no knowledge or demonstrated capability in this technical area.
+ I can demonstrate an understanding of the fundamental concepts involved in this technical area. I will require formal training and close supervision to perform this work.
+ I can demonstrate an understanding of some advanced concepts within this technical area and am capable of working on most projects in this technical area with moderate assistance. I am able to perform this work with minimal supervision.
+ I can demonstrate an understanding of many advanced concepts within this technical area and am capable of mentoring others on some projects in this technical area. I am able to perform this work without supervision except in the most complex situations.
+ I can demonstrate an understanding of most advanced concepts within this technical area. I am considered an expert in the field and am frequently consulted by others about this technical area. I am responsible for mentoring and training others in this technical area.
+7.
+Adjust and align sensors, transmitters, amplifiers, power supplies, display devices, controls, actuators, servos, computers, and other related components.
+ I have no knowledge or demonstrated capability in this technical area.
+ I can demonstrate an understanding of the fundamental concepts involved in this technical area. I will require formal training and close supervision to perform this work.
+ I can demonstrate an understanding of some advanced concepts within this technical area and am capable of working on most projects in this technical area with moderate assistance. I am able to perform this work with minimal supervision.
+ I can demonstrate an understanding of many advanced concepts within this technical area and am capable of mentoring others on some projects in this technical area. I am able to perform this work without supervision except in the most complex situations.
+ I can demonstrate an understanding of most advanced concepts within this technical area. I am considered an expert in the field and am frequently consulted by others about this technical area. I am responsible for mentoring and training others in this technical area.
+8.
+Complete bench check, testing, repair, inspection, modification, programming, reprogramming, mating, adjusting, alignment, and analyzing of LRUs and shop replaceable units.
+ I have no knowledge or demonstrated capability in this technical area.
+ I can demonstrate an understanding of the fundamental concepts involved in this technical area. I will require formal training and close supervision to perform this work.
+ I can demonstrate an understanding of some advanced concepts within this technical area and am capable of working on most projects in this technical area with moderate assistance. I am able to perform this work with minimal supervision.
+ I can demonstrate an understanding of many advanced concepts within this technical area and am capable of mentoring others on some projects in this technical area. I am able to perform this work without supervision except in the most complex situations.
+ I can demonstrate an understanding of most advanced concepts within this technical area. I am considered an expert in the field and am frequently consulted by others about this technical area. I am responsible for mentoring and training others in this technical area.
+9.
+Test and troubleshoot solid state electronic assemblies and subassemblies.
+ I have no knowledge or demonstrated capability in this technical area.
+ I can demonstrate an understanding of the fundamental concepts involved in this technical area. I will require formal training and close supervision to perform this work.
+ I can demonstrate an understanding of some advanced concepts within this technical area and am capable of working on most projects in this technical area with moderate assistance. I am able to perform this work with minimal supervision.
+ I can demonstrate an understanding of many advanced concepts within this technical area and am capable of mentoring others on some projects in this technical area. I am able to perform this work without supervision except in the most complex situations.
+ I can demonstrate an understanding of most advanced concepts within this technical area. I am considered an expert in the field and am frequently consulted by others about this technical area. I am responsible for mentoring and training others in this technical area.
+10.
+Ensure and certify operational integrity of various night vision systems, and electro-optical components.
+ I have no knowledge or demonstrated capability in this technical area.
+ I can demonstrate an understanding of the fundamental concepts involved in this technical area. I will require formal training and close supervision to perform this work.
+ I can demonstrate an understanding of some advanced concepts within this technical area and am capable of working on most projects in this technical area with moderate assistance. I am able to perform this work with minimal supervision.
+ I can demonstrate an understanding of many advanced concepts within this technical area and am capable of mentoring others on some projects in this technical area. I am able to perform this work without supervision except in the most complex situations.
+ I can demonstrate an understanding of most advanced concepts within this technical area. I am considered an expert in the field and am frequently consulted by others about this technical area. I am responsible for mentoring and training others in this technical area.
+11.
+Conduct debriefing of aircrews to determine the nature of system malfunctions, then documents all maintenance performed and records information related to the system, LRU's, or shop repairable units on both aircraft and historical records.
+ I have no knowledge or demonstrated capability in this technical area.
+ I can demonstrate an understanding of the fundamental concepts involved in this technical area. I will require formal training and close supervision to perform this work.
+ I can demonstrate an understanding of some advanced concepts within this technical area and am capable of working on most projects in this technical area with moderate assistance. I am able to perform this work with minimal supervision.
+ I can demonstrate an understanding of many advanced concepts within this technical area and am capable of mentoring others on some projects in this technical area. I am able to perform this work without supervision except in the most complex situations.
+ I can demonstrate an understanding of most advanced concepts within this technical area. I am considered an expert in the field and am frequently consulted by others about this technical area. I am responsible for mentoring and training others in this technical area.
+12.
+Recommend methods to improve equipment performance, technical data, and maintenance procedures by reporting hardware and software malfunctions, initiates material deficiency reports both on equipment and in technical data and assists in design changes as necessary.
+ I have no knowledge or demonstrated capability in this technical area.
+ I can demonstrate an understanding of the fundamental concepts involved in this technical area. I will require formal training and close supervision to perform this work.
+ I can demonstrate an understanding of some advanced concepts within this technical area and am capable of working on most projects in this technical area with moderate assistance. I am able to perform this work with minimal supervision.
+ I can demonstrate an understanding of many advanced concepts within this technical area and am capable of mentoring others on some projects in this technical area. I am able to perform this work without supervision except in the most complex situations.
+ I can demonstrate an understanding of most advanced concepts within this technical area. I am considered an expert in the field and am frequently consulted by others about this technical area. I am responsible for mentoring and training others in this technical area.
+13.
+Guide lower-level mechanics in the performance of duties.
+ I have no knowledge or demonstrated capability in this technical area.
+ I can demonstrate an understanding of the fundamental concepts involved in this technical area. I will require formal training and close supervision to perform this work.
+ I can demonstrate an understanding of some advanced concepts within this technical area and am capable of working on most projects in this technical area with moderate assistance. I am able to perform this work with minimal supervision.
+ I can demonstrate an understanding of many advanced concepts within this technical area and am capable of mentoring others on some projects in this technical area. I am able to perform this work without supervision except in the most complex situations.
+ I can demonstrate an understanding of most advanced concepts within this technical area. I am considered an expert in the field and am frequently consulted by others about this technical area. I am responsible for mentoring and training others in this technical area.
+14.
+Conduct on-the-job training on assigned systems and related support equipment and tasks to include classroom instruction as necessary.
+ I have no knowledge or demonstrated capability in this technical area.
+ I can demonstrate an understanding of the fundamental concepts involved in this technical area. I will require formal training and close supervision to perform this work.
+ I can demonstrate an understanding of some advanced concepts within this technical area and am capable of working on most projects in this technical area with moderate assistance. I am able to perform this work with minimal supervision.
+ I can demonstrate an understanding of many advanced concepts within this technical area and am capable of mentoring others on some projects in this technical area. I am able to perform this work without supervision except in the most complex situations.
+ I can demonstrate an understanding of most advanced concepts within this technical area. I am considered an expert in the field and am frequently consulted by others about this technical area. I am responsible for mentoring and training others in this technical area.
+15.
+Do you certify that all of your responses to this questionnaire are true and accurate; and do you accept that if your supporting documentation does not support one or more of your responses to the questionnaire that your application may be rated lower or you may be removed from further consideration?
+ Yes.
+ No.
