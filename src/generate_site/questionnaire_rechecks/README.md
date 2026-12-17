@@ -27,7 +27,8 @@ of every currently-open posting:
 - `current_status.csv`: one row per questionnaire of a currently-open posting, with its
   current flags: `has_loyalty_q` (the old wording), `has_new_wording`, and
   `has_question_5` (OPM's "This position supports [agency]'s mission and current
-  priorities..." question). The file is rewritten each run, but a row only changes when
+  priorities..." question, or the EEOC's "How would you help advance the Agency's policy
+  priorities in this role?", counted since 2026-12-17). The file is rewritten each run, but a row only changes when
   that questionnaire's text or fetch result changes, so the git history shows real
   changes only.
   - `fetch_status` is `ok`, `failed` (flags carried over from the last known text),

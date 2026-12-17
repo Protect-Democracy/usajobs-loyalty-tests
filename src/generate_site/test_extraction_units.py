@@ -315,7 +315,7 @@ def test_new_questions_reports_spreading_and_reworded_prompts_once():
     import refresh_open_questionnaires as r
     tracked = lambda s: any(r.flags(s).values())
     spread = '1.\nHow would you support the national renewal agenda in this role?\n'
-    reworded = 'How would you help advance the Agency\'s policy priorities in this role?'
+    reworded = 'How would you help advance the Secretary\'s policy priorities in this role?'
     qs = [(f'u{i}', {f'Department {i % 3}'}, spread) for i in range(10)] + [('v', {'D'}, reworded)]
     found = n.unfamiliar(qs, set(), tracked)
     assert sorted(h['rule'] for h in found.values()) == ['rewording', 'spreading'], found
@@ -328,6 +328,20 @@ def test_new_questions_reports_spreading_and_reworded_prompts_once():
         first = n.report(found, path, '2026-01-01')
         assert len(first) == 2 and n.report(found, path, '2026-01-01') == first
         assert n.report(found, path, '2026-01-02') == []
+
+
+def test_eeoc_wording_counts_as_question_5():
+    # usastaffing_13134995.txt, EEOC, open 2026-12-16.
+    import refresh_open_questionnaires as r
+    eeoc = ("How would you help advance the Agency's policy priorities in this role? Identify one or two relevant "
+            "policy initiatives that are significant to you and explain how you would help implement them if "
+            "[promoted to/hired for] this role.")
+    for text in (eeoc, eeoc.replace("'", '\u2019'), eeoc.replace("'", '&rsquo;')):
+        assert r.flags(text) == {'has_loyalty_q': False, 'has_new_wording': False, 'has_question_5': True}, text
+        assert r.possible_variants(text) == '', text
+    # A second, uncounted rewording in the same questionnaire is still reported.
+    other = "How will you support the Administration's priorities?"
+    assert r.possible_variants(eeoc + '\n' + other) == 'Executive Orders question: ' + other
 
 
 def test_possible_variants_flags_rewordings_with_full_question():

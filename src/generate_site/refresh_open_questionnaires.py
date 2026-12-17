@@ -104,7 +104,11 @@ NEW_WORDING = re.compile(r"professionally\s+and\s+efficiently\s+implement\s+exec
 # OPM's template: "This position supports [agency]'s mission and current priorities, including
 # [1-3 priorities]. Describe how your skills and experience would help the agency advance those
 # priorities in this role." Match the fixed parts, since the brackets get filled in per agency.
-QUESTION_5 = re.compile(r"mission and current priorities|help the agency advance those priorities", re.IGNORECASE)
+# The EEOC asks its own version: "How would you help advance the Agency's policy priorities in this
+# role? Identify one or two relevant policy initiatives..." (29 questionnaires, July-December 2026,
+# all EEOC). It is the old question without the President or Executive Orders, so it counts here.
+QUESTION_5 = re.compile(r"mission and current priorities|help the agency advance those priorities"
+                        r"|advance\s+the\s+Agency(?:'|’)s\s+policy\s+priorities", re.IGNORECASE)
 
 # Looser phrases for each tracked question. A questionnaire that hits one of these but not
 # the exact wording above may use a reworded version, so its full question text is saved as
@@ -148,7 +152,10 @@ def possible_variants(text):
     for label, exact, loose in VARIANT_PHRASES:
         if exact.search(text):
             continue
-        m = loose.search(text)
+        # A question another tracked pattern already counts isn't a variant of this one.
+        counted = [c.span() for _, other, _ in VARIANT_PHRASES if other is not exact for c in other.finditer(text)]
+        m = next((m for m in loose.finditer(text)
+                  if not any(m.start() < end and start < m.end() for start, end in counted)), None)
         if not m:
             continue
         # The whole question: its line if the text has one question per line, otherwise
