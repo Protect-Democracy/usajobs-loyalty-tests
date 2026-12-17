@@ -40,6 +40,7 @@ from pathlib import Path
 import pandas as pd
 from playwright.sync_api import sync_playwright
 
+import questionnaire_store
 from questionnaire_utils import STRUCK_MARKER, extract_questionnaire_id, get_questionnaire_filename
 from refresh_open_questionnaires import flags, latest_stored_copy
 
@@ -100,16 +101,15 @@ def recheck(urls, out_dir, cdp_url=None):
             if text is not None:
                 row.update({k: str(v) for k, v in flags(text).items()})
                 latest = latest_stored_copy(url, out_dir)
-                if latest is not None and latest.read_text(encoding='utf-8', errors='ignore') == text:
+                if latest is not None and questionnaire_store.read_text(latest) == text:
                     row['text_file'] = str(latest)
                 else:
                     text_file = out_dir / today / get_questionnaire_filename(url)
-                    if text_file.exists():
+                    if questionnaire_store.exists(text_file):
                         # Never overwrite a copy saved earlier the same day.
                         row['status'] = 'already_saved_today_with_different_text'
                     else:
-                        text_file.parent.mkdir(exist_ok=True)
-                        text_file.write_text(text, encoding='utf-8')
+                        questionnaire_store.write_text(text_file, text)
                         row.update({'text_file': str(text_file), 'saved_new_copy': True})
             rows.append(row)
             print(f"  {url}: {row['status']} loyalty_q={row.get('has_loyalty_q', '')}", flush=True)

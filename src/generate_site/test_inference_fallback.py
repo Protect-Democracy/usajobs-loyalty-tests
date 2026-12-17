@@ -19,7 +19,7 @@ from extract_questionnaires import (
     extract_questionnaire_links_from_job,
     scrape_questionnaire,
 )
-from questionnaire_utils import get_questionnaire_filepath
+from questionnaire_utils import questionnaire_exists
 
 AUSA_CONTROL_NUMBER = 852814700
 AUSA_EXPECTED_URL = 'https://apply.usastaffing.gov/ViewQuestionnaire/12855055'
@@ -99,7 +99,7 @@ def main():
     already_on_disk = 0
     genuinely_new = []
     for rec in inferred_records:
-        if get_questionnaire_filepath(rec['url']).exists():
+        if questionnaire_exists(rec['url']):
             already_on_disk += 1
         else:
             genuinely_new.append(rec)

@@ -73,6 +73,7 @@ import pandas as pd
 
 HERE = Path(__file__).resolve().parent
 sys.path.insert(0, str(HERE))
+import questionnaire_store  # noqa: E402
 from refresh_snapshot import API_PREFIX, Http, _order, describe_diff, normalized  # noqa: E402
 
 DEFAULT_ROOT = Path.home() / '.cache' / 'loyalty-extract-snapshots'
@@ -128,8 +129,8 @@ def build_inputs(snap):
     n_texts = 0
     for url in seed_rows['questionnaire_url']:
         src = HERE / 'raw_questionnaires' / _filename(url)
-        if src.exists() and n_texts < 10 * SCALE:
-            shutil.copy2(src, start / 'raw_questionnaires' / src.name)
+        if n_texts < 10 * SCALE and questionnaire_store.exists(src):
+            (start / 'raw_questionnaires' / src.name).write_bytes(questionnaire_store.read_bytes(src))
             n_texts += 1
     return len(sample), len(seed_rows), n_texts
 

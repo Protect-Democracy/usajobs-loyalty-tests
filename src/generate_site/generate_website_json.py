@@ -11,8 +11,9 @@ import re
 from datetime import datetime
 from questionnaire_utils import (
     transform_monster_url, extract_questionnaire_id, get_questionnaire_filename,
-    RAW_QUESTIONNAIRES_DIR, QUESTIONNAIRE_LINKS_CSV
+    RAW_TEXTS, QUESTIONNAIRE_LINKS_CSV
 )
+import questionnaire_store
 
 # Define paths
 BASE_DIR = Path('../..')
@@ -70,7 +71,7 @@ def calculate_eo_stats(all_jobs_df, scraped_df, group_column, top_n=None, column
     
     return stats.sort_values('Total Jobs', ascending=False).reset_index(drop=True)
 
-def check_executive_order_mentions(questionnaire_dir=RAW_QUESTIONNAIRES_DIR):
+def check_executive_order_mentions(questionnaire_dir=RAW_TEXTS):
     """Check which questionnaires mention the specific executive order question"""
     mentions = {}
     # Straight or curly apostrophe; Monster pages can also spell it as an HTML entity
@@ -81,16 +82,13 @@ def check_executive_order_mentions(questionnaire_dir=RAW_QUESTIONNAIRES_DIR):
         print(f"Warning: {questionnaire_dir} does not exist")
         return mentions
     
-    txt_files = list(questionnaire_dir.glob('*.txt'))
-    print(f"Found {len(txt_files):,} scraped questionnaire files")
+    print(f"Found {len(questionnaire_store.names(questionnaire_dir)):,} scraped questionnaires")
     
     # An unreadable file stops the build: skipping it would count that posting as
     # not having the question.
-    for txt_file in txt_files:
-        with open(txt_file, 'r', encoding='utf-8') as f:
-            content = f.read()
+    for name, content in questionnaire_store.texts(questionnaire_dir):
         if pattern.search(html.unescape(content)):
-            file_id = txt_file.stem.split('_')[1]
+            file_id = Path(name).stem.split('_')[1]
             mentions[file_id] = 1
     
     return mentions
@@ -358,8 +356,8 @@ def main():
     
     # Get all scraped IDs
     scraped_ids = set()
-    for txt_file in RAW_QUESTIONNAIRES_DIR.glob('*.txt'):
-        file_id = txt_file.stem.split('_')[1]
+    for name in questionnaire_store.names(RAW_TEXTS):
+        file_id = Path(name).stem.split('_')[1]
         scraped_ids.add(file_id)
     
     # Whether each posting asked the question when first scraped, over all the links

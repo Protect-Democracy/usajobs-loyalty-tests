@@ -78,12 +78,13 @@ import requests
 sys.path.insert(0, str(Path(__file__).resolve().parent.parent))
 from job_fields import load_questionnaire_links  # noqa: E402
 import new_questions
+import questionnaire_store  # noqa: E402
 from questionnaire_utils import (  # noqa: E402
     STRUCK_MARKER,
     remove_struck_through,
     questionnaire_links_for_posting,
     BROWSER_HEADERS,
-    RAW_QUESTIONNAIRES_DIR,
+    RAW_TEXTS,
     fetch_usastaffing_questionnaire_json,
     get_questionnaire_filename,
     is_blocked_portal,
@@ -703,11 +704,11 @@ def drop_superseded_announcement_matches(by_url, inferred_pairs, owners):
 def latest_stored_copy(url, out_dir):
     """Path of the most recent stored text for this questionnaire: a dated re-check, else raw_questionnaires."""
     name = get_questionnaire_filename(url)
-    for day_dir in sorted((d for d in out_dir.iterdir() if d.is_dir()), reverse=True):
-        if (day_dir / name).exists():
-            return day_dir / name
-    raw = RAW_QUESTIONNAIRES_DIR / name
-    return raw if raw.exists() else None
+    for day in reversed(questionnaire_store.subfolders(out_dir)):
+        if questionnaire_store.exists(out_dir / day / name):
+            return out_dir / day / name
+    raw = RAW_TEXTS / name
+    return raw if questionnaire_store.exists(raw) else None
 
 
 def run_warnings(summary, status, today):
@@ -861,7 +862,7 @@ def main():
             before = {k: prev[k] == 'True' for k in ('has_loyalty_q', 'has_new_wording', 'has_question_5')}
         else:
             stored = latest_stored_copy(url, out_dir)
-            before = flags(stored.read_text(encoding='utf-8', errors='ignore')) if stored else None
+            before = flags(questionnaire_store.read_text(stored)) if stored else None
 
         row = {'questionnaire_url': url, 'usajobs_control_numbers': by_url[url], 'fetch_status': fetch_status}
         # The day these flags were last confirmed against the questionnaire itself.
@@ -875,7 +876,7 @@ def main():
             latest = latest_stored_copy(url, out_dir)
             if latest is not None and (not prev or str(latest) != prev['text_file']):
                 locally_rechecked = latest
-                text = latest.read_text(encoding='utf-8', errors='ignore')
+                text = questionnaire_store.read_text(latest)
                 if prev:
                     # Compare against what was reported last, not the new copy itself.
                     before = {k: prev[k] == 'True' for k in ('has_loyalty_q', 'has_new_wording', 'has_question_5')}
@@ -891,8 +892,8 @@ def main():
                 'last_changed_date': prev['last_changed_date'] if prev else '',
             })
             last_text = Path(row['text_file']) if row['text_file'] else None
-            row['possible_variant'] = (possible_variants(last_text.read_text(encoding='utf-8', errors='ignore'))
-                                       if last_text and last_text.exists() else '')
+            row['possible_variant'] = (possible_variants(questionnaire_store.read_text(last_text))
+                                       if last_text and questionnaire_store.exists(last_text) else '')
             row['checked_date'] = ((blocked_checked.get(url) or prev_checked)
                                    if fetch_status == 'skipped_blocked_domain' else prev_checked)
             rows.append(row)
@@ -916,12 +917,11 @@ def main():
                 **now, 'text_file': text_file,
             })
         elif changed:
-            day_dir.mkdir(exist_ok=True)
             text_file = day_dir / get_questionnaire_filename(url)
-            if text_file.exists() and text_file.read_text(encoding='utf-8') != text:
+            if questionnaire_store.exists(text_file) and questionnaire_store.read_text(text_file) != text:
                 # Never overwrite a copy saved earlier the same day.
                 text_file = text_file.with_name(f'{text_file.stem}_{datetime.now(timezone.utc):%H%M%S}.txt')
-            text_file.write_text(text, encoding='utf-8')
+            questionnaire_store.write_text(text_file, text)
             text_file, last_changed = str(text_file), today.isoformat()
             log_rows.append({
                 'date': today.isoformat(), 'questionnaire_url': url,

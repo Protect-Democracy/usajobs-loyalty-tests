@@ -53,7 +53,7 @@ If a replayed run asks for a URL that wasn't recorded, that request counts as a 
 failure and is listed at the end: a changed set of requests is itself a change in behaviour.
 
 Snapshots live outside the repo, in ~/.cache/loyalty-refresh-snapshots/<name>
-(override with --dir). `save --sample-size N` samples N postings instead of 200 (a wider check, slower). The seed copy of questionnaire_rechecks/ makes each ~200 MB.
+(override with --dir). `save --sample-size N` samples N postings instead of 200 (a wider check, slower).
 """
 import argparse
 import base64

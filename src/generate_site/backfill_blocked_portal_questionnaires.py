@@ -55,7 +55,7 @@ from pathlib import Path
 import pandas as pd
 
 from extract_questionnaires import extract_questionnaire_links_from_job, scrape_questionnaire_worker
-from questionnaire_utils import get_questionnaire_filepath
+from questionnaire_utils import questionnaire_exists
 
 DATA_DIR = Path('../../data')
 
@@ -158,7 +158,7 @@ def persist_new_links(found: dict) -> None:
 def scrape(urls: set, headless: bool, politeness_delay: float = 1.5) -> tuple:
     links_df = pd.read_csv('questionnaire_links.csv')
     to_scrape = links_df[links_df['questionnaire_url'].isin(urls)].copy()
-    to_scrape = to_scrape[~to_scrape['questionnaire_url'].apply(lambda u: get_questionnaire_filepath(u).exists())]
+    to_scrape = to_scrape[~to_scrape['questionnaire_url'].apply(questionnaire_exists)]
     to_scrape = to_scrape.drop_duplicates(subset='questionnaire_url')
 
     success, failed = 0, 0

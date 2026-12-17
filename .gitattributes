@@ -1,4 +1,7 @@
 *.parquet filter=lfs diff=lfs merge=lfs -text
+# Questionnaire texts: plain git, not LFS. Each file is written once and never changed, so LFS would
+# save nothing, and every workflow run would download them against the LFS quota.
+src/generate_site/*/packed/*.parquet !filter !diff !merge -text
 src/public/analysis_data.json filter=lfs diff=lfs merge=lfs -text
 src/generate_site/questionnaire_links.csv filter=lfs diff=lfs merge=lfs -text
 src/generate_site/all_jobs_clean.csv filter=lfs diff=lfs merge=lfs -text
