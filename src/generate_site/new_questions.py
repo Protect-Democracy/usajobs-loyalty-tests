@@ -25,6 +25,8 @@ import html
 import re
 from pathlib import Path
 
+import questionnaire_store
+
 HERE = Path(__file__).resolve().parent
 KNOWN_PROMPTS = HERE / 'known_prompts.txt'
 REPORT_COLUMNS = ['first_reported', 'rule', 'departments', 'questionnaires', 'example_url', 'prompt']
@@ -117,14 +119,15 @@ def report(found, report_path, today):
 
 def check(status, departments_by_posting, is_tracked, report_path, today):
     """Run on the daily refresh's status table (one row per open questionnaire)."""
+    texts = questionnaire_store.read_many(f for f in status['text_file'] if f)
+
     def open_questionnaires():
         for row in status.to_dict('records'):
-            path = Path(row['text_file']) if row['text_file'] else None
-            if path is None or not path.exists():
+            if row['text_file'] not in texts:
                 continue
             departments = {departments_by_posting[cn] for cn in str(row['usajobs_control_numbers']).split(';')
                            if cn in departments_by_posting}
-            yield row['questionnaire_url'], departments, path.read_text(encoding='utf-8', errors='ignore')
+            yield row['questionnaire_url'], departments, texts[row['text_file']]
 
     known = set(KNOWN_PROMPTS.read_text(encoding='utf-8').splitlines())
     return report(unfamiliar(open_questionnaires(), known, is_tracked), report_path, today)
@@ -133,8 +136,8 @@ def check(status, departments_by_posting, is_tracked, report_path, today):
 def seed():
     keys = set()
     for folder in (HERE / 'raw_questionnaires', HERE / 'questionnaire_rechecks'):
-        for path in folder.rglob('*.txt'):
-            keys |= set(prompts(path.read_text(encoding='utf-8', errors='ignore')))
+        for _, text in questionnaire_store.texts(folder, recursive=True):
+            keys |= set(prompts(text))
     KNOWN_PROMPTS.write_text(''.join(k + '\n' for k in sorted(keys)), encoding='utf-8')
     print(f'{len(keys):,} prompts written to {KNOWN_PROMPTS.name}')
 

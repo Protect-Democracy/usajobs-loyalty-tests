@@ -17,9 +17,10 @@ from datetime import datetime
 from concurrent.futures import ThreadPoolExecutor, as_completed, TimeoutError as FuturesTimeoutError
 from threading import Lock, Event
 import threading
+import questionnaire_store
 from questionnaire_utils import (
     transform_monster_url, extract_questionnaire_id, get_questionnaire_filename,
-    get_questionnaire_filepath, questionnaire_exists, RAW_QUESTIONNAIRES_DIR,
+    get_questionnaire_filepath, questionnaire_exists,
     infer_questionnaire_url_from_announcement, discover_questionnaire_url_from_usajobs_posting,
     questionnaire_text_matches_announcement, questionnaire_links_for_posting,
     load_known_bad_urls, append_known_bad_url, fetch_usastaffing_questionnaire,
@@ -184,10 +185,9 @@ def scrape_questionnaire(url, output_dir, timeout_seconds=60, headless=True, ses
     txt_path = os.path.join(output_dir, get_questionnaire_filename(url))
     
     # Check if already scraped
-    if os.path.exists(txt_path):
+    if questionnaire_store.exists(txt_path):
         print(f"  Already scraped: {txt_path}")
-        with open(txt_path, 'r', encoding='utf-8') as f:
-            return f.read()
+        return questionnaire_store.read_text(txt_path)
     
     start_time = time.time()
     
@@ -240,8 +240,7 @@ def scrape_questionnaire(url, output_dir, timeout_seconds=60, headless=True, ses
                     print(f"    {text_content[:200]}...")
 
                 # Save text file only if content passes validation
-                with open(txt_path, 'w', encoding='utf-8') as f:
-                    f.write(text_content)
+                questionnaire_store.write_text(txt_path, text_content)
 
                 elapsed = time.time() - start_time
                 print(f"    Saved: {txt_path} ({elapsed:.1f}s)")
@@ -272,8 +271,7 @@ def scrape_questionnaire(url, output_dir, timeout_seconds=60, headless=True, ses
         if text is not None:
             if is_error_page_and_blacklist(text, url):
                 return None
-            with open(txt_path, 'w', encoding='utf-8') as f:
-                f.write(text)
+            questionnaire_store.write_text(txt_path, text)
             print(f"    Saved via API: {txt_path} ({time.time() - start_time:.1f}s)")
             return text
         print(f"    API fetch failed; falling back to the browser")
@@ -428,8 +426,7 @@ def scrape_questionnaire(url, output_dir, timeout_seconds=60, headless=True, ses
                     print(f"    {page_text[:200]}...")
                 
                 # Save text file only if content passes validation
-                with open(txt_path, 'w', encoding='utf-8') as f:
-                    f.write(page_text)
+                questionnaire_store.write_text(txt_path, page_text)
                 
                 elapsed = time.time() - start_time
                 print(f"    Saved: {txt_path} ({elapsed:.1f}s)")
@@ -530,9 +527,7 @@ def scrape_questionnaire_worker(args):
                 print(f"    ❌ Announcement mismatch — scraped questionnaire does not reference "
                       f"{questionnaire.get('announcement_number')!r}; discarding")
                 try:
-                    fp = get_questionnaire_filepath(questionnaire['questionnaire_url'])
-                    if fp.exists():
-                        fp.unlink()
+                    questionnaire_store.discard(get_questionnaire_filepath(questionnaire['questionnaire_url']))
                 except Exception as e:
                     print(f"    (could not remove mismatched file: {e})")
                 questionnaire['questionnaire_text'] = None
@@ -926,8 +921,7 @@ def main():
             continue
 
         # Check if file exists
-        txt_path = get_questionnaire_filepath(url)
-        if os.path.exists(txt_path):
+        if questionnaire_exists(url):
             already_scraped += 1
         else:
             to_scrape.append((row.to_dict(), idx + 1))

@@ -81,7 +81,7 @@ GitHub issues.
 | `data/historical_jobs_YEAR.parquet` | Historical postings by year (Git LFS) |
 | `data/current_jobs_YEAR.parquet` | Currently open postings by year (Git LFS) |
 | `data/current_listing.csv` | Today's list of open postings and their questionnaire links |
-| `src/generate_site/raw_questionnaires/` | Each questionnaire as first scraped; never overwritten |
+| `src/generate_site/raw_questionnaires/packed/*.parquet` | Each questionnaire as first scraped; never overwritten. One row per questionnaire: `name`, `text` |
 | `src/generate_site/questionnaire_rechecks/` | The daily re-check of every open posting; its own `README.md` defines each file |
 | `src/public/` | The published site |
 

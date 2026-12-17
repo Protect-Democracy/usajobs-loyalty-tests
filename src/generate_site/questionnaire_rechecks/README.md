@@ -1,8 +1,12 @@
 # Questionnaire re-checks
 
 `../raw_questionnaires/` holds each questionnaire as it looked the **first** time the
-pipeline scraped it. Those files are never overwritten, so they're the record of what
+pipeline scraped it. Those texts are never overwritten, so they're the record of what
 a posting originally asked.
+
+The texts, there and here, are rows of the Parquet files in each folder's `packed/`, under the
+names used below. `../questionnaire_store.py` reads them (`python questionnaire_store.py cat
+questionnaire_rechecks/2026-12-17/<name>.txt`).
 
 Agencies do edit questionnaires after posting. In late September 2026 many replaced the
 Merit Hiring Plan essay question

@@ -8,7 +8,10 @@ import requests
 
 
 # Common paths
-RAW_QUESTIONNAIRES_DIR = Path('./raw_questionnaires')
+# Was RAW_QUESTIONNAIRES_DIR until 2026-12-17, when the texts moved from one .txt each into Parquet
+# (questionnaire_store.py). Renamed so that code still globbing *.txt there stops with an
+# ImportError; under the old name it would find no files and report that nobody asks the question.
+RAW_TEXTS = Path('./raw_questionnaires')
 QUESTIONNAIRE_LINKS_CSV = Path('./questionnaire_links.csv')
 KNOWN_BAD_URLS_FILE = Path('./questionnaire_known_bad.txt')
 
@@ -160,13 +163,15 @@ def get_questionnaire_filename(url):
 
 
 def get_questionnaire_filepath(url):
-    """Get the full file path for a questionnaire"""
-    return RAW_QUESTIONNAIRES_DIR / get_questionnaire_filename(url)
+    """The path of a questionnaire's first-scraped text, for questionnaire_store (it may be packed)"""
+    return RAW_TEXTS / get_questionnaire_filename(url)
 
 
 def questionnaire_exists(url):
     """Check if a questionnaire has already been scraped"""
-    return get_questionnaire_filepath(url).exists()
+    # Imported here because usastaffing-id-scan.yml uses this module without pyarrow or the store.
+    import questionnaire_store
+    return questionnaire_store.exists(get_questionnaire_filepath(url))
 
 
 def infer_questionnaire_url_from_announcement(announcement_number):

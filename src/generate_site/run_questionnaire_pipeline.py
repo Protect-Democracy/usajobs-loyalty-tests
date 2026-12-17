@@ -9,8 +9,9 @@ import pandas as pd
 from pathlib import Path
 from questionnaire_utils import (
     transform_monster_url, extract_questionnaire_id, get_questionnaire_filepath,
-    create_git_commit_message, QUESTIONNAIRE_LINKS_CSV, RAW_QUESTIONNAIRES_DIR
+    create_git_commit_message, QUESTIONNAIRE_LINKS_CSV, RAW_TEXTS
 )
+import questionnaire_store
 
 # Check existing questionnaires before extraction
 existing_csv = Path('questionnaire_links.csv')
@@ -40,21 +41,15 @@ if existing_csv.exists():
     print(f"Current total: {updated_count:,}")
     print(f"New questionnaires found: {new_count:,}")
     
-    # Count scraped files
-    if RAW_QUESTIONNAIRES_DIR.exists():
-        scraped_files = list(RAW_QUESTIONNAIRES_DIR.glob('*.txt'))
-        print(f"Total scraped questionnaire files: {len(scraped_files):,}")
+    # Count scraped questionnaires
+    if RAW_TEXTS.exists():
+        print(f"Total scraped questionnaires: {len(questionnaire_store.names(RAW_TEXTS)):,}")
 
 # Generate analysis data
 print("\nGenerating analysis data...")
 subprocess.run([sys.executable, 'generate_website_json.py'])
 
 print("\nDone! Open src/public/index.html to view results.")
-
-# Check for untracked questionnaire files
-untracked_files = subprocess.run(['git', 'ls-files', '-o', 'raw_questionnaires/'], 
-                                capture_output=True, text=True).stdout.strip()
-has_untracked_questionnaires = bool(untracked_files)
 
 # Check if there are unscraped questionnaires in the CSV
 unique_questionnaires_needed = set()
@@ -75,11 +70,11 @@ if existing_csv.exists():
         # Get the file path for this questionnaire
         txt_path = get_questionnaire_filepath(url)
         unique_questionnaires_needed.add(str(txt_path))
-        if is_new and txt_path.exists():
+        if is_new and questionnaire_store.exists(txt_path):
             newly_found_scraped += 1
     
     # Count how many unique questionnaires we're missing
-    unscraped_count = sum(1 for path in unique_questionnaires_needed if not Path(path).exists())
+    unscraped_count = sum(1 for path in unique_questionnaires_needed if not questionnaire_store.exists(path))
 
 print(f"Unique questionnaires still needed: {unscraped_count:,}")
 print(f"Newly found links that were scraped: {newly_found_scraped:,}")

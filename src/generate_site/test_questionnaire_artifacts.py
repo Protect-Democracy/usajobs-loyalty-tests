@@ -13,6 +13,8 @@ import sys
 from datetime import datetime
 from pathlib import Path
 
+import questionnaire_store
+
 ANALYSIS_DATA_PATH = '../public/analysis_data.json'
 JOB_POSTINGS_PATH = '../public/job_postings.json'
 INDEX_HTML_PATH = '../public/index.html'
@@ -115,7 +117,7 @@ def check_questionnaire_sources():
         print(f"{Colors.RED}❌ FAIL{Colors.RESET} Raw questionnaires directory missing")
         return False
     
-    files = os.listdir(raw_dir)
+    files = questionnaire_store.names(raw_dir, recursive=True)
     monster_files = [f for f in files if f.startswith('monster_')]
     usastaffing_files = [f for f in files if f.startswith('usastaffing_')]
     
@@ -201,7 +203,7 @@ def check_no_data_loss():
     
     try:
         # Check total questionnaire count
-        current_files = os.listdir('raw_questionnaires')
+        current_files = questionnaire_store.names('raw_questionnaires', recursive=True)
         current_total = len(current_files)
         baseline_total = baseline.get('total_questionnaires', 0)
         
@@ -264,7 +266,7 @@ def create_baseline(filepath):
     
     try:
         # Count questionnaire files
-        files = os.listdir('raw_questionnaires')
+        files = questionnaire_store.names('raw_questionnaires', recursive=True)
         baseline['total_questionnaires'] = len(files)
         baseline['monster_count'] = len([f for f in files if f.startswith('monster_')])
         baseline['usastaffing_count'] = len([f for f in files if f.startswith('usastaffing_')])
@@ -343,19 +345,15 @@ def check_for_error_pages():
     
     try:
         # Check ALL questionnaire files for error pages
-        all_txt_files = list(Path('raw_questionnaires').glob('*.txt'))
-        total_files = len(all_txt_files)
-        
-        for i, txt_file in enumerate(all_txt_files):
+        total_files = len(questionnaire_store.names('raw_questionnaires'))
+
+        for i, (name, content) in enumerate(questionnaire_store.texts('raw_questionnaires')):
             if i % 1000 == 0 and i > 0:
                 print(f"     Checking file {i}/{total_files}...")
-                
-            with open(txt_file, 'r', encoding='utf-8', errors='ignore') as f:
-                content = f.read()
-                
+
             for pattern in error_patterns:
                 if pattern.lower() in content.lower():
-                    error_files.append((txt_file.name, txt_file.stat().st_size, pattern))
+                    error_files.append((name, len(content.encode('utf-8')), pattern))
                     break
         
         if error_files:
@@ -724,7 +722,7 @@ def run_tests():
     
     try:
         # Check that we have recent questionnaires
-        raw_files = sorted(os.listdir('raw_questionnaires'))
+        raw_files = sorted(questionnaire_store.names('raw_questionnaires'))
         if raw_files:
             latest_file = raw_files[-1]
             # Check if it's a USAStaffing file with a recent number

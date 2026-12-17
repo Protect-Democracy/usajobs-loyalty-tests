@@ -42,6 +42,7 @@ from pathlib import Path
 
 import pandas as pd
 
+import questionnaire_store
 from questionnaire_utils import (extract_questionnaire_id, fetch_usastaffing_questionnaire,
                                  fetch_usastaffing_questionnaire_json)
 from refresh_open_questionnaires import flags
@@ -115,7 +116,6 @@ def correct_mismatches(links, owners, today, git_history=False):
     pairs = pd.concat([id_table(git_history),
                        owners.rename(columns={'owner_control_number': 'control_number'})[['qid', 'control_number']]])
     own_qids = pairs.drop_duplicates().groupby('control_number')['qid'].apply(sorted)
-    CORRECTION_TEXTS.mkdir(parents=True, exist_ok=True)
     rows = []
     for _, link in mismatched.iterrows():
         cn = link['usajobs_control_number']
@@ -132,7 +132,7 @@ def correct_mismatches(links, owners, today, git_history=False):
                 texts[q] = text
         if texts:
             for q, text in texts.items():
-                (CORRECTION_TEXTS / f'usastaffing_{q}.txt').write_text(text, encoding='utf-8')
+                questionnaire_store.write_text(CORRECTION_TEXTS / f'usastaffing_{q}.txt', text)
                 f = flags(text)
                 rows.append({**row, 'action': 'replaced', 'own_questionnaire_url': USASTAFFING_URL.format(q),
                              'own_has_loyalty_q': str(f['has_loyalty_q']),

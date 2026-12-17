@@ -33,6 +33,7 @@ run() {  # run <dir> <script>
 run src/generate_data test_collect_data_units.py
 run src/generate_data test_data_integrity.py
 run src/generate_site test_mirror_listings.py
+run src/generate_site test_questionnaire_store.py
 run src/generate_site test_extraction_units.py
 run src/generate_site test_questionnaire_artifacts.py
 run src/generate_site check_tracker_matches_email.py

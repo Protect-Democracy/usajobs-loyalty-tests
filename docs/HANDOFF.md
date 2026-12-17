@@ -121,7 +121,8 @@ numbers change; this section describes how it works, not how many.
 | `src/generate_data/` | Collects job postings from the USAJobs APIs into `data/*.parquet`. |
 | `src/generate_site/` | Everything about questionnaires: scraping, the daily re-check, the website JSON, tests. |
 | `src/generate_site/questionnaire_rechecks/` | The daily re-check's output. Its own `README.md` defines every file and column. |
-| `src/generate_site/raw_questionnaires/` | Each questionnaire as first scraped. Never overwritten. About 279,000 files, 4.9 GB. |
+| `src/generate_site/raw_questionnaires/` | Each questionnaire as first scraped. Never overwritten. The texts are rows in `packed/*.parquet` (290,731 on 2026-12-17). |
+| `src/generate_site/questionnaire_store.py` | The only code that reads or writes questionnaire texts. See "How questionnaire texts are stored" below. |
 | `src/public/` | The site Netlify serves (`index.html` plus generated JSON). |
 | `src/job_fields.py` | Flattens a raw posting into the columns the pipeline uses. Stdlib only, on purpose. |
 | `data/` | Parquet files, stored in Git LFS (`git lfs pull` after cloning). |
@@ -131,6 +132,25 @@ numbers change; this section describes how it works, not how many.
 extractor appends to it automatically and skips them. It is a silent exclusion that has
 hidden live questionnaires before (see below), so if a posting has no questionnaire and
 you expected one, look there.
+
+## How questionnaire texts are stored
+
+Until 2026-12-17 every questionnaire was its own `.txt`: 304,877 files, 5 GB, about 1,200 more
+a day. They are now rows (`name`, `text`) in Parquet files under
+`raw_questionnaires/packed/` and `questionnaire_rechecks/packed/`, about 30 times smaller.
+
+- **Names didn't change.** `questionnaire_rechecks/2026-12-17/usastaffing_123.txt` in a `text_file`
+  column is still that text's name; `python questionnaire_store.py cat <path>` prints it.
+- **New texts are still written as `.txt` first**, so a run that dies keeps its work. The daily
+  workflow's "Pack today's questionnaire texts" step moves them into one new Parquet file per folder
+  before committing. A `.txt` you see on `main` just hasn't been packed yet. It reads normally, and
+  the next run packs it.
+- **Parquet files already there are never changed**, only added to. They are in plain git, not
+  Git LFS (`.gitattributes` says why).
+- **Don't glob for `*.txt`.** You would see only what isn't packed yet. Use `questionnaire_store`
+  in Python, or DuckDB: `select name from 'raw_questionnaires/packed/*.parquet' where text ilike '%...%'`.
+- **The old `.txt` files are in git history.** `python questionnaire_store.py verify <commit>`
+  checks every `.txt` a commit had against the store, using git's own hashes.
 
 ## Every script, one line each
 
@@ -154,6 +174,7 @@ you expected one, look there.
 |---|---|---|
 | `run_questionnaire_pipeline.py` | daily (09:00) | Entry point: runs `extract_questionnaires.py`, then `generate_website_json.py`. (The workflow then runs the refresh and rebuilds the JSON once more with today's re-check.) |
 | `extract_questionnaires.py` | daily | Finds questionnaire links in the new postings (`questionnaire_links.csv`) and scrapes each questionnaire once into `raw_questionnaires/`. |
+| `questionnaire_store.py` | daily | Reads and writes questionnaire texts; `pack` moves the day's `.txt` files into Parquet. |
 | `new_questions.py` | daily, inside the refresh | Reports essay questions not seen before (`questionnaire_rechecks/README.md`, "New essay questions"). |
 | `questionnaire_utils.py` | daily | Shared fetching, text cleanup, and `questionnaire_links_for_posting`, the "how unlinked questionnaires get found" logic. |
 | `refresh_open_questionnaires.py` | daily | Re-fetches every open posting's questionnaire and finds its links from scratch; writes `questionnaire_rechecks/`. |
