@@ -1,42 +1,44 @@
 {
-  "date": "2026-12-17",
-  "open_postings": 13317,
+  "date": "2026-12-18",
+  "open_postings": 13662,
   "listed_postings_not_in_job_data": 0,
   "links_added": 0,
   "links_removed": 0,
-  "postings_no_longer_listed": 74,
-  "questionnaires": 12555,
-  "fetched_ok": 12415,
+  "postings_no_longer_listed": 60,
+  "questionnaires": 12869,
+  "fetched_ok": 12724,
   "failed": 0,
-  "skipped_blocked_domain": 140,
-  "changed_today": 249,
+  "skipped_blocked_domain": 145,
+  "changed_today": 245,
   "with_loyalty_q": 4,
-  "with_new_wording": 5936,
-  "with_question_5": 0,
+  "with_new_wording": 6133,
+  "with_question_5": 20,
   "questionnaires_with_struck_through_text": 8,
   "open_postings_with_loyalty_q": 5,
-  "open_postings_with_question_5": 0,
-  "open_postings_with_possible_variant": 1,
-  "open_postings_reopened": 267,
+  "open_postings_with_question_5": 19,
+  "open_postings_with_possible_variant": 0,
+  "open_postings_reopened": 266,
   "open_postings_reopened_today_with_loyalty_q": 0,
   "open_postings_not_listed_today": 0,
   "open_postings_not_listed_today_with_loyalty_q": 0,
   "unlisted_outcomes": {
-    "closed_early": 74
+    "closed_early": 60
   },
-  "blocked_portal_last_checked": "2026-12-17",
+  "blocked_portal_last_checked": "2026-12-18",
   "blocked_portal_check": {
-    "questionnaires": 140,
-    "ok": 140,
+    "questionnaires": 145,
+    "ok": 145,
     "failed": 0,
     "error": ""
   },
   "usastaffing_id_scan": {
-    "date": "2026-12-17",
+    "date": "2026-12-18",
     "finished": true,
-    "summary": "scanned to 13,124,536: {'missing': 1225, 200: 4}",
-    "new": 4
+    "summary": "scanned to 13,124,536: {'missing': 1211, 200: 14}",
+    "new": 14
   },
   "open_postings_with_loyalty_q_checked_before_yesterday": 0,
-  "warnings": []
+  "warnings": [
+    "Possible new rewording (2 open questionnaires, 1 department(s)): \"Describe how your skills and experience would help GSA advance these priorities in this role.\" Example: https://jobs.monstergovt.com/gsa/ros/rosDashboard.hms?O=1&J=113017"
+  ]
 }
