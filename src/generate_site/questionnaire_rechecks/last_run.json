@@ -1,44 +1,43 @@
 {
-  "date": "2026-12-18",
-  "open_postings": 13662,
+  "date": "2026-12-19",
+  "open_postings": 13241,
   "listed_postings_not_in_job_data": 0,
   "links_added": 0,
-  "links_removed": 0,
-  "postings_no_longer_listed": 60,
-  "questionnaires": 12869,
-  "fetched_ok": 12724,
+  "links_removed": 1,
+  "postings_no_longer_listed": 70,
+  "questionnaires": 12432,
+  "fetched_ok": 12287,
   "failed": 0,
-  "skipped_blocked_domain": 145,
-  "changed_today": 245,
+  "skipped_blocked_domain": 144,
+  "changed_today": 205,
   "with_loyalty_q": 4,
-  "with_new_wording": 6133,
-  "with_question_5": 20,
+  "with_new_wording": 5896,
+  "with_question_5": 28,
   "questionnaires_with_struck_through_text": 8,
   "open_postings_with_loyalty_q": 5,
-  "open_postings_with_question_5": 19,
+  "open_postings_with_question_5": 27,
   "open_postings_with_possible_variant": 0,
-  "open_postings_reopened": 266,
+  "open_postings_reopened": 264,
   "open_postings_reopened_today_with_loyalty_q": 0,
-  "open_postings_not_listed_today": 0,
+  "open_postings_not_listed_today": 1,
   "open_postings_not_listed_today_with_loyalty_q": 0,
   "unlisted_outcomes": {
-    "closed_early": 60
+    "closed_early": 69,
+    "kept_page_open": 1
   },
-  "blocked_portal_last_checked": "2026-12-18",
+  "blocked_portal_last_checked": "2026-12-19",
   "blocked_portal_check": {
-    "questionnaires": 145,
-    "ok": 145,
+    "questionnaires": 144,
+    "ok": 144,
     "failed": 0,
     "error": ""
   },
   "usastaffing_id_scan": {
-    "date": "2026-12-18",
+    "date": "2026-12-19",
     "finished": true,
-    "summary": "scanned to 13,124,536: {'missing': 1211, 200: 14}",
-    "new": 14
+    "summary": "scanned to 13,124,536: {'missing': 1204, 200: 7}",
+    "new": 7
   },
   "open_postings_with_loyalty_q_checked_before_yesterday": 0,
-  "warnings": [
-    "Possible new rewording (2 open questionnaires, 1 department(s)): \"Describe how your skills and experience would help GSA advance these priorities in this role.\" Example: https://jobs.monstergovt.com/gsa/ros/rosDashboard.hms?O=1&J=113017"
-  ]
+  "warnings": []
 }
