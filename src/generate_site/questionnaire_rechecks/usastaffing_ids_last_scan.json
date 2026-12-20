@@ -1,6 +1,6 @@
 {
-  "date": "2026-12-19",
+  "date": "2026-12-20",
   "finished": true,
-  "summary": "scanned to 13,124,536: {'missing': 1204, 200: 7}",
-  "new": 7
+  "summary": "scanned to 13,124,536: {'missing': 1204}",
+  "new": 0
 }
