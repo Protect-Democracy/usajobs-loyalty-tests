@@ -1,43 +1,45 @@
 {
-  "date": "2026-12-20",
-  "open_postings": 13193,
+  "date": "2026-12-21",
+  "open_postings": 13462,
   "listed_postings_not_in_job_data": 0,
   "links_added": 0,
   "links_removed": 0,
-  "postings_no_longer_listed": 10,
-  "questionnaires": 12383,
-  "fetched_ok": 12238,
+  "postings_no_longer_listed": 17,
+  "questionnaires": 12645,
+  "fetched_ok": 12498,
   "failed": 0,
-  "skipped_blocked_domain": 144,
-  "changed_today": 1,
+  "skipped_blocked_domain": 146,
+  "changed_today": 25,
   "with_loyalty_q": 4,
-  "with_new_wording": 5868,
-  "with_question_5": 28,
+  "with_new_wording": 6066,
+  "with_question_5": 44,
   "questionnaires_with_struck_through_text": 8,
   "open_postings_with_loyalty_q": 5,
-  "open_postings_with_question_5": 27,
+  "open_postings_with_question_5": 38,
   "open_postings_with_possible_variant": 0,
-  "open_postings_reopened": 262,
+  "open_postings_reopened": 264,
   "open_postings_reopened_today_with_loyalty_q": 0,
   "open_postings_not_listed_today": 1,
   "open_postings_not_listed_today_with_loyalty_q": 0,
   "unlisted_outcomes": {
-    "closed_early": 10,
+    "closed_early": 17,
     "kept_page_open": 1
   },
-  "blocked_portal_last_checked": "2026-12-20",
+  "blocked_portal_last_checked": "2026-12-21",
   "blocked_portal_check": {
-    "questionnaires": 144,
-    "ok": 144,
+    "questionnaires": 146,
+    "ok": 146,
     "failed": 0,
     "error": ""
   },
   "usastaffing_id_scan": {
-    "date": "2026-12-20",
+    "date": "2026-12-21",
     "finished": true,
     "summary": "scanned to 13,124,536: {'missing': 1204}",
     "new": 0
   },
   "open_postings_with_loyalty_q_checked_before_yesterday": 0,
-  "warnings": []
+  "warnings": [
+    "Possible new rewording (2 open questionnaires, 2 department(s)): \"Describe how your skills and experience would help the Department advance those priorities in this role.\" Example: https://apply.usastaffing.gov/ViewQuestionnaire/13150247"
+  ]
 }
