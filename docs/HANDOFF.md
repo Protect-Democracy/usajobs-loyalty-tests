@@ -4,7 +4,10 @@ Read this first. The README says what the project is; this says how it runs day 
 what it depends on, and what each failure looks like.
 
 Written 2026-12-02, from the code, the workflows, and the run history of that day. Where
-something below could not be checked, it says so.
+something below could not be checked, it says so. Re-checked 2026-12-23: the three daily
+schedules and the last three runs of each (all succeeded), and that day's `last_run.json`
+(dated that day, no warnings, no failures). Changed since: the failure-issue assignee, the
+daily email's handover, and what the new-question warnings mean.
 
 **Contents:** [What it does](#what-it-does) · [The daily run](#the-daily-run) ·
 [How questionnaires that aren't linked get found](#how-questionnaires-that-arent-linked-get-found)
@@ -281,14 +284,15 @@ produce the site JSON or the email data, so it is not held.
 | `USAJOBS_API_TOKEN` | repo secret | Search API (current postings) |
 | `NETLIFY_AUTH_TOKEN`, `NETLIFY_SITE_ID` | repo secrets | Deploying the site |
 | `GITHUB_TOKEN` | automatic | PRs, merges, issues |
-| `ISSUE_ASSIGNEE` | repo variable (optional) | Who failure issues are assigned to |
+| `ISSUE_ASSIGNEE` | repo variable (set 2026-12-23) | Who failure issues are assigned to |
 
 **Tied to one person: change these when ownership changes.**
 
 - Failure issues are assigned to `abigailhaddad-2` unless the repository variable
-  `ISSUE_ASSIGNEE` is set (Settings, Secrets and variables, Actions, Variables). Set it to
-  the new owner's GitHub login; the seven workflow spots read it. An invalid login makes
-  issue creation fail.
+  `ISSUE_ASSIGNEE` is set (Settings, Secrets and variables, Actions, Variables). It was set
+  to the new owner's GitHub login on 2026-12-23; before that every failure went to
+  `abigailhaddad-2`. To change it, edit the variable; the seven workflow spots read it. An
+  invalid login makes issue creation fail. Deleting it sends them back to `abigailhaddad-2`.
 - `mirror_listings.py` downloads parquet files from a public Cloudflare R2 bucket
   (default URL in `mirror_listings.py`; override with the `USAJOBS_MIRROR_URL` environment variable) filled nightly by the personal project
   `github.com/abigailhaddad/usajobs_historical`. It supplies each posting's latest close
@@ -302,9 +306,19 @@ produce the site JSON or the email data, so it is not held.
   `dscacheutil -q host -a name pub-317c58882ec04f329b63842c1eb65b0c.r2.dev`; `dig @1.1.1.1`
   returned real addresses). Allow `r2.dev` in the filter. The bucket itself was fine and CI
   built the site that day.
-- The Netlify site is `usajobsloyaltytests.netlify.app`. Check who owns the Netlify team.
-- The daily email is a Google Apps Script in a personal Protect Democracy account; see
-  `Protect-Democracy/loyalty-q-reports` (private).
+- The Netlify site is `usajobsloyaltytests.netlify.app`. `deploy-site.yml` deploys it on every
+  push to `main` and after the 09:00 run, using `NETLIFY_AUTH_TOKEN`, a personal access token
+  of whoever made it. When that person's Netlify account is removed, the deploy step fails
+  and the site stops updating (the data keeps refreshing). To fix: make a token under a
+  Netlify user who belongs to the team that owns the site (User settings, Applications,
+  Personal access tokens) and replace the secret; `NETLIFY_SITE_ID` stays. Which team
+  owns the site, and whose token is in the secret, is not recorded anywhere in the repo.
+- The daily email is a Google Apps Script in a personal Protect Democracy account. If that
+  account is switched off, the email stops with no error. The new owner copies the script into
+  their own account: step by step in `HANDOVER.md` in `Protect-Democracy/loyalty-q-reports`
+  (private), which also covers the recipient list and the one saved date to set.
+- Check whose email `USAJOBS_API_TOKEN` was requested under (USAJOBS issues API keys to an
+  email address: confirm at developer.usajobs.gov), and request a new one if that person is leaving.
 
 ## What each failure looks like
 
@@ -318,6 +332,7 @@ Failures open a GitHub issue labelled `automated`. Close it when fixed.
 | Current API Empty | The Search API returned 0 jobs. | Check the `USAJOBS_API_TOKEN` secret and the API status. |
 | Open Questionnaire Refresh Failed | The 09:00 re-check step failed; `questionnaire_rechecks/` was not updated. | Look for USAStaffing blocking the runner. The re-check re-fetches every open posting daily, so one missed day heals itself. Two in a row: investigate. |
 | Open postings data warnings | Re-check finished, but something is degraded: many fetch failures, FAA questionnaires not re-checked, postings missing from the USAJobs listing, or the ID scan didn't finish. The text of the issue says which. | The same warnings are at the top of that day's email. Usually clears next day. |
+| A question not seen before is spreading / Possible new rewording | `new_questions.py` found an essay prompt not in `known_prompts.txt` that is asked in 3+ departments and 10+ questionnaires, or that uses mostly the same words as a tracked question. It appears once, at the top of that day's email and in `last_run.json`, and is recorded in `new_questions.csv`. Since 2026-12-23 a reworded *second sentence* of OPM's Question 5 is not reported when the same questionnaire has the first sentence (it is already counted). | Open the example link. If it is a real new version of a tracked question, extend the matching pattern in `refresh_open_questionnaires.py` (`LOYALTY_Q`, `NEW_WORDING` or `QUESTION_5`) so it is counted, with a test; if it is something else, nothing to do (it will not repeat). Only a new wording of the Loyalty Q or Question 5 changes counts. |
 | Pagination Cap Hit | A collection returned exactly 500 or 10,000 rows, the signature of silent truncation. | Investigate before trusting the day's counts. A real coincidence is possible. |
 | Daily Questionnaire Analysis Failed | A step of the 09:00 workflow failed. | Read the run log. |
 | Email and tracker do not match | `check_tracker_matches_email.py` found different open-posting counts between the site and the email's data. | Do not publish numbers until explained. |
@@ -357,3 +372,5 @@ Failures open a GitHub issue labelled `automated`. Close it when fixed.
 - Whether the branch protection on `main` still lets `--admin` merges through, if
   settings are changed. The 09:00 run depends on it.
 - Whether Git LFS storage or bandwidth quota is close to a limit.
+- Who owns the personal project `usajobs_historical`, which fills the bucket the site build
+  reads (see "Tied to one person"), and whose email the USAJOBS key was requested under.
