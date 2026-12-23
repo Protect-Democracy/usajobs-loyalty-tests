@@ -75,6 +75,12 @@ one) and a line in that day's `last_run.json` warnings. It misses a new question
 only one or two departments that doesn't resemble a tracked one, and any prompt without
 one of the script's cue phrases.
 
+A reworded second sentence of OPM's Question 5 ("Describe how your skills and experience would help
+the agency advance those priorities in this role", with the agency named or "these" for "those")
+is not reported when the same questionnaire has the template's first sentence ("mission and current
+priorities"): the tracker already counts that questionnaire as Question 5, so the rewording changes
+no count. Four were reported 2026-12-18 to 2026-12-22 before this rule.
+
 ## Postings missing from the listing
 
 USAJobs search sometimes leaves out open postings for a day. On 2026-10-23 it left out
