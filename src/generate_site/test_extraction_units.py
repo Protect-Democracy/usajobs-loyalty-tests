@@ -310,6 +310,26 @@ def test_new_wording_matches_both_word_orders():
     assert not r.flags('formulate policy to support executive direction')['has_new_wording']
 
 
+def test_new_questions_ignores_a_reworded_question_5_second_sentence_only_with_its_lead_in():
+    """2026-12-23: the four rewordings reported 12-18 to 12-22 were the second sentence of OPM's Question 5
+    inside questionnaires the tracker already counts through the first sentence."""
+    import new_questions as n
+    import refresh_open_questionnaires as r
+    tracked = lambda s: any(r.flags(s).values())
+    lead = "This position supports GSA's mission and current priorities, including cloud and AI. "
+    for second in ("Describe how your skills and experience would help GSA advance these priorities in this role.",
+                   "Describe how your skills and experience would help the agency advance at least one of these "
+                   "priorities in this role.",
+                   "Describe how your skills and experience would help advance these priorities in this role."):
+        assert r.flags(lead + second)['has_question_5']                     # already counted
+        assert not n.unfamiliar([('u', {'D'}, lead + second)], set(), tracked), second
+        # Without the lead-in it is still reported: nothing else makes it a counted Question 5.
+        assert n.unfamiliar([('u', {'D'}, second)], set(), tracked), second
+    # A different reworded question is still reported even next to the lead-in.
+    other = "How would you help advance the Secretary's policy priorities in this role?"
+    assert n.unfamiliar([('u', {'D'}, lead + other)], set(), tracked)
+
+
 def test_new_questions_reports_spreading_and_reworded_prompts_once():
     import new_questions as n
     import refresh_open_questionnaires as r
@@ -1017,6 +1037,7 @@ TESTS = [
     test_open_postings_mark_unlisted_and_oldest_check,
     test_run_warnings_for_a_day_like_2026_10_23,
     test_new_wording_matches_both_word_orders,
+    test_new_questions_ignores_a_reworded_question_5_second_sentence_only_with_its_lead_in,
     test_new_questions_reports_spreading_and_reworded_prompts_once,
     test_possible_variants_flags_rewordings_with_full_question,
     test_verified_usastaffing_link_counts_only_for_its_own_posting,

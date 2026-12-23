@@ -49,6 +49,18 @@ TRACKED = [
 ]
 
 
+# OPM's Question 5 is two sentences: "This position supports [agency]'s mission and current priorities,
+# including [...]." then "Describe how your skills and experience would help the agency advance those
+# priorities in this role." Agencies fill in the brackets and sometimes reword the second sentence
+# ("help GSA advance these priorities", "advance at least one of these priorities"). The tracker
+# already counts that questionnaire as Question 5 through the first sentence, so the reworded second
+# sentence changes no count and is not reported (2026-12-23: four such rewordings were reported
+# 12-18 to 12-22, each in a questionnaire already counted).
+Q5_LEAD_IN = re.compile(r"mission\s+and\s+current\s+priorities", re.IGNORECASE)
+Q5_SECOND_SENTENCE = re.compile(r"skills\s+and\s+experience\s+would\s+help\b.{1,80}?\badvance\b.{1,80}?"
+                                r"\bpriorities\s+in\s+this\s+role", re.IGNORECASE)
+
+
 def key_of(sentence):
     """Letters only, lowercased, so numbering, punctuation and spacing don't make a prompt new."""
     return re.sub(r'[^a-z]+', ' ', sentence.lower()).strip()
@@ -77,8 +89,11 @@ def unfamiliar(questionnaires, known, is_tracked):
     is_tracked(sentence) says whether the tracker's own patterns already count it."""
     seen = {}
     for url, departments, text in questionnaires:
+        has_lead_in = bool(Q5_LEAD_IN.search(text))
         for key, sentence in prompts(text).items():
             if key in known:
+                continue
+            if has_lead_in and Q5_SECOND_SENTENCE.search(sentence):
                 continue
             hit = seen.setdefault(key, {'prompt': sentence, 'example_url': url,
                                         'departments': set(), 'questionnaires': 0})
