@@ -13298,3 +13298,7 @@ date,questionnaire_url,change,had_loyalty_q,has_loyalty_q,had_new_wording,has_ne
 2026-12-24,https://jobs.faa.gov/Preview/101558,changed,False,False,True,True,False,False,questionnaire_rechecks/2026-12-24/faa_101558.txt
 2026-12-24,https://jobs.faa.gov/Preview/101636,changed,False,False,True,True,True,True,questionnaire_rechecks/2026-12-24/faa_101636.txt
 2026-12-24,https://jobs.faa.gov/Preview/101660,changed,False,False,True,True,True,True,questionnaire_rechecks/2026-12-24/faa_101660.txt
+2026-12-25,https://apply.usastaffing.gov/ViewQuestionnaire/13139940,changed,False,False,False,False,False,False,questionnaire_rechecks/2026-12-25/usastaffing_13139940.txt
+2026-12-25,https://apply.usastaffing.gov/ViewQuestionnaire/13142476,changed,False,False,False,False,False,False,questionnaire_rechecks/2026-12-25/usastaffing_13142476.txt
+2026-12-25,https://apply.usastaffing.gov/ViewQuestionnaire/13145161,changed,False,False,True,True,False,False,questionnaire_rechecks/2026-12-25/usastaffing_13145161.txt
+2026-12-25,https://apply.usastaffing.gov/ViewQuestionnaire/13150263,changed,False,False,False,False,False,False,questionnaire_rechecks/2026-12-25/usastaffing_13150263.txt
